@@ -1,0 +1,87 @@
+id,name,text,trans
+0000000000000,プロデューサー,コーヒーに砂糖を入れよう,Let's put some sugar in the coffee.
+2025014030010,美琴,苦いの？,Is it bitter?
+0000000000000,プロデューサー,"この店では、出された角砂糖を
+コーヒーに全部入れるのがマナーなんだ","Here, it's good manners to put all the sugar cubes
+they give you in your coffee."
+2025014030020,美琴,……そうなんだ,...I see.
+0000000000000,プロデューサー,"皿に角砂糖を積んで
+まとめて入れることにしよう","Let's stack the sugar cubes on the saucer
+and put them all in at once."
+2025014030030,美琴,わかった,Okay.
+2025014030040,美琴,"……たくさんあるみたいだけど
+何か理由があるの？","...That seems like a lot.
+Is there a reason?"
+0000000000000,プロデューサー,甘くなる,It'll make it sweet.
+2025014030050,美琴,……そうだね,...It will.
+2025014030060,美琴,これでいい？,Like this?
+0000000000000,プロデューサー,ああ、入れよう,Yeah. Let's put them in.
+0000000000000,プロデューサー,美味しいんじゃないか？,"Should taste good, right?"
+2025014030070,美琴,…………,…………
+2025014030080,美琴,飲んでみるね,I'll try a sip.
+2025014030090,美琴,…………,…………
+0000000000000,店員,ご注文はお決まりですか？,Are you ready to order?
+0000000000000,プロデューサー,とりあえず、ホットコーヒーをお願いします,"Just a hot coffee for now, please."
+0000000000000,店員,かしこまりました,Certainly.
+0000000000000,プロデューサー,ふぅー……,Phewー...
+0000000000000,プロデューサー,……あれ、美琴？,...Hm? Mikoto?
+2025014030100,美琴,……プロデューサー？,...Producer?
+2025014030110,美琴,お疲れ様、プロデューサー,"Hi, Producer."
+0000000000000,プロデューサー,お疲れ、美琴,"Hey, Mikoto."
+0000000000000,プロデューサー,……どうしてここに？,...What brings you here?
+2025014030120,美琴,散歩をしていたの,I was out for a walk.
+0000000000000,プロデューサー,"たまたまだったのか
+すごい偶然だな……","So you just happened to be passing by.
+What are the odds...?"
+0000000000000,プロデューサー,"あ、座ってくれ
+何か注文するか？","Ah, have a seat.
+Want to order something?"
+2025014030130,美琴,じゃあ、コーヒーを飲もうかな,"I think I'll have a coffee, then."
+2025014030140,美琴,……今朝の夢と、同じ,...Just like my dream this morning.
+2025014030150,美琴,"プロデューサー
+角砂糖を取ってもらってもいい？","Producer, could you pass me the sugar cubes?"
+0000000000000,プロデューサー,もちろん,Of course.
+2025014030160,美琴,ありがとう,Thank you.
+0000000000000,プロデューサー,ちょっ、美琴──？,"Wait, Mikoto──?"
+2025014030170,美琴,どうかした？,Is something wrong?
+0000000000000,プロデューサー,それくらいでいいんじゃないか？,Don't you think that's enough?
+2025014030180,美琴,そう？,You think so?
+2025014030190,美琴,…………,…………
+0000000000000,プロデューサー,……甘くないか？,...Isn't it sweet?
+2025014030200,美琴,……甘い,...It's sweet.
+select,,夢で見たのか？,Did you see that in your dream?
+select,,真似してみようかな,"Maybe I'll try that, too."
+select,,何か意味があるのか？,Is there a point to it?
+0000000000000,プロデューサー,……なんか、大量に角砂糖を入れようとしていたけど,"...It looked like you were about to put
+an awful lot of sugar cubes in there."
+2025014030210,美琴,うん,Yeah.
+2025014030220,美琴,夢では、もっとたくさん入れていたの,"In my dream, I used even more."
+0000000000000,プロデューサー,どんな味がした？,What did it taste like?
+2025014030230,美琴,わからない,I don't know.
+2025014030240,美琴,味わう前に目が覚めてしまったから,I woke up before I could taste it.
+0000000000000,プロデューサー,"……そうだったんだな
+たぶん、甘すぎるだろうし、体にもよくないと思うぞ","...I see. It'd probably be too sweet,
+and I doubt that much sugar is good for you."
+2025014030250,美琴,そうなんだ,I see.
+2025014030260,美琴,"夢ではプロデューサーに入れなきゃいけないって
+言われたのにね","In my dream, though, you told me
+I had to put them all in."
+0000000000000,プロデューサー,はは、それはごめん,"Haha, sorry about that."
+0000000000000,プロデューサー,"普段しないことをすると
+いい気分転換になるかもしれない","Trying something I don't usually do
+might be a nice change of pace."
+2025014030270,美琴,そうなんだ,I see.
+0000000000000,プロデューサー,…………,…………
+2025014030280,美琴,気分転換になりそう？,Is it a nice change of pace?
+0000000000000,プロデューサー,……いや、入れすぎだったみたいだ,"...No, I think I put in too much sugar."
+2025014030290,美琴,"意味はないから……
+無駄なことかもしれないね","There's no point to it...
+so maybe it's one of those pointless things."
+0000000000000,プロデューサー,……本当にそうかな,...Is it really pointless?
+0000000000000,プロデューサー,"新しい好みがわかるなら
+決して無駄ではないと思う","If you learn something new about what you like,
+I don't think that's pointless at all."
+0000000000000,プロデューサー,どうだった？,How was it?
+2025014030300,美琴,……こんなに入れなくてもいいかな,...I don't think I need quite this much sugar.
+info,produce_events/202501403.json,,
+Translator,eDen,,

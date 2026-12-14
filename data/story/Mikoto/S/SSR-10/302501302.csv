@@ -1,0 +1,84 @@
+id,name,text,trans
+3025013020010,美琴,はっ、はっ、はっ、はっ……,"Hah, hah, hah, hah..."
+3025013020020,美琴,……,……
+3025013020030,美琴,────野球ボール……,────A baseball...
+0000000000000,少年,"あ、おねーさーん！
+それ投げてー！","Oh, hey, missー!
+Throw it backー!"
+3025013020040,美琴,…………,…………
+3025013020050,美琴,──いくよ,──Here it comes.
+3025013020060,美琴,……っ,...!
+3025013020070,美琴,…………あっ,...Ah!
+0000000000000,少年,"ちょー！
+下手くそー","Heyー!
+You suckー!"
+3025013020080,美琴,……ごめんね,...Sorry.
+3025013020090,美琴,────,────
+0000000000000,少年,あ……おねーさーん、それオレのー！,"Oh... Hey, missー! That's mineー!"
+3025013020100,にちか,投げるよー！,Here it comesー!
+0000000000000,少年,こーい！,Throw it hereー!
+3025013020110,にちか,……っ,...!
+0000000000000,少年,おー、ナイスピッチーン！,"Whoaー, nice pitchー!"
+3025013020120,にちか,…………,…………
+0000000000000,少年,あんがとねー！,Thanksー!
+0000000000000,少年,"そっちのおねーさんは、
+ちゃんと練習しとけよー！","And you over there, miss!
+Make sure you practiceー!"
+3025013020130,にちか,…………,…………
+3025013020140,にちか,……あ,...Oh.
+3025013020150,にちか,おはようございます……！,Good morning...!
+3025013020160,美琴,おはよう,Good morning.
+3025013020170,美琴,野球、上手なんだね,You're good at baseball.
+3025013020180,にちか,え……！,Eh...!
+3025013020190,にちか,"いや……
+全然、全然そんなことないです","No...
+I'm really, really not."
+3025013020200,にちか,投げ返しただけなので,I just threw it back.
+3025013020210,美琴,でも、私はうまくできなかったから,But I couldn't get it right.
+3025013020220,にちか,"あ……
+そう、ですか────","Oh...
+I... see────"
+3025013020230,にちか,…………,…………
+3025013020240,にちか,"……キャッチボールぐらいなら、
+いつでも付き合います！","...If you just want to play catch,
+I'd be happy to join you anytime!"
+3025013020250,にちか,──って、まぁ……できたところで、って感じですけど,"──I mean, well...
+I'm not sure it'd be all that useful, though."
+3025013020260,美琴,"……ううん、いつか必要になるかもしれない
+今度、教えてくれる？","...No, I might need it someday.
+Could you teach me sometime?"
+3025013020270,にちか,……は、はい,...Y-yes.
+3025013020271,にちか＆美琴,………………,………………
+3025013020280,にちか,いい天気ですねー,"Nice weather, isn't itー?"
+3025013020290,美琴,うん,Yeah.
+3025013020300,off,この空はどこまで……,How far...
+3025013020310,off,いつまで────青いのかな,and for how long────will this sky stay blue?
+3025013020320,off,空はどこまで広がっているのか,How far does the sky stretch?
+3025013020330,off,昇り続けることはできるのか,Can we keep rising?
+3025013020340,off,"もし辿り着いたとして、
+そこにもステージはあるのか","If we make it that far,
+will there be a stage there, too?"
+3025013020350,off,その青は、どんな青なのか,What kind of blue would it be?
+3025013020360,off,ずっとずっと空は青いままなのか,Will the sky stay blue forever and ever?
+3025013020370,off,"空が雲に覆われたとしても、
+それでも……私、たちは──────","Even if clouds cover the sky,
+even then... I... we──────"
+3025013020380,にちか,あっ、あれ……,"Oh, wait..."
+3025013020390,美琴,どうしたの？,What is it?
+3025013020400,にちか,雨、降ってきてません？,Is it starting to rain?
+3025013020410,美琴,"あ……本当だね
+晴れているのに","Oh... You're right.
+Even though it's sunny."
+3025013020420,にちか,"あー
+30％って言ってたのにー","Aw...
+They said there was only a 30% chanceー."
+3025013020430,美琴,……残念だね,...That's too bad.
+3025013020440,にちか,"……とにかく走りましょ！
+すぐそこにコンビニあるので","...Come on, let's run!
+There's a convenience store right over there."
+3025013020450,にちか,あ、足元気を付けてくださいね！,"Oh, and watch your step!"
+3025013020460,美琴,……お互いにね,...You too.
+3025013020470,にちか,……それじゃ、行きましょうか,"...Shall we go, then?"
+3025013020480,美琴,うん、行こう,"Yeah, let's go."
+info,produce_events/302501302.json,,
+Translator,eDen,,

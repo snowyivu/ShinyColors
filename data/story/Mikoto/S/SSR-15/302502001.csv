@@ -1,0 +1,60 @@
+id,name,text,trans
+0000000000000,プロデューサー,本当になんでもいいのか……？,You'd really be happy with anything...?
+3025020010010,美琴,うん、なんでも,"Yeah, anything."
+0000000000000,プロデューサー,でも、せっかくの誕生日なんだからさ,"But it's your birthday, after all."
+3025020010020,美琴,本当に大丈夫だから,"It's fine, really."
+3025020010030,美琴,だって、プレゼントは気持ちが大事なんじゃない？,Isn't it the thought that counts?
+0000000000000,プロデューサー,"はは……
+貰う側にそれを言われると、あげる側の立場がな……","Haha... When the person getting the gift says that,
+where does that leave the one giving it...?"
+3025020010040,美琴,私は何を貰っても嬉しいから,I'll be happy with whatever you give me.
+0000000000000,プロデューサー,なんか……ありがとうな,Well... thanks.
+0000000000000,プロデューサー,"まあ、店はいっぱいあるわけだし……
+ちょっと歩いてみようか","There are plenty of shops here, anyway...
+Want to walk around a bit?"
+3025020010050,美琴,そうだね,"Yeah, let's."
+0000000000000,プロデューサー,あ、そこの店はどうだろう,"Ah, how about that shop over there?"
+3025020010060,美琴,雑貨店、だね,It's a variety store.
+0000000000000,プロデューサー,"プレゼントが決まらなくても
+アイディアは浮かびそうだ","Even if we can't settle on a gift,
+we might get some ideas."
+3025020010070,美琴,いいかもしれない,It might be worth a look.
+0000000000000,プロデューサー,よし、ここに入ってみよう,"All right, let's go in."
+3025020010080,美琴,わかった,Okay.
+0000000000000,プロデューサー,不思議な物が多いな……,They've got a lot of unusual stuff in here...
+3025020010090,美琴,お店の雰囲気には合っていると思う,I think it suits the feel of the shop.
+0000000000000,プロデューサー,"たしかに……
+雑多なようでいて、どこか共通点があるというか","True...
+It's a real mix, but somehow it all goes together."
+3025020010100,美琴,"これだけ物があるなら
+何かひとつくらい見つかりそうだね","With this much stuff here,
+we should be able to find at least one thing."
+0000000000000,プロデューサー,はは……見つけないと,Haha... I'd better find something.
+0000000000000,プロデューサー,思っていたよりも色々あるな……,There's more to choose from than I thought...
+0000000000000,プロデューサー,"なんでもって言ってたけど
+たとえば、こういうサングラスでもいいのか？","You said anything was fine.
+Even a pair of sunglasses like these?"
+3025020010110,美琴,もちろん,Of course.
+3025020010120,美琴,でも、サイズが合わないのは困るかな,"It might be a problem if they don't fit, though."
+0000000000000,プロデューサー,"いや、サイズというか
+そもそもパーティー用のサングラスなんだけど……","Well, it's not so much the size.
+These are meant for parties..."
+3025020010130,美琴,試着してみてもいい？,Can I try them on?
+0000000000000,プロデューサー,えっ,Eh?
+3025020010140,美琴,サイズは問題なさそう,They seem to fit fine.
+3025020010150,美琴,どう？,How do I look?
+0000000000000,プロデューサー,あ、いや、どうっていうか──,"Ah, well... how do I put this──"
+0000000000000,プロデューサー,……！,...!
+0000000000000,プロデューサー,……か、かっこいい,...C-cool.
+3025020010160,美琴,そう？,You think so?
+0000000000000,プロデューサー,……冗談のつもりだったのに,"...I only meant it as a joke, but..."
+0000000000000,プロデューサー,外した時のギャップがかっこいいな……,"It's pretty cool how your whole look changes
+when you take them off..."
+3025020010170,美琴,じゃあ、これにしてもらおうかな、プレゼント,"Maybe these could be my present, then."
+0000000000000,プロデューサー,待ってくれ、さすがにこれは……！,"Hold on, I don't know about these...!"
+0000000000000,プロデューサー,……と思ったけど、意外とアリなのか……？,"...On second thought, maybe they could work...?"
+0000000000000,プロデューサー,でも、パーティー用サングラスがプレゼントって……,But party sunglasses as a birthday present...
+0000000000000,プロデューサー,うーん……,Hmm...
+3025020010180,美琴,……なんでもいいのに,...I really would be happy with anything.
+info,produce_events/302502001.json,,
+Translator,eDen,,

@@ -1,0 +1,49 @@
+id,name,text,trans
+00000000000000,プロデューサー,"（ふぅ、あと少しだ……
+なんとか今日中に終わればいいんだけど……）","(Phew, almost done...
+I hope I can finish this today...)"
+20000250010010,美琴,お疲れ様、プロデューサー,"Hey, Producer."
+00000000000000,プロデューサー,"……美琴？
+びっくりしたよ、お疲れ様","...Mikoto?
+You startled me. Hey."
+20000250010020,美琴,これ、差し入れ,I brought you something.
+00000000000000,プロデューサー,"えっ？
+差し入れ、って……","Huh?
+You brought me something...?"
+20000250010030,美琴,いつも練習中に持ってきてくれるでしょ？,"You always bring me things when I'm practicing, right?"
+20000250010040,美琴,今日はプロデューサーが残業しているみたいだったから,"You seemed to be working late today, so..."
+00000000000000,プロデューサー,"あはは……気を遣わせちゃったな
+ありがとう、助かるよ","Ahaha... Sorry to make you worry about me.
+Thanks, I appreciate it."
+20000250010050,美琴,どれがいい？,Which would you like?
+20000250010060,美琴,"水、スポーツドリンク
+コーヒー、エナジードリンク──","Water, a sports drink,
+coffee, an energy drink──"
+00000000000000,プロデューサー,そんなに買ったのか！？,You bought that many?!
+20000250010070,美琴,残業中に何を飲むかわからなかったから,I didn't know what you drink when you work late.
+00000000000000,プロデューサー,"はは、ありがとうな
+じゃあ、コーヒーにしようかな","Haha, thanks.
+I think I'll have the coffee, then."
+00000000000000,プロデューサー,残りは明日いただくことにするよ,I'll have the rest tomorrow.
+20000250010080,美琴,わかった,Okay.
+20000250010090,美琴,飲まないものは冷蔵庫に入れておくね,I'll put the ones you're not drinking in the fridge.
+00000000000000,プロデューサー,ああ、助かるよ,"Thanks, that helps."
+00000000000000,プロデューサー,よし、ラストスパートだ……,"All right, one last push..."
+00000000000000,プロデューサー,あれ、提出物か？,"Oh, is that something you need to hand in?"
+20000250010100,美琴,"うん
+邪魔だった？","Yeah.
+Am I in the way?"
+00000000000000,プロデューサー,"いや、全然邪魔ではないけど……
+美琴まで残業してるみたいだ","No, not at all...
+But now it looks like you're working late too."
+20000250010110,美琴,そう？,Does it?
+20000250010120,美琴,"せっかくだから
+プロデューサーの頑張る姿を見ておきたくて","Since I'm here,
+I wanted to see you working hard."
+00000000000000,プロデューサー,はは……それは、気を抜くわけにはいかないな,Haha... Then I'd better not slack off.
+00000000000000,プロデューサー,お互い、頑張って終わらせよう,Let's both do our best to finish up.
+20000250010130,美琴,そうだね,Yeah.
+20000250010140,美琴,もう少しだけ、頑張ろう,Let's keep going just a little longer.
+00000000000000,プロデューサー,おう！,Yeah!
+info,produce_events/2000025001.json,,
+Translator,eDen,,

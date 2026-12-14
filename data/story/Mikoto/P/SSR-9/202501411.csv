@@ -1,0 +1,71 @@
+id,name,text,trans
+2025014110010,美琴,１、２、３、４────,"1, 2, 3, 4────"
+0000000000000,プロデューサー,（うん、確かに調子は良さそうだ）,"(Yeah, she really does seem to be doing well.)"
+0000000000000,プロデューサー,"どうでしたか？
+一週間、できる限り休養を取っていたのですが……","How did she do?
+She got as much rest as she could this past week..."
+0000000000000,トレーナー,『うん、まったく問題なさそうだった』,"“Yeah, she seemed perfectly fine.”"
+0000000000000,トレーナー,"『前よりもさらに熱が入っているような
+気がするけど……しっかり見ていてあげて』","“She seems even more driven than before, though...
+Keep a close eye on her.”"
+0000000000000,プロデューサー,"もちろんです
+ありがとうございました","Of course.
+Thank you."
+0000000000000,プロデューサー,（水だけ置いて帰ろう）,(I'll just leave her some water and head out.)
+2025014110020,美琴,…………,…………
+2025014110030,美琴,……プロデューサー？,...Producer?
+0000000000000,プロデューサー,え、美琴……？,Eh? Mikoto...?
+2025014110040,美琴,"……？
+どうして驚くの？","...?
+Why are you surprised?"
+0000000000000,プロデューサー,集中しているから気づかないと思ったよ,"You were so focused, I didn't think you'd notice me."
+2025014110050,美琴,"集中はしているけど
+気づく余裕もあったみたい","I was focused,
+but I guess I could still tell you were there."
+2025014110060,美琴,"調子がいいんだと思う
+休んだおかげかな","I think I'm in good form.
+Maybe the rest helped."
+2025014110070,美琴,ありがとう、プロデューサー,"Thank you, Producer."
+0000000000000,プロデューサー,いや、無茶なことを聞いてくれた美琴のおかげだ,"No, you deserve the credit, Mikoto.
+I asked a lot of you, and you went along with it."
+0000000000000,プロデューサー,一週間、大変だっただろ？,"That was a tough week, wasn't it?"
+2025014110080,美琴,……そうだね,...Yeah.
+2025014110090,美琴,"アイドルのことを考えないって
+こんなに大変なことだったんだね","I didn't realize how hard it would be
+to put being an idol out of my mind."
+0000000000000,プロデューサー,はは……そうだよな,Haha... I bet.
+0000000000000,プロデューサー,何か心境の変化はあったか？,Did the break change how you feel about anything?
+2025014110100,美琴,ううん,No.
+2025014110110,美琴,やることは変わらないから,What I need to do is still the same.
+0000000000000,プロデューサー,"そうか
+でも、休んでもらえてよかった","I see.
+Still, I'm glad you got some rest."
+0000000000000,プロデューサー,"美琴がやりすぎてると思ったら
+また休養のスケジュールを考えるよ","If I think you're overdoing it,
+I'll work another break into your schedule."
+2025014110120,美琴,プロデューサーが止めてくれるなら、安心だね,"I feel better knowing you'll stop me, Producer."
+0000000000000,プロデューサー,それが俺の仕事だからな,"That's my job, after all."
+2025014110130,美琴,頼りにしてるね,I'm counting on you.
+2025014110140,美琴,……そろそろ練習再開しようかな,...I think I'll get back to practice now.
+0000000000000,プロデューサー,あ、ごめんな,"Ah, sorry."
+0000000000000,プロデューサー,……少しだけ、見ていってもいいか？,...Mind if I stay and watch for a bit?
+2025014110150,美琴,……構わないけど,...I don't mind.
+0000000000000,プロデューサー,"ありがとう
+それじゃ、頑張ってくれ","Thanks.
+Give it your best."
+2025014110160,美琴,１、２、３、４────,"1, 2, 3, 4────"
+2025014110170,美琴,（前よりも、調子がいい……）,(I'm in better form than before...)
+2025014110180,美琴,…………,…………
+2025014110190,美琴,（ありがとう、プロデューサー）,"(Thank you, Producer.)"
+2025014110200,美琴,（これで、もっと練習できる）,(Now I can practice even more.)
+0000000000000,プロデューサー,美琴、そろそろ──,"Mikoto, it's about time──"
+2025014110210,美琴,１、２、３、４────,"1, 2, 3, 4────"
+0000000000000,プロデューサー,はは……さすがに集中してるな……,Haha... You really are focused now...
+0000000000000,プロデューサー,"（本当に大変なことになりそうだったら
+俺が無理やりにでも止めないとな……）","(If it looks like things are getting out of hand,
+I'll have to step in and make her stop...)"
+0000000000000,プロデューサー,（美琴は無理をしたがるだろうけど）,"(She'll probably want to keep pushing herself, though.)"
+2025014110220,美琴,…………,…………
+2025014110230,美琴,…………,…………
+info,produce_events/202501411.json,,
+Translator,eDen,,

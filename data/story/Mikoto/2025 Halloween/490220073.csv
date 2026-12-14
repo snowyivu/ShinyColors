@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,"A pumpkin pie fragrance, huh──"
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(I took the free sample without thinking... Still...
+That's unusual...Something for the season, I guess...?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Well, since I have it,
+I might as well give it a try...!"
+0000000000000,プロデューサー,────────え？,────────Huh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"When I came to, I was in an unfamiliar room."
+0000000000000,off,"目の前には異世界の美琴
+──どうやらまた迷い込んでしまったらしい","Before me stood Mikoto from another world.
+──Apparently, I'd wandered into it again."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","I checked the only door, hoping to escape,
+but it was locked. I needed a code to open it."
+0000000000000,off,"『番号が知りたいなら、私と勝負してくれる？』と
+美琴は言った────","""If you want the code, will you play against me?""
+Mikoto asked────"
+4902200730010,美琴,──残念だけど、ここからは出られないの,"──Unfortunately, you can't leave."
+0000000000000,プロデューサー,そんな……！,No...!
+4902200730020,美琴,"君が勝ったら出してあげる
+でも、私が勝ったら──","If you win, I'll let you out.
+But if I win──"
+4902200730030,美琴,その魂、いただくね,I'll take your soul.
+4902200730040,美琴,────じゃあ、始めようか,"────Shall we begin, then?"
+info,special_communications/490220073.json,,
+Translator,eDen,,

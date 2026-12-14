@@ -1,0 +1,93 @@
+id,name,text,trans
+0000000000000,プロデューサー,よし、こんなもんか,"All right, that should do it."
+0000000000000,プロデューサー,チェック終わり……っと,And... I'm done checking.
+2025012030010,美琴,おはよう、プロデューサー,"Good morning, Producer."
+0000000000000,プロデューサー,おはよう、美琴,"Good morning, Mikoto."
+2025012030020,美琴,それ、ファンレター？,Are those fan letters?
+0000000000000,プロデューサー,"ああ、そうだよ
+ちょうどいいところに来てくれた","Yeah, they are.
+You came at just the right time."
+2025012030030,美琴,見てもいい？,Can I take a look?
+0000000000000,プロデューサー,もちろん,Of course.
+2025012030040,美琴,ありがとう,Thank you.
+2025012030050,美琴,…………,…………
+2025012030060,美琴,…………,…………
+2025012030070,美琴,あ……,Oh...
+2025012030080,美琴,この人、懐かしい,It's been a while since I heard from her.
+0000000000000,プロデューサー,知ってる人か？,Someone you know?
+2025012030090,美琴,"うん
+何度か手紙を書いてくれていた人","Yeah.
+She's written to me a few times."
+2025012030100,美琴,そっか……モデル目指すの、やめちゃったんだ,I see... She stopped trying to become a model.
+0000000000000,プロデューサー,モデル──,A model──
+2025012030110,美琴,"うん
+いつも、モデルになりたいって書いていたの","Yeah.
+She always wrote about wanting to be a model."
+0000000000000,プロデューサー,……どうして、やめちゃったんだろうな,...I wonder why she stopped.
+2025012030120,美琴,"結婚が一番のきっかけだったみたいだけど……
+他に理由は書いていないね","Sounds like getting married was the main reason...
+She doesn't mention any others."
+2025012030130,美琴,"『モデルを目指していた時の努力は無駄じゃなかったし
+今は幸せなんです』だって","She says, ""The work I put into trying to become
+a model wasn't wasted, and I'm happy now."""
+0000000000000,プロデューサー,"……そうか
+幸せならよかった","...I see.
+I'm glad she's happy."
+2025012030140,美琴,……そうだね,...Yeah.
+2025012030150,美琴,あとは、世間話,The rest is just small talk.
+2025012030160,美琴,"毎年楽しみにしていたクリスマスマーケットに
+行けなくなったんだって","She says she can't go to the Christmas market
+she looks forward to every year."
+2025012030170,美琴,出産が近いみたい,Sounds like her baby's due soon.
+0000000000000,プロデューサー,おお、それはおめでたい,"Oh, that's great news."
+0000000000000,プロデューサー,美琴はクリスマスマーケット、行ったことあるか？,"Have you ever been to a Christmas market, Mikoto?"
+2025012030180,美琴,たぶん、ないと思う,I don't think I have.
+0000000000000,プロデューサー,"そうか
+それなら、一度くらい行ってみてもいいかもしれないな","I see.
+Then maybe it'd be worth going once."
+2025012030190,美琴,"うん
+毎年楽しみにしている人がいるくらいだから","Yeah.
+Some people look forward to it every year, after all."
+2025012030200,美琴,──手紙にも書いてある,"──She mentions it in her letter, too."
+2025012030210,美琴,何もしなくても、いるだけで楽しい空間なんだって,"She says it's fun just to be there,
+even if you don't do anything."
+select,,俺もそう思うよ,I think so too.
+select,,それに──,And besides──
+select,,行きたくなったか？,Does that make you want to go?
+0000000000000,プロデューサー,"公園とか、広場とか……
+そういうところをクリスマスっぽく飾ってさ","Parks, town squares, places like that...
+They decorate them for Christmas."
+0000000000000,プロデューサー,"そして、クリスマスらしいごちそうを食べて楽しむんだ
+歌やダンスの催し物なんかもあるぞ","Then you can enjoy some festive food.
+They have singing and dancing shows, too."
+2025012030220,美琴,歌やダンス──……,Singing and dancing──...
+2025012030230,美琴,そうなんだ,I see.
+2025012030240,美琴,"それは少し、興味があるかも
+調べてみるね","I might be a little interested in that.
+I'll look it up."
+0000000000000,プロデューサー,"はは……
+おう！","Haha...
+Yeah!"
+0000000000000,プロデューサー,息抜きになりそうだ,It sounds like a nice way to unwind.
+2025012030250,美琴,プロデューサーは、行ってみたい？,"Do you want to go, Producer?"
+0000000000000,プロデューサー,"ああ
+たまには行ってみるのもいいな","Yeah.
+It'd be nice to go once in a while."
+0000000000000,プロデューサー,美琴はどうだ？,"What about you, Mikoto?"
+2025012030260,美琴,"そうだね
+少し、気になるかも","Hmm...
+I guess I'm a little curious."
+0000000000000,プロデューサー,近場でやってたら行きやすいんだけどな……,It'd be easier to go if there was one nearby...
+2025012030270,美琴,うん,Yeah.
+2025012030280,美琴,"もし近くでやっていたら
+考えてみようかな","If there's one nearby,
+maybe I'll think about going."
+2025012030290,美琴,……どうだろう,...I'm not sure.
+2025012030300,美琴,少しだけ気になるかな,"I'm a little curious, though."
+0000000000000,プロデューサー,"友だちと行ってもいいし、ひとりで行ってもいい
+全然ハードルは高くないイベントだよ","You can go with friends or by yourself.
+It's the kind of event you can just drop by."
+2025012030310,美琴,そうなんだ,I see.
+2025012030320,美琴,……考えておくね,...I'll think about it.
+info,produce_events/202501203.json,,
+Translator,eDen,,

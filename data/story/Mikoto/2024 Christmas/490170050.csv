@@ -1,0 +1,34 @@
+id,name,text,trans
+4901700500010,美琴,さっき抽選券をもらったの,I got a raffle ticket earlier.
+0000000000000,プロデューサー,"おお、いいじゃないか
+その抽選はどこでやってるんだ？","Oh, nice!
+Where are they holding the raffle?"
+4901700500020,美琴,ネットですぐに結果がわかるみたい,Looks like I can check the result online right away.
+4901700500030,美琴,"結果が出たら
+サービスカウンターで賞品と引き換えるんだって","It says once I know the result, I can take the ticket
+to the service counter to claim my prize."
+0000000000000,プロデューサー,"へぇ……
+今ってそういう感じなんだな","Huh...
+So that's how they do it now."
+0000000000000,プロデューサー,ちなみに一等はなんだ？,"What's first prize, by the way?"
+4901700500040,美琴,温泉旅行のペアチケット,A trip for two to the hot springs.
+0000000000000,プロデューサー,温泉かぁ、当たってるといいな……！,"The hot springs, huh? I hope that's what you won...!"
+4901700500050,美琴,じゃあ、確認してみるね,"I'll check, then."
+0000000000000,プロデューサー,おう……緊張するな,Yeah... Now I'm nervous.
+4901700500060,美琴,結果、出たみたい,Looks like the result is in.
+0000000000000,プロデューサー,……どうだった？,...What did you get?
+4901700500070,美琴,"四等……
+サンタとトナカイのペアマグカップ","Fourth prize...
+A pair of mugs. One with Santa, one with a reindeer."
+0000000000000,プロデューサー,"おぉ……四等でもすごいな……
+よかった……","Oh... Fourth prize is still pretty good...
+I'm glad you won..."
+4901700500080,美琴,"片方あげるね
+ペアで貰えるみたいだから","You can have one.
+It looks like I get both."
+0000000000000,プロデューサー,いいのか？,Are you sure?
+4901700500090,美琴,"うん
+サンタとトナカイ、どっちがいい？","Yeah.
+Which would you like, Santa or the reindeer?"
+info,special_communications/490170050.json,,
+Translator,eDen,,

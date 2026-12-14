@@ -1,0 +1,113 @@
+id,name,text,trans
+0000000000000,プロデューサー,……あ,...Oh.
+2025012010010,美琴,どうかした？,What is it?
+0000000000000,プロデューサー,いや、雪が降ってるなと思って,"Oh, I just noticed it's snowing."
+2025012010020,美琴,……本当だね,...You're right.
+0000000000000,プロデューサー,もうすっかり冬だな,"Winter's really set in now, huh?"
+0000000000000,プロデューサー,"美琴、寒くないか？
+寒ければ、確かここにカイロが──","Aren't you cold, Mikoto?
+If you are, I think there's a hand warmer here──"
+2025012010030,美琴,ううん、大丈夫,"No, I'm fine."
+0000000000000,プロデューサー,"そうか？
+それならよかったよ","You sure?
+That's good, then."
+2025012010040,美琴,──……,──……
+2025012010050,美琴,素足に、スカート……,Bare legs and a skirt...
+0000000000000,プロデューサー,ん？　スカート？,Hm? A skirt?
+2025012010060,美琴,タイツを履いていない子がいる,There's a girl over there without tights.
+0000000000000,プロデューサー,"ああ、ほんとだ
+すごいな……こんな寒い日に……","Oh, you're right.
+Impressive... on a day this cold..."
+2025012010070,美琴,……寒くないのかも,...Maybe she isn't cold.
+2025012010080,美琴,"昔、同級生にもそういう子がいたの
+名前も顔も……思い出せないけど","I had a classmate like that once.
+I can't remember her name or face, though..."
+0000000000000,プロデューサー,"印象だけ記憶に残ってる同級生っているよなあ
+俺もクラスメイト全員の名前を言えるかどうか……","Sometimes an impression is all that sticks.
+I'm not sure I could name all my classmates either..."
+2025012010090,美琴,プロデューサーは友だちが多かったんだね,"You must've had a lot of friends, Producer."
+2025012010100,美琴,"名前を忘れていないのは、
+友だちだからでしょ？","You remember their names
+because they were your friends, right?"
+0000000000000,プロデューサー,"そういうもんかな……
+──美琴はどうだったんだ？　友だちは多い方だったか？","You think so...?
+──What about you, Mikoto? Did you have many friends?"
+2025012010110,美琴,"……どうなんだろう
+あまり覚えていないな","...I wonder.
+I don't remember much."
+0000000000000,プロデューサー,"……つまり、友だちを作る暇もないくらい
+自分の目標のために必死だったってことかな","...So maybe you were trying so hard to reach your goal
+that you didn't have time to make friends?"
+2025012010120,美琴,"そうなのかな
+必死になっていた覚えはないけど","Was I?
+I don't remember trying that hard, though."
+0000000000000,プロデューサー,"じゃあ、まじめだったんだな！
+勉強とか──","Then you must've been pretty diligent!
+Studying and all that──"
+2025012010130,美琴,勉強は、そこまでしていなかったけど,"I didn't study all that much, though."
+0000000000000,プロデューサー,そ、そうか……,I-I see...
+2025012010140,美琴,……ありがとう、プロデューサー,"...Thanks, Producer."
+2025012010150,美琴,フォローしてくれて,For trying to make me feel better.
+0000000000000,プロデューサー,"あ、いや……そんなつもりは
+無理やり褒めたわけじゃないんだ","Oh, no... I didn't mean it like that.
+I wasn't just saying it to be nice."
+0000000000000,プロデューサー,"嘘を言ったわけでもないし……
+前向きに考えているだけというか","I wasn't lying, either...
+I guess I'm just looking on the bright side."
+2025012010160,美琴,そうなんだ,I see.
+0000000000000,プロデューサー,そう、ポジティブ思考ってやつだよ,"Yeah, it's called positive thinking."
+2025012010170,美琴,ポジティブ思考……,Positive thinking...
+2025012010180,美琴,それって、本心では違うことを思っているの？,Does that mean you think something else deep down?
+0000000000000,プロデューサー,本心……そうか、そういう考え方もできるのか,Deep down... I see how you could take it that way.
+0000000000000,プロデューサー,"本心が違うこともあるかもしれないけど
+ポジティブに解釈した方が上手く回ることが多いらしいんだ","You might think something else deep down,
+but they say things tend to go more smoothly
+if you look at them in a positive light."
+2025012010190,美琴,そういうものなんだ,So that's how it works.
+2025012010200,美琴,すごいね、プロデューサーは,"That's impressive, Producer."
+select,,試しにやってみるか？,Want to give it a try?
+select,,"そんなに難しい
+ものじゃないぞ",It's not that hard.
+select,,……ありがとうな,...Thanks.
+2025012010210,美琴,……どうすればいいの？,...How do I do it?
+0000000000000,プロデューサー,"そうだな……
+例えば──『でも』をつけてみるとか","Let's see...
+For example──you could add the word ""but."""
+0000000000000,プロデューサー,"今日は仕事で失敗した。でも、失敗して学んだから
+またひとつ成長した……こんな感じでさ","I failed at work today. But I learned from that failure,
+so I've grown a little... Something like that."
+2025012010220,美琴,そっか,Okay.
+2025012010230,美琴,"……今日はレッスンができなかった
+でも────","...I couldn't get a lesson in today.
+But────"
+2025012010240,美琴,…………でも……──,...But...──
+2025012010250,美琴,……ごめんなさい、私には難しいみたい,...I'm sorry. I'm having a hard time with this.
+0000000000000,プロデューサー,"いやいや……！
+急には難しかったよな、ははは……！","No, no...!
+It's hard to do on the spot, isn't it? Hahaha...!"
+0000000000000,プロデューサー,たいていのことは、成長に結び付ければポジティブになる,"You can find something positive in most things
+if you look at how they've helped you grow."
+2025012010260,美琴,成長？,Grow?
+0000000000000,プロデューサー,"例えば、失敗はしたけど成長の糧になった──
+みたいな感じでさ","For example, ""I failed, but it helped me grow""──
+something like that."
+0000000000000,プロデューサー,──ほら、これでポジティブ思考になった,──See? That's positive thinking.
+2025012010270,美琴,"……取り返しのつかない失敗をしたときは
+どうすればいいの？","...If you make a mistake you can't undo,
+what are you supposed to do?"
+0000000000000,プロデューサー,"えっ……それは……
+どうすればいいんだろうな……？","Huh... Well...
+What are you supposed to do then...?"
+2025012010280,美琴,"……やっぱり難しそう
+ポジティブ思考って","...It does sound hard after all.
+Positive thinking, I mean."
+0000000000000,プロデューサー,フォローをしてくれて,For trying to make me feel better.
+2025012010290,美琴,……フォローをしたつもりはないけど,"...I wasn't trying to make you feel better, though."
+2025012010300,美琴,本当に、すごいと思っただけ,I really was just impressed.
+0000000000000,プロデューサー,そ、そうか……！,I-I see...!
+0000000000000,プロデューサー,"はは……
+俺たち、さっきのやりとりと逆のことをしてるな","Haha...
+Looks like our roles are reversed this time."
+0000000000000,プロデューサー,なんとなく、美琴にしてやられた気分だよ,"I kind of feel like you got the better of me, Mikoto."
+info,produce_events/202501201.json,,
+Translator,eDen,,

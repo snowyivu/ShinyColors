@@ -1,0 +1,96 @@
+id,name,text,trans
+3025026020010,美琴,バス、少ないんだね,"The buses don't come very often, do they?"
+3025026020020,にちか,"そうですねー……！
+──ちょっと詳しい時間、調べてみますね……","They don't...!
+──Let me check the exact times..."
+3025026020030,にちか,えーっと……,Umm...
+3025026020040,にちか,"バスで移動して、電車に乗って……？
+新幹線の駅までは──","So we take the bus, then get on a train...?
+And to get to the Shinkansen station, it'll take──"
+3025026020050,にちか,あ……,Ah...
+3025026020060,美琴,間に合う？,Will we make it?
+3025026020070,にちか,……ギリ、です,...Just barely.
+3025026020080,美琴,タクシーは？,What about a cab?
+3025026020090,にちか,なんかこの辺、アプリ対応してないみたいで……！,Looks like the taxi app doesn't work out here...!
+3025026020100,にちか,"あー……だからスタッフさん、
+タクシー呼んでくれてたんですね……","Ah... so that's why the crew
+called a cab for us..."
+3025026020110,美琴,困ったね,That's a problem.
+3025026020120,美琴,泊まっていく？,Should we stay the night?
+3025026020130,にちか,えっ────,Eh────?
+3025026020140,にちか,"いやいやいや……！
+ふ、普通に明日の予定もありますし──！","No, no, no...!
+W-we've got plans tomorrow, too──!"
+3025026020150,にちか,"でも、泊まりか……
+始発とかで帰ればいける……？","But if we stayed over...
+could we make it back in time on the first train...?"
+3025026020160,にちか,ちょ、ちょっと調べてみますね……！,L-let me check...!
+3025026020170,にちか,"──あー、ダメです！
+歩いていけるとこにホテルないみたいです……！","──Ah, no luck!
+Looks like there aren't any hotels we can walk to...!"
+3025026020180,美琴,そうなんだ,I see.
+3025026020190,美琴,じゃあ、野宿かな,Then I guess we'd sleep outside.
+3025026020200,にちか,の、野宿……──？,S-sleep outside...──?
+3025026020210,にちか,ぜっっったい、ダメです──！,Absolutely not──!
+3025026020220,美琴,そっか,Okay.
+3025026020230,美琴,それなら、間に合わせないとね,Then we'll have to make that train.
+3025026020240,にちか,はい……！,Yes...!
+3025026020250,にちか,"乗り換えの時に、ちょっと……
+いや、大分、早歩きになると思いますけど","We'll have to walk a little fast when we transfer...
+Well, pretty fast, actually."
+3025026020260,美琴,大丈夫,That's fine.
+3025026020270,美琴,急ごう,Let's hurry.
+3025026020280,にちか,ですね……！,Right...!
+3025026020281,にちか＆美琴,…………,…………
+3025026020290,にちか,……間に、合った──,...We... made it──
+3025026020300,美琴,人、少ないね,There aren't many people here.
+3025026020310,にちか,……ですね,"...No, there aren't."
+3025026020320,にちか,遅くなっちゃいましたね……,It's gotten pretty late...
+3025026020330,美琴,そうだね,It has.
+3025026020340,美琴,でも、帰りのタクシー、戻ってみてよかった,"Still, I'm glad we had the cab turn around
+on our way home."
+3025026020350,美琴,"どんな子ども時代を過ごしたのか
+想像できたから","It helped me picture what it was like
+for them growing up."
+3025026020360,にちか,……ですね,...Me too.
+3025026020370,美琴,いい公園だった,It was a nice park.
+3025026020380,にちか,……はい,...Yes.
+3025026020390,美琴,散歩の時間は長かったね,We did spend a long time walking.
+3025026020400,美琴,野宿になるところだった,We almost had to sleep outside.
+3025026020410,にちか,"……させません
+野宿なんて",...I wouldn't let you sleep outside.
+3025026020420,美琴,そうなんだ,I see.
+3025026020430,美琴,星が見えるかもしれないのに,"We might get to see the stars, though."
+3025026020440,にちか,"……──
+それでもダメです","...──
+Even so, no."
+3025026020450,にちか,"それに、星だったら……
+別にいつでも──","Besides, the stars...
+we can see those anytime──"
+3025026020460,美琴,"ううん
+シーズで見るの","No.
+I mean seeing them together, as SHHis."
+3025026020470,にちか,…………,…………
+3025026020480,にちか,"……なら、
+野宿もあり、かもです──","...In that case,
+maybe sleeping outside wouldn't be so bad──"
+3025026020490,にちか,あの、公園で……,At that park...
+3025026020500,美琴,うん,Yeah.
+3025026020510,にちか,"あっ──
+美琴さーん、こっちです！　乗り換えなので……！","Ah──
+Mikoto-san, this way! We change trains here...!"
+3025026020520,美琴,先、歩いてくれる？,Could you walk ahead of me?
+3025026020530,にちか,"えっ、はい……
+わかりました……！","Eh? Yes...
+Okay...!"
+3025026020540,にちか,"じゃあ、次は──
+あっちのエスカレーター、乗りますね！","Okay, next──
+we'll take that escalator over there!"
+3025026020550,美琴,うん、上？,Okay. Going up?
+3025026020560,にちか,上です,"Yes, up."
+3025026020570,美琴,目線,Eye level.
+3025026020580,にちか,え……,Eh...?
+3025026020590,にちか,…………！！,......!!
+3025026020600,美琴,ちょうどいい高さ,Just the right height.
+info,produce_events/302502602.json,,
+Translator,eDen,,

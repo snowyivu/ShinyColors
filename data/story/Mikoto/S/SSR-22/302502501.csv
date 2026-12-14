@@ -1,0 +1,65 @@
+id,name,text,trans
+3025025010010,美琴,…………,…………
+0000000000000,プロデューサー,『ごめん、美琴！』,"“Sorry, Mikoto!”"
+0000000000000,プロデューサー,『到着、遅れるみたいだ……！』,“Looks like I'll be getting in late...!”
+3025025010020,美琴,『わかった』,	“Okay.”
+0000000000000,プロデューサー,『何度も遅延してごめんな……！』,“Sorry about all these delays...!”
+3025025010030,美琴,『気にしないで』,“Don't worry about it.”
+3025025010040,美琴,『プロデューサーのせいじゃないから』,"“It's not your fault, Producer.”"
+3025025010050,美琴,『ロビーのベンチで待っているね』,“I'll wait for you on a bench in the lobby.”
+3025025010060,美琴,…………,…………
+0000000000000,プロデューサー,美琴、お待たせ────,"Mikoto, sorry to keep you waiting────"
+0000000000000,プロデューサー,美琴……！？,Mikoto...!?
+3025025010070,美琴,ん……,Mm...
+0000000000000,プロデューサー,"返信がないと思ったら
+なんてところで寝てるんだ……！","I was wondering why you hadn't texted back.
+What a place to fall asleep...!"
+3025025010080,美琴,プロデューサー……？,Producer...?
+3025025010090,美琴,飛行機が遅延していたから,Because your flight was delayed.
+0000000000000,プロデューサー,いや、そういうことじゃなくて──,"No, that's not what I meant──"
+3025025010100,美琴,私、どれくらい寝ていたんだろう,I wonder how long I was asleep.
+0000000000000,プロデューサー,あっ……！,Ah...!
+3025025010110,美琴,……思っていたより寝ていたみたい,...Looks like I slept longer than I thought.
+3025025010120,美琴,もうすぐ日付が変わるね,It's almost midnight.
+0000000000000,プロデューサー,み、美琴……！,M-Mikoto...!
+0000000000000,プロデューサー,誕生日、おめでとう！,Happy birthday!
+3025025010130,美琴,……そんなに勢いよく言わなくてもいいのに,...You didn't have to say it in such a rush.
+0000000000000,プロデューサー,日付が変わる前に、言いたくて……,I wanted to say it before midnight...
+3025025010140,美琴,ありがとう、プロデューサー,"Thank you, Producer."
+0000000000000,プロデューサー,そうだ、これ,"Oh, right. Here you go."
+0000000000000,プロデューサー,"お土産なんだけど……
+日本の音楽雑誌とか入れてある","I brought you a few souvenirs...
+Japanese music magazines and things like that."
+3025025010150,美琴,わざわざよかったのに,You didn't have to go to all that trouble.
+3025025010160,美琴,"私も何かお礼をしないとね
+プロデューサー、明日の予定は決まっている？","I should do something for you in return.
+Do you have plans for tomorrow, Producer?"
+0000000000000,プロデューサー,"明日は用事があるんだ……
+せっかく会えたのにごめんな","I've got something to take care of tomorrow...
+Sorry, especially since we finally got to meet up."
+3025025010170,美琴,そうなんだ,I see.
+3025025010180,美琴,"……なんだか、今日のプロデューサー
+謝ってばかりだね","...You keep saying you're sorry today, Producer."
+0000000000000,プロデューサー,はは、そうかもな……,"Haha, I guess I do..."
+0000000000000,プロデューサー,"俺のために時間を割いてくれたのに、無駄に待たせたし
+大したこともできていないと思ってさ……","You made time for me, and I just kept you waiting.
+I feel like I haven't done much for you..."
+3025025010190,美琴,"ううん、気にしないで
+プロデューサーの顔が見れただけでも十分だから","No, don't worry about it.
+Just getting to see you is enough for me."
+0000000000000,プロデューサー,…………！,......!
+0000000000000,プロデューサー,（気を遣わせてしまった……！）,(Now I've made her feel like she has to reassure me...!)
+3025025010200,美琴,元気そうでよかった,I'm glad to see you're doing well.
+0000000000000,プロデューサー,ち、ちょっと待ってくれ……！,W-wait a second...!
+3025025010210,美琴,…………？,......?
+0000000000000,プロデューサー,"うん……なんとかなりそうだ
+やっぱり、明日も会えないか……？","Yeah... I think I can make it work.
+Could we meet up again tomorrow after all...?"
+3025025010220,美琴,私はいいけど……大丈夫？,"That's fine with me, but... are you sure?"
+0000000000000,プロデューサー,ああ、なんとか時間を作るよ,Yeah. I'll find a way to make time.
+0000000000000,プロデューサー,美琴に誕生日プレゼントを買いたいんだ……！,"I want to buy you a birthday present, Mikoto...!"
+3025025010230,美琴,別に、いいのに,"You don't have to, you know."
+3025025010240,美琴,でも、プロデューサーがそこまで言うなら……,"But if you insist, Producer..."
+3025025010250,美琴,プレゼント、楽しみにしているね,"I'll look forward to my present, then."
+info,produce_events/302502501.json,,
+Translator,eDen,,
