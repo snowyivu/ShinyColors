@@ -127,16 +127,16 @@ TrueEnd達成数,﻿True Ends Completed
 すっすみません……！\n今の、忘れてください,I-I'm sorry...\nPlease pretend that never happened.
 えっへへ～！\nだーれだっ☆,Ehehe～!\nWhooo is it☆
 正解っ☆　甘奈でした～！\nプロデューサーさんなら当ててくれるって、信じてたよ☆,"Correct, it was me!\nProducer-san, I knew you'd guess it right☆"
-えっ……？　\n本当にわからなかったわけじゃない……よね……？,"Huh? You knew it was me and you're just toying\nwith me... aren't you?"
+えっ……？　\n本当にわからなかったわけじゃない……よね……？,Huh? You knew it was me and you're just toying\nwith me... aren't you?
 だーれだ……,Whooo is it...?
-はい……\nわたし……です……♪,"Right...\nIt's... me...♪"
+はい……\nわたし……です……♪,Right...\nIt's... me...♪
 ふふ……ふふふっ……！\nもう一回……です……！,Hehe... Heheheh...!\nTry again...!
-──だぁれだ\n……ハズレのときは覚悟してくださいねー,"Who am I? You'd better prepare yourself if you guess wrong..."
+──だぁれだ\n……ハズレのときは覚悟してくださいねー,Who am I? You'd better prepare yourself if you guess wrong...
 正解ですー\n……んー、正解ってなんか物足りないですねー,"You got it right. …Hmm, your answer was boring."
 ふふー、ハズレですー\nバツとして、お菓子一年分を要求しまぁす,Fufu～ You guessed wrong! I expect a year's worth of snacks from you as punishment.
-アナタの後ろにいるのは……\nフフ、『だーれだ』,"Who's behind you?\nHeh. Try and guess."
+アナタの後ろにいるのは……\nフフ、『だーれだ』,Who's behind you?\nHeh. Try and guess.
 さすが、大正解だ。声か、話し方か、それとも……\nなんて、理由を聞くのは野暮かな,"Well, your answer was correct.\nIt's probably from my voice, or the way I talk, or...\nI don't think it'd be fair for you to answer."
-おや、わからなかったかい？\nそれなら私の声をもっと聞き、もっと覚えてもらわないとね,"Oh? Couldn't you tell? I'll have to get you much more\naccustomed to my voice then..."
+おや、わからなかったかい？\nそれなら私の声をもっと聞き、もっと覚えてもらわないとね,Oh? Couldn't you tell? I'll have to get you much more\naccustomed to my voice then...
 だーれだっ？,Whooo is it?
 おおっ、最低限のヒントでよくできました！\nそう！　Ｐたんの三峰です！,"Ooh, well done guessing with the small hints!\nCorrect! I'm P-tan's Mitsumine!"
 ありゃー、残念！　わかってもらえなかったかぁ\n三峰、悲しいな～,Ooof. Nope! You didn't recognise me? Mitsumine's sad!
@@ -239,8 +239,8 @@ W.I.N.G.編 ミドル,W.I.N.G. Mode Middle
 G.R.A.D.編,G.R.A.D. Mode
 Landing Point編,Landing Point Mode
 S.T.E.P.編,S.T.E.P. Mode
-say "Halo"編,say "Halo" Mode
-say "Halo"用,say "Halo"
+"say ""Halo""編","say ""Halo"" Mode"
+"say ""Halo""用","say ""Halo"""
 共通,Common
 習得可能なスキルがありません,No Skills Available
 プロデュース選択,Produce Selection
@@ -1469,49 +1469,49 @@ Visual\nボーナスUP,Visual Pos.\nBonus UP
 全アイドルの体力減少量を5%軽減,Reduce Stamina Consumption of all Idols by 5%
 全アイドルの体力減少量を2%軽減,Reduce Stamina Consumption of all Idols by 2%
 ユニット単独ライブに向けた準備を通してアイドルを成長させることができます。ライブでパフォーマンスする楽曲の熟練度を上げて、ユニット単独ライブを成功させましょう！,Raise idols through preparation for the unit solo live. Improve your skills with deep music performance study and make your unit solo live a success!
-"歌唱力の熟練度獲得量が2倍(1週)","2x Vocal Proficiency Gains (1wk)"
-"安定感の熟練度獲得量が2倍(1週)","2x Stability Proficiency Gains (1wk)"
-"表現力の熟練度獲得量が2倍(1週)","2x Expressiveness Proficiency Gains (1wk)"
-"集中力の熟練度獲得量が2倍(1週)","2x Focus Proficiency Gains (1wk)"
-"団結力の熟練度獲得量が2倍(1週)","2x Teamwork Proficiency Gains (1wk)"
-"楽曲サポートボーナスの熟練度獲得量が3倍(1週)","3x Music Support Bonus Proficiency Gains (1wk)"
-"体力の消費量が増加(中)、レッスンのすべての熟練度獲得量が2倍(1週)","Fatigue Drain Increased(Med),2x All Lesson Proficiency Gains (1wk)"
-"お仕事のすべての熟練度獲得量が2倍(1週)","2x All Work Proficiency Gains (1wk)"
-"歌唱力の熟練度獲得量が2倍(2週)","2x Vocal Proficiency Gains (2wk)"
-"安定感の熟練度獲得量が2倍(2週)","2x Stability Proficiency Gains (2wk)"
-"表現力の熟練度獲得量が2倍(2週)","2x Expressiveness Proficiency Gains (2wk)"
-"楽曲サポートボーナスの熟練度獲得量が3倍(2週)","3x Music Support Bonus Proficiency Gains (2wk)"
-"体力の消費量が増加(小)、すべての熟練度獲得量が2倍(1週)","Fatigue Drain Increased(Small),2x All Proficiency Gains (1wk)"
-"集中力の熟練度獲得量が4倍(2週)","4x Focus Proficiency Gains (2wk)"
-"団結力の熟練度獲得量が4倍(2週)","4x Teamwork Proficiency Gains (2wk)"
-"楽曲サポートボーナスの熟練度獲得量が5倍(2週)","5x Music Support Bonus Proficiency Gains (2wk)"
-"トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が4倍(2週)","Trouble Rate+5%,4x All Vocal Lesson Proficiency Gains (2wk)"
-"トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が4倍(2週)","Trouble Rate+5%,4x All Dance Lesson Proficiency Gains (2wk)"
-"トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が4倍(2週)","Trouble Rate+5%,4x All Visual Lesson Proficiency Gains (2wk)"
-"集中力の熟練度獲得量が2倍(2週)","2x Focus Proficiency Gains (2wk)"
-"団結力の熟練度獲得量が2倍(2週)","2x Teamwork Proficiency Gains (2wk)"
-"トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が2倍(2週)","Trouble Rate+5%,2x All Vocal Lesson Proficiency Gains (2wk)"
-"トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が2倍(2週)","Trouble Rate+5%,2x All Dance Lesson Proficiency Gains (2wk)"
-"トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が2倍(2週)","Trouble Rate+5%,2x All Visual Lesson Proficiency Gains (2wk)"
-"歌唱力の熟練度獲得量が4倍(2週)","4x Vocal Proficiency Gains (2wk)"
-"安定感の熟練度獲得量が4倍(2週)","4x Stability Proficiency Gains (2wk)"
-"表現力の熟練度獲得量が4倍(2週)","4x Expressiveness Proficiency Gains (2wk)"
-"お仕事のすべての熟練度獲得量が4倍(1週)","4x All Work Proficiency Gains (1wk)"
-"体力の消費量が増加(小)、すべての熟練度獲得量が2倍(2週)","Fatigue Drain Increased(Small),2x All Proficiency Gains (2wk)"
-"トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が2倍(1週)","Trouble Rate+5%,2x All Vocal Lesson Proficiency Gains (1wk)"
-"ボーカルレッスンのすべての熟練度獲得量が3倍(1週)","3x All Vocal Lesson Proficiency Gains (1wk)"
-"体力の消費量が増加(小)、レッスンのすべての熟練度獲得量が5倍(1週)","Fatigue Drain Increased(Small),5x All Lesson Proficiency Gains (1wk)"
-"トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が2倍(1週)","Trouble Rate+5%,2x All Dance Lesson Proficiency Gains (1wk)"
-"ダンスレッスンのすべての熟練度獲得量が3倍(1週)","3x All Dance Lesson Proficiency Gains (1wk)"
-"トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が2倍(1週)","Trouble Rate+5%,2x All Visual Lesson Proficiency Gains (1wk)"
-"ビジュアルレッスンのすべての熟練度獲得量が3倍(1週)","3x All Visual Lesson Proficiency Gains (1wk)"
-"ビジュアルレッスンのすべての熟練度獲得量が3倍(2週)","3x All Visual Lesson Proficiency Gains (2wk)"
-"ラジオの収録のすべての熟練度獲得量が3倍(1週)","3x Radio Show Proficiency Gains (1wk)"
-"トークイベントのすべての熟練度獲得量が3倍(1週)","3x Talk Show Proficiency Gains (1wk)"
-"レッスンのすべての熟練度獲得量が2倍(1週)","2x All Lesson Proficiency Gains (1wk)"
-"レッスンのすべての熟練度獲得量が4倍(1週)","4x All Lesson Proficiency Gains (1wk)"
-"すべての熟練度獲得量が3倍(1週)","3x All Proficiency Gains (1wk)"
-"雑誌の撮影のすべての熟練度獲得量が3倍(1週)","3x Photoshoot Proficiency Gains (1wk)"
+歌唱力の熟練度獲得量が2倍(1週),2x Vocal Proficiency Gains (1wk)
+安定感の熟練度獲得量が2倍(1週),2x Stability Proficiency Gains (1wk)
+表現力の熟練度獲得量が2倍(1週),2x Expressiveness Proficiency Gains (1wk)
+集中力の熟練度獲得量が2倍(1週),2x Focus Proficiency Gains (1wk)
+団結力の熟練度獲得量が2倍(1週),2x Teamwork Proficiency Gains (1wk)
+楽曲サポートボーナスの熟練度獲得量が3倍(1週),3x Music Support Bonus Proficiency Gains (1wk)
+体力の消費量が増加(中)、レッスンのすべての熟練度獲得量が2倍(1週),"Fatigue Drain Increased(Med),2x All Lesson Proficiency Gains (1wk)"
+お仕事のすべての熟練度獲得量が2倍(1週),2x All Work Proficiency Gains (1wk)
+歌唱力の熟練度獲得量が2倍(2週),2x Vocal Proficiency Gains (2wk)
+安定感の熟練度獲得量が2倍(2週),2x Stability Proficiency Gains (2wk)
+表現力の熟練度獲得量が2倍(2週),2x Expressiveness Proficiency Gains (2wk)
+楽曲サポートボーナスの熟練度獲得量が3倍(2週),3x Music Support Bonus Proficiency Gains (2wk)
+体力の消費量が増加(小)、すべての熟練度獲得量が2倍(1週),"Fatigue Drain Increased(Small),2x All Proficiency Gains (1wk)"
+集中力の熟練度獲得量が4倍(2週),4x Focus Proficiency Gains (2wk)
+団結力の熟練度獲得量が4倍(2週),4x Teamwork Proficiency Gains (2wk)
+楽曲サポートボーナスの熟練度獲得量が5倍(2週),5x Music Support Bonus Proficiency Gains (2wk)
+トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が4倍(2週),"Trouble Rate+5%,4x All Vocal Lesson Proficiency Gains (2wk)"
+トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が4倍(2週),"Trouble Rate+5%,4x All Dance Lesson Proficiency Gains (2wk)"
+トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が4倍(2週),"Trouble Rate+5%,4x All Visual Lesson Proficiency Gains (2wk)"
+集中力の熟練度獲得量が2倍(2週),2x Focus Proficiency Gains (2wk)
+団結力の熟練度獲得量が2倍(2週),2x Teamwork Proficiency Gains (2wk)
+トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が2倍(2週),"Trouble Rate+5%,2x All Vocal Lesson Proficiency Gains (2wk)"
+トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が2倍(2週),"Trouble Rate+5%,2x All Dance Lesson Proficiency Gains (2wk)"
+トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が2倍(2週),"Trouble Rate+5%,2x All Visual Lesson Proficiency Gains (2wk)"
+歌唱力の熟練度獲得量が4倍(2週),4x Vocal Proficiency Gains (2wk)
+安定感の熟練度獲得量が4倍(2週),4x Stability Proficiency Gains (2wk)
+表現力の熟練度獲得量が4倍(2週),4x Expressiveness Proficiency Gains (2wk)
+お仕事のすべての熟練度獲得量が4倍(1週),4x All Work Proficiency Gains (1wk)
+体力の消費量が増加(小)、すべての熟練度獲得量が2倍(2週),"Fatigue Drain Increased(Small),2x All Proficiency Gains (2wk)"
+トラブル率が+5%、ボーカルレッスンのすべての熟練度獲得量が2倍(1週),"Trouble Rate+5%,2x All Vocal Lesson Proficiency Gains (1wk)"
+ボーカルレッスンのすべての熟練度獲得量が3倍(1週),3x All Vocal Lesson Proficiency Gains (1wk)
+体力の消費量が増加(小)、レッスンのすべての熟練度獲得量が5倍(1週),"Fatigue Drain Increased(Small),5x All Lesson Proficiency Gains (1wk)"
+トラブル率が+5%、ダンスレッスンのすべての熟練度獲得量が2倍(1週),"Trouble Rate+5%,2x All Dance Lesson Proficiency Gains (1wk)"
+ダンスレッスンのすべての熟練度獲得量が3倍(1週),3x All Dance Lesson Proficiency Gains (1wk)
+トラブル率が+5%、ビジュアルレッスンのすべての熟練度獲得量が2倍(1週),"Trouble Rate+5%,2x All Visual Lesson Proficiency Gains (1wk)"
+ビジュアルレッスンのすべての熟練度獲得量が3倍(1週),3x All Visual Lesson Proficiency Gains (1wk)
+ビジュアルレッスンのすべての熟練度獲得量が3倍(2週),3x All Visual Lesson Proficiency Gains (2wk)
+ラジオの収録のすべての熟練度獲得量が3倍(1週),3x Radio Show Proficiency Gains (1wk)
+トークイベントのすべての熟練度獲得量が3倍(1週),3x Talk Show Proficiency Gains (1wk)
+レッスンのすべての熟練度獲得量が2倍(1週),2x All Lesson Proficiency Gains (1wk)
+レッスンのすべての熟練度獲得量が4倍(1週),4x All Lesson Proficiency Gains (1wk)
+すべての熟練度獲得量が3倍(1週),3x All Proficiency Gains (1wk)
+雑誌の撮影のすべての熟練度獲得量が3倍(1週),3x Photoshoot Proficiency Gains (1wk)
 プロデューサーさんのペースに合わせて\n営業先を選んでくださいね～,Please choose a job according\nto your own playstyle～
 所持枠を超えているものは自動的に破棄されます,Items over max capacity will be destroyed
 アイドル同士でノウハウを教えあいながら、最高の今を作っていきます。レッスンやお仕事、オーディションやライブを通してエキシビションの舞台を成功させましょう！,"While teaching Know-How between fellow idols, create the very best. Make the exhibition stage a success through lessons, work, auditions, and lives!"
@@ -1552,59 +1552,59 @@ W.I.N.G.攻略ミッション,W.I.N.G. Missions
 W.I.N.G.優勝を目指そう,Aim for W.I.N.G. Victory
 W.I.N.G.攻略ミッションをすべて達成すると\n編成強化の役に立つガシャチケットを10枚獲得！,Completing all of the W.I.N.G. Missions will reward you\nwith a 10x Gacha Ticket to strengthen your units!
 廻る歯車、運命の瞬間,"Spinning Gears, Moments of Destiny"
-五色 爆発！合宿 クライマックス！,"Five Colors Explosion! Climax Girls Training Camp!"
+五色 爆発！合宿 クライマックス！,Five Colors Explosion! Climax Girls Training Camp!
 満開、アルストロメリア流幸福論─つなぐ・まごころ・みっつ─,"Full Bloom, Alstroemeria-style Theory of Happiness\n─Connecting, Sincerity, Three─"
 季節は蝉が鳴き出す頃。\nアルストロメリアのもとに\nタウン誌用のロケ取材が舞い込んだ。\n仕事は順調。しかし互いを思いやるあまり、\nもう一歩の距離が詰められない3人の心は、\nちょっぴり意外な場所を舞台に、\n絡まってはほぐれ、結び直される。\n新しい本、銃身、りんご飴……\n忘れられない、優しい夏。\n\n動き出すALSTROEMERIA。,"In the season when cicadas cry,\nAlstroemeria is faced with\nan on-site interview for a town magazine.\nWork progresses. But, their three hearts,\nhearts that care as if they are joined,\nunravel in an unexpected place,\nonly to wrap around one another yet again.\nA new book, a gun barrel, a candied apple...\nThey will never forget this wonderful summer.\n\nAlstroemeria has come alive."
-夏は短し海でしょ！乙女たち,"Summer's Short Sea!"
+夏は短し海でしょ！乙女たち,Summer's Short Sea!
 真夜中発、ハロウィンワールドの旅人,"From Midnight, Halloween Traveler"
-オペレーション・サンタ！～包囲せよ２８３プロ～,"Operation Santa! ～Siege on 283Pro～"
-新春！２８３式かるた大全,"New Year! 283 Karuta Encyclopedia"
-MAGIA L'Antica ～アンティーカの5つの魔法～,"MAGIA L'Antica ～5 Magics of L'Antica～"
+オペレーション・サンタ！～包囲せよ２８３プロ～,Operation Santa! ～Siege on 283Pro～
+新春！２８３式かるた大全,New Year! 283 Karuta Encyclopedia
+MAGIA L'Antica ～アンティーカの5つの魔法～,MAGIA L'Antica ～5 Magics of L'Antica～
 完録、クエストロメリア！ ～サイコロ編～,"Questroemeria, Recorded! ～Dice Compilation～"
-"今回のお仕事は旅番組。\n行き先も食事もミッションも、なんとすべてがサイコロ任せ！\n気ままなアルストロメリア・ジャーニーの鍵を握るのは\n──3人でのK♡P♡T！？\n\n3つの♡で、春色ハッピー・ベルを鳴らしましょう ♪","Alstroemeria is on a travel show.\nWhere they go, what they do,\nand what they eat is all decided by dice!\nThe key to this ""Alstroemeria Journey""...\n―――is their K♡P♡T!?\n\nThey will ring the bell of spring\nwith their hearts♪"
-サマー・ミーツ・ワンダーランド,"Summer Meets Wonderland"
-十五夜「おもちをつこう」,"Full Moon [Let's Make Mochi]"
-ミルキィウェイ61-世界と世界がまじわる夜に-,"Milky Way 61 - The Night Two Worlds Collide"
+今回のお仕事は旅番組。\n行き先も食事もミッションも、なんとすべてがサイコロ任せ！\n気ままなアルストロメリア・ジャーニーの鍵を握るのは\n──3人でのK♡P♡T！？\n\n3つの♡で、春色ハッピー・ベルを鳴らしましょう ♪,"Alstroemeria is on a travel show.\nWhere they go, what they do,\nand what they eat is all decided by dice!\nThe key to this ""Alstroemeria Journey""...\n―――is their K♡P♡T!?\n\nThey will ring the bell of spring\nwith their hearts♪"
+サマー・ミーツ・ワンダーランド,Summer Meets Wonderland
+十五夜「おもちをつこう」,Full Moon [Let's Make Mochi]
+ミルキィウェイ61-世界と世界がまじわる夜に-,Milky Way 61 - The Night Two Worlds Collide
 きよしこの夜、プレゼン・フォー・ユー！,"Silent Night, Presentation For You!"
-［MAKING］スノー・マジック！,"[MAKING] Snow Magic!"
+［MAKING］スノー・マジック！,[MAKING] Snow Magic!
 階段の先の君へ,"To You, Atop the Stairs"
-薄桃色にこんがらがって,"Tangled Up in Light Pink"
+薄桃色にこんがらがって,Tangled Up in Light Pink
 「私、甘奈ちゃんと甜花ちゃんのこと\nライバルだって思ってるから────」\n\n早春の２８３プロに舞い込んだとある仕事が、\nアルストロメリア一同の心を揺らす\n\nアイドルとして前に進みたい……\nしかし互いの優しさがもつれあい、\n彼女たちは立ち止まってしまう\n\n「頑張れ、アルストロメリア」\n\nいい時も悪い時も越えて、\n新しい季節はやってくる────,"""Right now, I consider the both\nof you to be my rivals────""\n\n283Pro is given a job in early spring,\nand it shakes the hearts of Alstroemeria.\n\nThey want to progress as idols...\nBut they find themselves standing still,\ntangled up in their kindness.\n\n""Do your best, Alstroemeria""\n\nA new season will arrive,\nonce both the good and bad times pass."
-ストーリー・ストーリー,"Story Story"
-天塵,"Heavenly Dust"
-アジェンダ２８３,"AGENDA 283"
-ゴシップ・キャンディ！-魔法の本とおかしな食べ物-,"Gossip Candy! -Magical Books and Strange Food-"
-流れ星が消えるまでのジャーニー,"Journey Until the Shooting Stars Disappear"
+ストーリー・ストーリー,Story Story
+天塵,Heavenly Dust
+アジェンダ２８３,AGENDA 283
+ゴシップ・キャンディ！-魔法の本とおかしな食べ物-,Gossip Candy! -Magical Books and Strange Food-
+流れ星が消えるまでのジャーニー,Journey Until the Shooting Stars Disappear
 出会った日のこと覚えているよ\nたくさんの時間を過ごしたね\n\nキミたちが忘れたとしても\n覚えているから\n\n大丈夫だよ、安心して\n\n流れ星が消えるまで\n一緒に、少しだけ旅をしよう,"I remember the day we met.\nA lot of time has passed since then.\n\n""Even if you have forgotten,\nI remember.""\n\nIt's okay, be at ease.\n\nLet us go on a short journey together,\nuntil the shooting stars disappear."
-海へ出るつもりじゃなかったし,"We Didn't Mean to Go to Sea"
-見て見ぬふりをすくって,"I'll Pretend I Didn't See Your Save"
-アンカーボルトソング,"Anchor Bolt Song"
+海へ出るつもりじゃなかったし,We Didn't Mean to Go to Sea
+見て見ぬふりをすくって,I'll Pretend I Didn't See Your Save
+アンカーボルトソング,Anchor Bolt Song
 あの日もこんな雨だった\n\n今日とおんなじ音のする\n今日とおんなじ匂いのする\n\nあの日もこんな雨だったのに\n\nそれはいつかのほうが綺麗で\n次も綺麗かどうかは知らない\n\nそれでも降るわ、それは必ず,"It rained like this on that day too.\n\nWe can hear the same sounds.\nWe can smell the same smells.\n\nIt rained like this on that day too but...\n\nWe didn't know if another day would be\nprettier, or if the next would even be\npretty at all.\n\nBut surely the rain will still fall."
-OO-ct.　──ノー・カラット,"OO-ct. ──No Carat"
-アイムベリーベリーソーリー,"I'm very very sorry."
-さざなみはいつも凡庸な音がする,"Ripples Always Sound So Mundane"
-感光注意報,"Photosensitivity Warning"
-はこぶものたち,"The Ones That Carry On"
+OO-ct.　──ノー・カラット,OO-ct. ──No Carat
+アイムベリーベリーソーリー,I'm very very sorry.
+さざなみはいつも凡庸な音がする,Ripples Always Sound So Mundane
+感光注意報,Photosensitivity Warning
+はこぶものたち,The Ones That Carry On
 心が泣きそうな時に聞いた歌\n笑い声が聞けない時に消すテレビ\n\nありがとう、の乾いた音色\nおめでとう、をためらうくちびる\n\n客席にいるわたし\nスポットライトを浴びるあなた\n\nそれから……膨らんだ春のつぼみ\n\n愛を贈ろう\n花の種が風に乗るように\n\nすべての名もなき人たちへ,"A song you listened to when your heart wept.\nA TV you turn off when you can't listen\nto laughter.\n\nThe dry tone of a ""thank you""\nThe hesitant lips of a ""congratulations""\n\nI am in the stands\nYou are in the spotlight\n\nFrom there... the buds of spring grew.\n\nLet us send our love,\nLike the flower seeds that ride the wind,\n\nTo all of those without a name."
-モノラル・ダイアローグス,"monaural dialogues"
-天檻,"Heaven's Cage"
-ロング・ログ・エンドロール,"Long Logue Endroll"
-線たちの12月,"The December of Lines"
+モノラル・ダイアローグス,monaural dialogues
+天檻,Heaven's Cage
+ロング・ログ・エンドロール,Long Logue Endroll
+線たちの12月,The December of Lines
 私たちのためのフレーズ,The Phrases Meant for Us
 ふわふわのクリーム\nさくさくのサブレ\nショートケーキ、チーズタルト、モンブラン\nあまくやさしく、たわいないことを話す日々\nオリジナルのアルストロメリアの動きを学び、踊るAI\nAIストロメリアが開発される\n『もっと、アルストロメリアらしさを』\n彼女たちのための詞を綴りながら、3人は──,"A fluffy cream\nA crispy biscuit\nShortcake, Cheese Tart, Mont Blanc\nThe days where they can sweetly chat\nA dancing AI, learning about Alstroemeria\nThis ""AI-stroemeria"" is developed\n""Put more of your Alstroemeria-ness""\nWriting phrases meant for these girls,\nthe three of them──"
-セヴン#ス,"Seven#th"
+セヴン#ス,Seven#th
 ワールプールフールガールズ,Whirlpool Fool Girls
 ヒカリと夜の音楽、またはクロノスタシス,"Light and Music of the Night, or Chronostasis"
 "もしも世界の裏にいても、\n今は指先ひとつできみにつながる\n\n声が聞ける、姿が見える\n
 ほんとうだ──まるで隣にいるみたい\n\n記憶よりもあざやかに、\n写真があの日を残してくれる\n\nもうさよならなんて言葉はいらないね\nずっと　ずっと　いっしょだね\n\nほんとうだ──未来にはしあわせしかないんだね\n\nだから……うん\nそれは、あたたかくて、さみしくて、やさしい","Even if you're on the other side of the earth,\nnowadays we can get connected with just a touch of\na finger.\n\nI can hear you, and even see you...\nIt's so real──It feels like you're really here next to me.\n\nPhotographs can portray those days vividly, \nway more than how I remembered it.\n\nWe don't need to say words like 'goodbye', right?\nWe're going to be together, forever and ever, right?\n\nYeah, you're right──there's only happiness for\nus in the future.\n\nThat's why...... Yeah.\nIt feels... warm... and lonely, yet it's so kind."
-月が焦がれる太陽／月,"The Moon That Burns for the Sun / Moon"
+月が焦がれる太陽／月,The Moon That Burns for the Sun / Moon
 彼女から見るその人は、間違いなく太陽だった\n\nせっかくの翼がダメになってしまわないようにと\n眩しさから目をそらす\n\n憧れているままでは越えられない,"There's no denying it—\nin her eyes, that person shined like the sun\n\nShe turned from its blinding light, fearing\nher hard-earned wings would all come undone\n\nShe can't rise above when dazzled by the\nlight she won't let go of"
 綺羅星ルックバック,KIRABOSHI LOOKBACK
-バイ・スパイラル,"Bi-Spiral"
+バイ・スパイラル,Bi-Spiral
 好きの満ち欠け,The Waxing and Waning of Love
 あなたを抑えられたら\nそれほど楽なことはないだろう\n\nあなたを知らなかったら\nもっと穏やかでいられただろう\n\nあなたという気持ちは\n本当に──,I wish I could keep you here...\nIf only it were that easy\n\nMaybe I'd feel more at ease...\nIf I had never known you.\n\nThe feelings I feel towards you...\nAre really──
-いきどまりの自由,"Dead End's Freedom"
-【配信！】おはこんばんストロメリア！,"[Streaming!] Good Mornight-stroemeria!"
+いきどまりの自由,Dead End's Freedom
+【配信！】おはこんばんストロメリア！,[Streaming!] Good Mornight-stroemeria!
 【重大発表！】\n\nいつも、当チャンネルにて配信を\nお楽しみいただいている視聴者の皆様に、ご報告です！\n\nこの度、アイドルとして活躍中である\n『アルストロメリア』の皆さんが、期間限定で配信活動を始めます！\n\n可愛く、可憐な花のような3人の配信は、癒されること間違いなし！\n\n是非、チェックしてくださいね！,"[Big News!]\n\nReporting to all of you who always\nsupport this channel's streams with anticipation!\n\nThe idol unit known as ""Alstroemeria""\nwill be streaming here for a limited time collaboration!\n\nThe three of these adorably cute girls are sure to heal your woes!\n\nPlease come watch!"
 冬が灯る先,Where Winter Lights Up
 とまりかぜの春たちは,The Springs in the Pausing Wind
@@ -1649,25 +1649,25 @@ SPRING PARTY 2020 カウントダウンミニコミュ,SPRING PARTY 2020 Countdo
 つぎは「お仕事」について説明しますね〜,
 今明るく光っているのが「お仕事」です,
 お仕事の種類も３つあるんですよ\nそれぞれ「メンタル」「SP」「ファン」を\n増やすことが可能なんです,"There are also 3 types of work.\nIt's possible to increase ""Mental"", ""SP"", and\n""Fans"" with these."
-レッスン、お仕事にはそれぞれ\nサポートアイドルの皆さんがいます\n是非、一緒に行動して絆を深めていってくださいね～,"There are support idols in both lessons and\nwork. Please work together to\ndeepen your bonds～"
+レッスン、お仕事にはそれぞれ\nサポートアイドルの皆さんがいます\n是非、一緒に行動して絆を深めていってくださいね～,There are support idols in both lessons and\nwork. Please work together to\ndeepen your bonds～
 あ、プロデューサーさん、\n私がいることが気になりました？\nふふ。私はお手伝いをしているだけですよ\n,"Oh, Producer-san,\ndid you notice me?\nFufu. I'm just helping out."
 まれに、朝、アイドルから話しかけられることがありますよ,"Sometimes, the idols may talk to you in the morning."
 アイドルの心情を汲み取って\n適切な返答を「素早く答える」必要がありますので\n日頃からアイドルのことをよく見ててあげましょう～,"You'll need to consider the idol's feelings and\ngive a ""Quick-Time response."" Let's be sure to regularly\npay attention to the idols～"
 今回は私が適切な返答を教えてあげますね～,"This time, I'll give you the right response～"
 適切なコミュニケーションを取ると\n「アイドルのテンション」が上昇し\n「親愛度」を得ることができますよ～,"The right responses will increase the\nidol's ""Tension"" and ""Trust levels""～"
 さらに、アイドルとの信頼関係を築いていくと\n「思い出アピール」のレベルが上がります,"Furthermore, by increasing the idol's Trust\nlevel, their ""Memory Appeal"" level will increase."
-事務所ではアイドルとコミュニケーションを取ることが\nできるんですよ,"You're able to communicate with your idol in\nthe office."
+事務所ではアイドルとコミュニケーションを取ることが\nできるんですよ,You're able to communicate with your idol in\nthe office.
 ただ、プロデューサーさんならお分かりかと思いますが\n「節度のあるコミュニケーション」を\n心掛けてくださいね～,"However, as you may already know, please\ntry to ""communicate in moderation""～"
 こちらのアイドルとの絆を深めておきました\nさっそくラジオの収録に挑戦してみましょう～,
 プロデュース中の「シーズン」について説明しますね〜,"Here's an explanation of ""Seasons"" while producing〜"
-ファン人数と現在のアイドルランクは\nここを見て確認しましょう,"Look there to check your needed amount of\nFans and Idol Rank."
+ファン人数と現在のアイドルランクは\nここを見て確認しましょう,Look there to check your needed amount of\nFans and Idol Rank.
 次は「オーディション」について説明していきますね～,"Well then, I'll explain Auditions next～"
 オーディションに合格すると\n一度にたくさんのファンを獲得することができます\n果敢に挑戦していきましょう～,"In auditions, you can\nget a lot of fans at once.\nLet's boldly challenge them～"
 獲得できるファン人数は\nオーディションごとに決まっています\n下の吹き出し部分で確認できますよ～♪,
 各オーディションで獲得できるファン人数が異なるので\n確かめてみましょう,"The number of fans you gain from each Audition\nare different, let's check out the others～"
 ファン人数を多く獲得できるオーディションは\nその分、合格するのが難しくなるので注意しましょう,
 それでは最初のオーディションに戻ります,Let's go back to the first Audition.
-育てているアイドルの「得意ジャンル」と\n「流行１位のジャンル」が同じ時に挑戦することが\nオーディション成功のコツですよ～,"The key to audition success is challenging\nauditions when your idol's specialty and\n#1 trend are the same～"
+育てているアイドルの「得意ジャンル」と\n「流行１位のジャンル」が同じ時に挑戦することが\nオーディション成功のコツですよ～,The key to audition success is challenging\nauditions when your idol's specialty and\n#1 trend are the same～
 次に振り返りについて説明します,Next I'll explain Reminisce.
 プロデュース中に獲得した「SP」を使って\n新しいスキルなどを獲得することができるんですよ～,"You can use the ""SP"" you gain while producing\nto obtain new skils and more～"
 オーディションに挑戦する前には\n忘れずに「振り返り」をしましょうね,"Don't forget to ""Reminisce"" before trying\nout for an Audition."
@@ -1675,11 +1675,11 @@ SPRING PARTY 2020 カウントダウンミニコミュ,SPRING PARTY 2020 Countdo
 オーディションの直前はアイドルの\n緊張をほぐしてあげるのも、\nプロデューサーさんの大切な役目ですよ～,"Raising your idol's ""Tension"" value right before\nauditions is another important duty of yours～"
 オーディションは、他のライバルユニットと一緒に\n参加をします。「審査員」を一番多く満足させて\n「スターを獲得」し、１位を目指してくださいね♪,"You'll participate in auditions along with rival units.
 Earn ""Stars"" by filling the ""Judge"" bars, and aim for\nfirst place♪"
-他のライバルユニットも含め「スターの数」と\n「メンタル」を都度チェックしていきましょうね,"Let's always keep an eye on our rival's Star\nCount and our Mental stat."
+他のライバルユニットも含め「スターの数」と\n「メンタル」を都度チェックしていきましょうね,Let's always keep an eye on our rival's Star\nCount and our Mental stat.
 プロデュースユニットが所持している８つの\nライブスキルから３つがランダムに選出され、\n１ターンに１つを使うことができます,"Your produce unit has 8 Live Skills and\n3 will be randomly selected.
 You can use 1 per turn."
 まずは、1つ目の「スキル」選択してみましょう～,"First, let's choose the skill here～"
-選択した「スキル」と同じジャンルの\n「担当審査員」に使うと『好印象』を得られますので\n覚えておいてくださいね～,"Choosing a judge with the same specialty\nas your skill will get a good reaction.\nPlease keep this in mind～"
+選択した「スキル」と同じジャンルの\n「担当審査員」に使うと『好印象』を得られますので\n覚えておいてくださいね～,Choosing a judge with the same specialty\nas your skill will get a good reaction.\nPlease keep this in mind～
 審査員の方を選択すると\n「アピールメーター」が表示されます\n基本は「Perfect」の位置を狙っていきましょう,"Once you select a Judge, the ""Appeal Meter""\nwill appear. Typically, let's aim for a ""Perfect""!"
 今が「Perfect」チャンスの位置です\n本番では、うまく狙ってくださいね,"The position right now is your chance to\nhit a ""Perfect""!"
 「Vocal担当審査員」を選択しましょう～,"Well then, let's select the Vocal Judge～"
@@ -1691,11 +1691,11 @@ You can use 1 per turn."
 ３ターン目はこちらの「スキル」を\n選択してみてください,"For turn 3, please choose this skill."
 アピールメーターをTAPしてください\nふふ、そろそろ慣れてきましたか～？,"Please TAP the appeal meter.
 Hehe, are you getting used to it～?"
-思い出ゲージが溜まりましたよ\nプロデューサーさんとアイドルとのコミュニケーション\nによって、引き出された能力です,"Your Memory Appeal Gauge is full!\nIt's the ability drawn out by communicating\nwith your idol."
+思い出ゲージが溜まりましたよ\nプロデューサーさんとアイドルとのコミュニケーション\nによって、引き出された能力です,Your Memory Appeal Gauge is full!\nIt's the ability drawn out by communicating\nwith your idol.
 Goodのタイミングをうまく狙えると\n思い出アピールの力が「最大限」引き出されます,"If you can aim for a ""Good"" timing,\nyou'll get the ""Maximum"" power of the appeal!"
 「Good」をTAPしましょう\n本番では、しっかり狙っていきましょう,"Let's tap on ""Good"".\nAim well on the real thing!"
 プロデューサーさん、やりましたね～\n審査員を満足させることができたので\n「スター」を獲得することができましたよ\n,"Producer-san, you did it～\nYou were able to fill the Judge bar, so\nyou earned ""Stars""!"
-ライバルよりも「一番多くのスターを獲得」して\n１位を目指しましょう,"Let's aim for 1st place by earning\nmore stars than our rivals!"
+ライバルよりも「一番多くのスターを獲得」して\n１位を目指しましょう,Let's aim for 1st place by earning\nmore stars than our rivals!
 アイドルランクアップおめでとうございます\n各シーズン内にある「目標ランク」を必ず達成しましょうね,"Congrats on improving your idol rank. Be sure\nto reach the ""target rank"" before each season ends."
 最後にプロデュース『W.I.N.G.』の最後を飾る\n決勝戦について説明します,"Finally, I'll explain the final performance\nthat ends producing in ""W.I.N.G.""."
 『W.I.N.G.』決勝の週までスキップしておきましたよ〜,We skipped to the week of W.I.N.G. finals〜
@@ -1707,46 +1707,46 @@ Goodのタイミングをうまく狙えると\n思い出アピールの力が�
 『W.I.N.G.』でのプロデュース、お疲れ様でした♪\nそれでは、フェスアイドルを誕生させましょう～,"Good work producing in ""W.I.N.G.""♪\nNow, let's create a Fes Idol～"
 フェスアイドルの説明です,Here's an explanation of Fes Idols〜
 そしてフェスアイドル誕生の後\n条件を満たしていればTrueEndコミュが始まります,"Also, if certain conditions for the Fes Idol are\nmet, the True End commu will start."
-TrueEndコミュはご自身の力で\n確かめてみてくださいね～,"Please check out the True End\ncommu for yourself～"
+TrueEndコミュはご自身の力で\n確かめてみてくださいね～,Please check out the True End\ncommu for yourself～
 プロデュースのチュートリアルお疲れ様でした。\n続いて大きなゲームの流れを説明していきます～♪,"That ends this tutorial. After this,\nI'll continue to explain flow of the game～"
 ここプロデューサーデスクでは、アイドルを育成するための\nプロデュース業務を一覧できます,"Here is the Producer Desk, where you can see\nthe duties of producing idols."
 それでは……お待ちかねの\n「運命の出会いガシャ」にご案内しますね～,"Which means... I can teach you about\nthe long-awaited ""Fateful Meeting Gacha""～"
 「運命の出会いガシャ」はプロデューサーさんの\n好きなタイミングで引くことができます,"You can pull from the ""Fateful Meeting\nGacha"" whenever you choose to."
-ただし、１回しか引くことができないので\nタイミングはよく考えましょうね～,"But you can only use it once so\nplease keep that in mind～"
+ただし、１回しか引くことができないので\nタイミングはよく考えましょうね～,But you can only use it once so\nplease keep that in mind～
 チュートリアルの最後に\nお得な情報をお伝えしますね,
 画面上にあるこのボタンをタップしてください,Please tap the button over there.
 ここでは、達成することでフェザージュエルを獲得できる\nミッションを確認することができます,
-ぜひミッションに挑戦して\nフェザージュエルを獲得しちゃいましょう〜♪,"Be sure to do your missions and gain\nmore Feather Jewels〜♪"
+ぜひミッションに挑戦して\nフェザージュエルを獲得しちゃいましょう〜♪,Be sure to do your missions and gain\nmore Feather Jewels〜♪
 最後に補足です\n快適なプロデュースのために\nこちらを忘れずにやってくださいね〜,"One final note.
 To enjoy Producing more, please don't\nforget to do this～"
 余談ですが、「ほぼ全てのゲーム画面」に\n「？ボタン」が設置されていますよ\nわからないことがあったら、ここで確認をしてくださいね,"Please note that almost every game screen\nhas a ""?"" button. If you aren't sure about something,\nyou can find info there."
 もっとアイドルの育成方法について\n知りたい場合は初心者ミッションに挑戦してみてください,"If you would like to know more about producing\nidols, you can try the Beginner Missions."
 初心者ミッションをクリアすると\n素敵な報酬も獲得できますよ〜♪,"If you clear these missions, you'll
 get wonderful rewards〜♪"
-初心者ミッションはプロデューサーデスクから\n挑戦することができます,"Beginner Missions can also be attempted\nvia the Producer Desk."
+初心者ミッションはプロデューサーデスクから\n挑戦することができます,Beginner Missions can also be attempted\nvia the Producer Desk.
 さっそく初心者ミッションを\n体験してみましょう〜♪,"Without delay, let's explore\nthe Beginner Missions〜♪"
-ミニゲームやアイドルのプロフィールは\nこちらからいつでも確認可能ですよ〜,"Minigames and Idol Profiles can be\nchecked from there at any time〜"
+ミニゲームやアイドルのプロフィールは\nこちらからいつでも確認可能ですよ〜,Minigames and Idol Profiles can be\nchecked from there at any time〜
 「ユニット編成」について説明します,I'll explain Unit Organization〜
 ユニット編成はプロデュースを担当する\n「プロデュースアイドル」ひとりと,"In a Unit, the idol you're in charge of\nproducing will be this ""Produce Idol""."
 彼女をサポートする\n「サポートアイドル」５人の計６人を編成します,"You'll Produce with 6 girls, the other\n5 will be supporting your Produce Idol♪"
-プロデュースアイドルがどのような成長をするかは\n編成したサポートアイドルと\nスケジュールの組み方で左右されますよ～,"How your idol grows will depend on\nthe support idols you pick\nand the schedule you set～"
+プロデュースアイドルがどのような成長をするかは\n編成したサポートアイドルと\nスケジュールの組み方で左右されますよ～,How your idol grows will depend on\nthe support idols you pick\nand the schedule you set～
 編成するサポートアイドルをタップしてみましょう♪,Let's tap a Support Idol to set them♪
 例えばVocalが得意なプロデュースアイドルを\n育成したい場合には、「Vocal」に特化したスキルを\n多く持ったサポートアイドルを編成してみましょう～,"For example: if you have a Vocal-focused Produce\nIdol, you'll want to create a unit with a lot of\nVocal-focused Support Idols～"
 所持スキルを確認したい時は、\nアイドルのアイコンを長押しして詳細を表示してください,"To check their skills, please long press\nan idol's icon to see their details."
 はい、こちらの画面で確認できます♪,"Right, you can check them on this screen♪"
-「スキルパネル」はプロデュースアイドルが\nプロデュース中に覚えるためのものになります♪,"Your Produce Idol can learn a Support Idol's\nSkill Panel skills during a Produce run♪"
-「ライブスキル」はオーディションやライブで\n審査員にアピールする時に使用するスキルです,"Live Skills are skills used during auditions\nto appeal to the judges."
+「スキルパネル」はプロデュースアイドルが\nプロデュース中に覚えるためのものになります♪,Your Produce Idol can learn a Support Idol's\nSkill Panel skills during a Produce run♪
+「ライブスキル」はオーディションやライブで\n審査員にアピールする時に使用するスキルです,Live Skills are skills used during auditions\nto appeal to the judges.
 「パッシブスキル」は、ライブ中の審査員への\nアピール力をアップする効果や、プロデュースアイドルの\n基礎値上限をアップできたりするものです,"Passive skills include effects that
 increase your appeal power, or\nraise the limit of your base stats."
 続いてサポートアイドルの所持スキルを見てみましょう,"Next, let's look at the skills the Support knows."
 「所持スキル」は、サポートアイドルがプロデュース中に\n発動するスキルです。特訓やトレーニングでサポートアイ\nドルを強化することでスキルレベルがアップしますよ～,"Owned Skills are only active during a Produce\nrun. By evolving or training a support, these
 skills will level up～"
-「ライブスキル」は、オーディションやライブで\n審査員にアピールする時に使用するスキルです,"Live Skills are the appeals this idol\ncan use on judges during auditions or lives."
-「サポートスキル」はプロデュース中に\nレッスンやお仕事をサポートしてくれるスキルです♪,"Support Skills are skills that help out\nduring lessons and jobs in a Produce run♪"
+「ライブスキル」は、オーディションやライブで\n審査員にアピールする時に使用するスキルです,Live Skills are the appeals this idol\ncan use on judges during auditions or lives.
+「サポートスキル」はプロデュース中に\nレッスンやお仕事をサポートしてくれるスキルです♪,Support Skills are skills that help out\nduring lessons and jobs in a Produce run♪
 レッスンやお仕事を行った時に獲得できる基礎値が\n増えたり、体力の消費を抑えたり、プロデュースを\n助けてくれるスキルが多くあるんですよ～,"They have lots of different effects, from\nincreasing that stat gains of a lesson room,\nreducing stamina consumption, etc.～"
 それでは実際に編成するため\n一度「サポートアイドル編成一覧」へ戻ってみましょう～,"To actually set a unit, let's go\nback to the Support Idol list～"
 編成するサポートアイドルをタップしてみましょう♪,Let's tap a Support Idol to set them♪
-以上で編成のチュートリアルは終了です。\nアイドルの詳細を見ながらプロデュース方針に\n合ったサポートアイドルを編成してあげてくださいね～,"That ends this tutorial.\nPlease check the details of your\nSupport Idols to form a plan of action～"
+以上で編成のチュートリアルは終了です。\nアイドルの詳細を見ながらプロデュース方針に\n合ったサポートアイドルを編成してあげてくださいね～,That ends this tutorial.\nPlease check the details of your\nSupport Idols to form a plan of action～
 まずは特訓したいアイドルを選択します,"First, select the idol you want to evolve."
 特訓したいアイドルを選択します,Select the idol you want to evolve.
 トレーニングしたいアイドルを選択します,Select the idol you want to train.
@@ -1758,10 +1758,10 @@ SPが足りないようですね……SPはお仕事の\n「トークイベン�
 ここはアイドルたちが競い合う\n「フェス」に参加するための場所になります,
 フェスに参加するために、プロデュースで誕生した\nフェスアイドルでユニットを編成しましょう〜,
 フェスユニットはこの5人で編成します,A Fes Unit is made up of these 5 girls.
-ここに注目してください\nフェスユニットにはポジションというものがあります,"Notice how they're all set in a Position within\nthe Fes Unit?"
+ここに注目してください\nフェスユニットにはポジションというものがあります,Notice how they're all set in a Position within\nthe Fes Unit?
 そこに編成されたアイドルは、ポジションごとに様々な\n「ポジションボーナス」がつきますよ〜,"The Idols set in that Position will receive various\n""Position Bonuses"" depending on the slot〜"
 次にこちらがユニットボーナスのマークになります\n同じユニットで編成するとボーナスが得られます,"Next up is something called a Unit Bonus Mark.\nIf you use the same unit, you will get a bonus."
-ボーナスの詳細はこのボタンから\n確認することができますよ〜,"You can check the details of the bonus by\nclicking this button〜"
+ボーナスの詳細はこのボタンから\n確認することができますよ〜,You can check the details of the bonus by\nclicking this button〜
 ここでアイドルたちのボーナスを確認してみてください,You can check out your Idols' bonuses here.
 それではもどりましょう,Let's go back now.
 ボーカルスタジオ【マッチライブ専用】,Vocal Studio\n[Match Live]
@@ -1844,3 +1844,6 @@ Vocal基礎能力値+4【プロデュース】,Base Vocal Strength +4 [Produce]
 Dance基礎能力値+4【プロデュース】,Base Dance Strength +4 [Produce]
 Visual基礎能力値+4【プロデュース】,Base Visual Strength +4 [Produce]
 メンタル基礎能力値を+4【プロデュース】,Base Mental Strength +4 [Produce]
+iの栖,i's Nest
+しんぐる！,Single!
+果てにふれるのなら,If We Are to Touch the End
