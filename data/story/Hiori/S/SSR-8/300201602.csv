@@ -1,5 +1,5 @@
 id,name,text,trans
-3002016020010,真乃,うん……,"Yeah... "
+3002016020010,真乃,うん……,Yeah... 
 3002016020020,めぐる,うん……！,Yeah... !
 3002016020030,真乃,"ふふ……
 席がいっぱい……","Heehee... 
@@ -33,7 +33,7 @@ rules and tactics from different books, but... "
 なかなか想像できなくて","I couldn't really imagine how 
 the players standing on the pitch actually feel."
 0000000000000,アナウンサー,それでリフティング、ですか？,And that's why you're trying to lift?
-3002016020160,灯織,はい……,"Yes... "
+3002016020160,灯織,はい……,Yes... 
 3002016020170,灯織,……ふふっ,... Hehe.
 3002016020180,灯織,"そんなに見られたら、
 緊張するでしょ","I'll get nervous if
@@ -48,7 +48,7 @@ Yes... !"
 3002016020220,灯織,"もう、見すぎなの
 ……どうだった？","Geez, you're staring too hard.
 ... How was it?"
-3002016020230,めぐる,うーん……,"Hmmm... "
+3002016020230,めぐる,うーん……,Hmmm... 
 0000000000000,アナウンサー,"面白いなぁ
 そんなことしても選手の気持ちはわかんないですよ？","That's an interesting way of thinking.
 But it won't help you understand how the players 
@@ -66,7 +66,7 @@ If it's alright, can I show you the trick to it?"
 0000000000000,アナウンサー,"参りましょう
 その１、とにかくボールをよく見る","Let's start.
 First of all, basically keep your eye on the ball."
-3002016020260,灯織,は、はい……っ,"Y-Yes... "
+3002016020260,灯織,は、はい……っ,Y-Yes... 
 3002016020270,めぐる,えっとねー,"Umm, let's see... "
 3002016020280,めぐる,"すーっごくボールのこと見てると思うんだけど、
 すーっごくボールを見てるだけになっちゃってる！","I think you're reeeally focused on the ball,
@@ -85,7 +85,7 @@ That's amazing. In leather shoes, too."
 0000000000000,アナウンサー,"ええ。ちゃんと当てるところに当てれば
 ボールは上がります","Yeah. As long as you hit the ball where it needs to be,
 it'll bounce up."
-3002016020330,灯織,はい……っ,"Yes... "
+3002016020330,灯織,はい……っ,Yes... 
 3002016020340,灯織,"真乃はどう？
 何か気付いたことある？","What about you, Mano?
 Anything you've noticed?"
@@ -114,7 +114,7 @@ I'm aware of that one."
 0000000000000,アナウンサー,"ボールを高く蹴ってしまってるんですね
 あんまり上に上げない。トントンと……","You're kicking the ball too high, see.
 Don't raise it too high up. Go, tap-tap... "
-3002016020410,灯織,なるほど……,"I see... "
+3002016020410,灯織,なるほど……,I see... 
 3002016020420,めぐる,"アナウンサー先生たちは、
 他になんて言ってるの？","What else did Coach Announcer
 and the others say?"
@@ -153,7 +153,7 @@ I'm no match for you, Boss."
 もーいやだぁってなるまでやるしかないのよこんなもんはぁ","Whether it's a hundred or two hundred,
 you just have to keep doing it until you can't take it 
 no more."
-3002016020501,真乃＆めぐる,おおー……,"Oooh... "
+3002016020501,真乃＆めぐる,おおー……,Oooh... 
 3002016020510,真乃,"コツじゃなくて、
 続けることが大事ってことなんだね……っ","What's important isn't knowing the tricks,
 but to keep going at it, right... "
@@ -169,7 +169,7 @@ by your last week on the show?"
 3002016020550,めぐる,"うーん！
 10回はハードル高かったね……！","Hmmm!
 10 lifts in a row is a tall order, huh... !"
-3002016020560,灯織,うん……,"Yeah... "
+3002016020560,灯織,うん……,Yeah... 
 3002016020570,真乃,……ふふ,... Heehee.
 3002016020580,真乃,"でも、番組が終わってからも頑張ってる灯織ちゃん
 すごいな……っ","But, you're still going at it even after the 
@@ -219,5 +219,5 @@ Okay!"
 3002016020700,めぐる,オン！,On!
 3002016020710,灯織,うん,Yeah.
 3002016020720,灯織,ゴー・オン,Go on!
-info,produce_events/300201602.json,
-Translator,Rinka,
+info,produce_events/300201602.json,,
+Translator,Rinka,,

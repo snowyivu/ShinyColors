@@ -22,7 +22,7 @@ the ground."
 ……ああ、電話なんてしなければよかった……！』","""Turtle! Turtle!
 ... Ooh, I should've never picked up that phone... !"""
 3002007010080,灯織,"うさぎさんはわんわんと泣きながら、
-すぐに救急車を呼ぶのでした……","Rabbit wept aloud as he called an ambulance... "
+すぐに救急車を呼ぶのでした……",Rabbit wept aloud as he called an ambulance... 
 3002007010090,灯織,"……みなさんはどうですか？
 電話やよそ見をしながら運転するのはとても危険です","... What do you think of the story?
 It's very dangerous to use your phone while you're 
@@ -30,7 +30,7 @@ riding a bicycle."
 3002007010100,灯織,"十分に注意して、自転車に乗りましょう
 ……おしまい","Let's be extra careful when we ride our bikes.
 ... The end."
-3002007010110,めぐる,……,"...... "
+3002007010110,めぐる,……,...... 
 3002007010120,灯織,"ど、どう……？
 気になるところは遠慮せずに、教えてほしい……！","H-How was it... ?
 If there's anything I should improve on, please just
@@ -98,7 +98,7 @@ So──let's aim for 100 points tomorrow!"
 3002007010430,めぐる,"そう！　これから本番まで、毎日練習するの
 どうかな？","Yup! We'll practice every day, until the big day!
 What do you think?"
-3002007010440,灯織,めぐる……,"Meguru... "
+3002007010440,灯織,めぐる……,Meguru... 
 3002007010450,灯織,……いいの？,... Is it okay with you?
 3002007010460,めぐる,"もっちろん！
 えへへ、『約束だよーっ？』","Of course!
@@ -118,14 +118,14 @@ That... umbrella, don't use it... !"
 自転車に乗りながら使ったら……危ないから──","That folding umbrella... you have there...
 It's dangerous to use it... while riding your bicycle──"
 3002007010550,めぐる,あっ、これ？,"Ah, this?"
-3002007010560,灯織,うん……,"Yeah... "
+3002007010560,灯織,うん……,Yeah... 
 3002007010570,めぐる,"えへへっ、出る時に『降るよ』って渡されて……
 持ったまま来ちゃった","Ehehe, my parents said it'll rain and made me take
 it when I was on the way out... I just brought it along."
 3002007010580,めぐる,"さっきぽつって来てたけど、
 乗ってるときは差さないよっ","It was drizzling a little just now,
 but I wouldn't open it while I'm on my bike!"
-3002007010590,灯織,そ、そっか……,"I-I see... "
+3002007010590,灯織,そ、そっか……,I-I see... 
 3002007010600,灯織,"……ごめん
 私、勘違いして……","... Sorry.
 I jumped to my own conclusions... "
@@ -146,12 +146,12 @@ unless I myself follow the rules properly..."
 3002007010670,灯織,"子どもたちにも、みんなにも、
 絶対に、守ってなんかもらえない……","The children, and everyone else, 
 would definitely not obey those rules either... "
-3002007010680,めぐる,灯織……,"Hiori... "
+3002007010680,めぐる,灯織……,Hiori... 
 3002007010690,灯織,"……急にごめん
 一日警察署長……ちょっと緊張してて","... Sorry about going off so suddenly.
 I'm a little nervous... about being Police Chief for
 a day."
-3002007010700,灯織,……,"...... "
+3002007010700,灯織,……,...... 
 3002007010710,灯織,警察官の人たちは、24時間、警察官で……,"The people in the police force, need to be police
 officers, 24 hours a day... "
 3002007010720,灯織,"いつでも子どもたちに見られてるし、
@@ -172,7 +172,7 @@ officer, Hiori!"
 絶対いい署長さんになれるよ！","So that's why, you'll keep scoring 100 points, both
 today and tomorrow too!
 You'll definitely be an awesome Police Chief!"
-3002007010790,灯織,めぐる……,"Meguru... "
+3002007010790,灯織,めぐる……,Meguru... 
 3002007010800,めぐる,あ。でもでも、笑顔はまだ宿題だけどねー？,"Ah. But, but, you've still got to work on that smile,
 alright?"
 3002007010810,灯織,……うん,... Yeah.
@@ -188,7 +188,7 @@ Lend me your umbrella."
 3002007010870,灯織,"またぽつって、きたから
 私が持つ","It started drizzling again.
 I'll hold it up."
-3002007010880,めぐる,灯織……,"Hiori... "
+3002007010880,めぐる,灯織……,Hiori... 
 3002007010890,灯織,めぐるは降りて、自転車を押して,"Meguru, you get off the bike and push it forward."
 3002007010900,めぐる,──えへへっ、はーい！,"──Ehehe, okaaaay!"
 0000000000000,プロデューサー,おお、みんな立派な警察官だな,"Ooh, you all look like fine police officers."
@@ -204,5 +204,5 @@ So I was thinking what Mano and I should be!"
 3002007010950,めぐる,じゃあ灯織も風野署長にしとく！？,"Then should we call Hiori, Chief Kazano, too!?"
 3002007010960,灯織,どっちでもいいよ,Anything's fine.
 3002007010970,めぐる,真乃はどっちがいい？,"Mano, which one do you like?"
-info,produce_events/300200701.json,
-Translator,Rinka,
+info,produce_events/300200701.json,,
+Translator,Rinka,,

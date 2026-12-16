@@ -1,12 +1,12 @@
 id,name,text,trans
-2003007010010,めぐる＆プロデューサー,…………,"..... "
+2003007010010,めぐる＆プロデューサー,…………,..... 
 0000000000000,プロデューサー,"あ、焦らなくても大丈夫だぞ
 まだ前半戦なんだ。勝負はついてない","T-There's no need to panic.
 We're still in the first half. This match isn't decided yet."
 2003007010020,めぐる,"そっ、そうだよね！
 まだ一発逆転できるかもだよねっ……！","T-That's right!
 There's still a chance we can turn this around... !"
-2003007010030,めぐる,ここまで全問不正解でも……,"Even if I got every question wrong up to now... "
+2003007010030,めぐる,ここまで全問不正解でも……,Even if I got every question wrong up to now... 
 0000000000000,プロデューサー,"いやいや、早押しのスピードなら
 誰にも負けてなかったじゃないか","Come on, when it comes to pressing the button
 you haven't lost to anyone in speed."
@@ -65,12 +65,12 @@ I'm so sorry, I, I... !"
 2003007010160,めぐる,っ──……プ、プロデューサー,... P-Producer.
 0000000000000,プロデューサー,めぐるの努力は絶対に裏切らな……,Your hard work will definitely be...
 2003007010170,めぐる,う、うしろ、スタッフさん……,"B-Behind you, the staff... "
-0000000000000,プロデューサー,え！　あっ……,"Huh! Ah... "
+0000000000000,プロデューサー,え！　あっ……,Huh! Ah... 
 0000000000000,プロデューサー,"……はい、そろそろ休憩終わりですよね
 承知しました、すぐに参りますので","... I see, break time is almost over.
 Understood, we'll head back immediately."
-2003007010180,めぐる＆プロデューサー,…………,"...... "
-2003007010190,めぐる,ふふっ……,"Hehe... "
+2003007010180,めぐる＆プロデューサー,…………,...... 
+2003007010190,めぐる,ふふっ……,Hehe... 
 0000000000000,プロデューサー,はあ、焦った……,"Haah, that was a shock... "
 2003007010200,めぐる,"ね！　わたしもスタッフさんがいたの
 ぜんぜん気づかなかったよー、ふふっ！","Right!? I didn't even realize that staff member
@@ -114,9 +114,9 @@ A charm like that sounds like Hiori's thing!"
 0000000000000,プロデューサー,"念じるんだ……これを一口飲めば、
 めぐるはたちまちクイズ博士だと……","Let's place our faith in it... One sip of this,
 and Meguru will become a quiz master."
-2003007010320,めぐる,これを飲めばクイズ博士……,"If I drink this I'll become a quiz master... "
+2003007010320,めぐる,これを飲めばクイズ博士……,If I drink this I'll become a quiz master... 
 2003007010330,めぐる,一口、飲めば──……,"Just one sip, and──... "
-2003007010340,めぐる,……ごくん……,"... Gulp... "
+2003007010340,めぐる,……ごくん……,... Gulp... 
 0000000000000,プロデューサー,"……では問題です
 夜空に座っているものはなあに？","... Now here's a question for you.
 Who sits on the night sky?"
@@ -168,5 +168,5 @@ It's almost time, do you think you can do it?"
 ... Lend me your hand for a bit!"
 2003007010490,めぐる,『一流アイドル』を目指して……いくよー,"Let's aim for ""First-Class Idol""... Here we go──"
 2003007010500,めぐる,ハイターッチ！,High-five!
-info,produce_events/200300701.json,
-Translator,Rinka,
+info,produce_events/200300701.json,,
+Translator,Rinka,,

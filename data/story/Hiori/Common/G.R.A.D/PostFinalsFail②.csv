@@ -8,7 +8,7 @@ overestimated my own abilities here..."
 6002003100030,灯織,"優勝を狙う、なんて
 一体どの口が言うんだろうって──","""Aiming for the win""?
 How can I even say something like that..."
-0000000000000,プロデューサー,灯織,"Hiori. "
+0000000000000,プロデューサー,灯織,Hiori. 
 0000000000000,プロデューサー,"そんな悲しいこと言わないでくれ
 俺は全然思ってないよ","Please don't say that about yourself.
 I don't think that at all, you know. "
@@ -28,5 +28,5 @@ this competition."
 0000000000000,プロデューサー,今回は、色んな巡りあわせが悪かっただけ,"It's just that a lot of things doesn't line up 
 this time."
 0000000000000,プロデューサー,それだけだから……！,"It's just that, really...!"
-info,produce_events/600200310.json,
-Translator,bike,
+info,produce_events/600200310.json,,
+Translator,bike,,

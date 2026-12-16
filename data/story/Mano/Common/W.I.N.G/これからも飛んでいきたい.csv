@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,"（ああ、真乃だ
 公園にいるなんて……初めて会った頃みたいだな）","(Ah, it's Mano. She's in the park...
 The same one where we met all the time ago.)"
@@ -128,5 +128,5 @@ Mano."
 6001001090230,真乃,"はいっ
 よろしくお願いしますね、プロデューサーさん！","Yes!
 I'll be in your care, Producer!"
-info,produce_events/600100109.json,
-Translator,,
+info,produce_events/600100109.json,,
+Translator,,,

@@ -1,0 +1,51 @@
+id,name,text,trans
+1002002010010,灯織,────,────
+0000000000000,プロデューサー,……灯織、緊張していないか？　大丈夫か？,"...Hiori, are you feeling nervous? Are you okay?"
+1002002010020,灯織,っ,Oh...
+1002002010030,灯織,"──はい、大丈夫です
+今日まで、たくさん練習をしてきましたから","──Yeah, I'm fine.
+I practiced a lot for this until today, after all."
+1002002010040,灯織,"ラッキーアイテムも身に着けていますし──
+それに、集合時間の10分前には現場に着けていました","I got my lucky item right here on me too. 
+Plus, I even came here 10 minutes before the 
+scheduled meeting time."
+1002002010050,灯織,だから、問題ありません,"That's why, everything is alright."
+0000000000000,プロデューサー,"そうだな──灯織はいつも時間に余裕を持って動けてる
+早めに現場に着くと、余裕ができるもんな","Oh yeah...─You always put some time to spare when 
+traveling like this. I guess you can relax a little bit 
+if you come on site a little bit early, huh?"
+1002002010060,灯織,"それだけじゃありません
+覚えてませんか？　プロデューサー","It's not just that, you know.
+Producer, don't you remember?"
+1002002010070,灯織,"『10分前に次の現場に到着できたら仕事は成功する』
+『これで行こう！』","""If we arrive at the next site 10 minutes early, 
+our job will definitely succeed!""
+""Let's go with this!"""
+1002002010080,灯織,"そうおっしゃったのはプロデューサーです
+このジンクスを作ってくれたのはプロデューサーなんですよ","You're the one who said that, Producer. 
+That superstition was made by you in the first 
+place, you know?"
+0000000000000,プロデューサー,"あ──そうか、そんなこともあったか
+……ずっと覚えててくれたんだな","Ah──That's right, something like that happened...
+...You still remember it until now, huh?"
+1002002010090,灯織,"当然です
+普通に生活する上でも、10分前行動は大切ですから","Of course I do.
+Being 10 minutes early is important even during 
+my daily life."
+1002002010100,灯織,"でも、きっと──……
+プロデューサーの言葉を頼ってる意味もありました","But, I'm pretty sure...
+That in a way, I'm relying on what you said too..."
+1002002010110,灯織,……言ってませんでしたけど,"...I didn't say that just now, though."
+1002002010120,灯織,"──ですから、今日のステージも必ず成功させてみせます
+ファンのみなさんに、今までで一番の私を見てもらうんです","──That's why, I'll make sure that today's 
+performance will be a success. I'll show the best of 
+what I can do until now to my fans on this stage."
+1002002010150,灯織,"……今の私には、
+毎日積み重ねてきたと言えるものがあります──","...The me now can confidently say that I have 
+something I've built up day by day. "
+1002002010160,灯織,"だからきっと、みなさんがそれぞれ覚えている私より──
+成長している姿を、見せられるはずなんです","That's why, I'm sure that... rather than the 'me' 
+that each of my fans remembered, I can show them 
+how I've improved so far on this stage instead."
+info,produce_events/100200211.json,,
+Translator,bike,"I didn't say that, though.",

@@ -104,10 +104,10 @@ Then let's do a crash course on quiz questions!"
 I can't answer any of them!"
 0000000000000,プロデューサー,早押しのスピードはあがったんだけどな……,Even though you got faster at pushing the buzzer...
 0000000000000,プロデューサー,"だけど、一生懸命問題に答えようとする姿勢は
-なかなか良かったぞ","It's pretty good that you gave it your all to try to answer each question. "
+なかなか良かったぞ",It's pretty good that you gave it your all to try to answer each question. 
 0000000000000,プロデューサー,やっぱりクイズ番組はハマると思うんだ,I really think you could be fit for game shows.
 1003001030290,めぐる,……そういうことなら、まだまだ頑張っちゃおうかな！,"...If you say that, I'm going to keep on doing my best!"
 0000000000000,プロデューサー,じゃあもう一問か？,"Well then, want to try again?"
 1003001030300,めぐる,よろしくプロデューサー！,"I'm in your care, Producer!"
-info,produce_events/100300103.json,
-Translator,,
+info,produce_events/100300103.json,,
+Translator,,,

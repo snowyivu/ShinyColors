@@ -1658,9 +1658,136 @@ SNSの告知文,SNS Notice
 道の駅広報担当,Station Salesperson
 にちかの父,Nichika's Father
 サークルの友人,Friend from Club
-高校の後輩たち,Meguru's High School Juniors
+高校の後輩たち,Meguru's Juniors
 高校の後輩１,Junior 1
 高校の後輩２,Junior 2
 子どもの声,Child's Voice
-大学講師,University Lecturer
-めぐるの知人,Meguru's Acquaintance
+大学講師,Lecturer
+めぐるの知人,Acquaintance
+女性の乗客,Female Passenger
+【控えめヒロイン役】真乃,[Shy Heroine] Mano
+【控えめヒロイン役】灯織,[Shy Heroine] Hiori
+【控えめヒロイン役】めぐる,[Shy Heroine] Meguru
+【控えめヒロイン役】恋鐘,[Shy Heroine] Kogane
+【控えめヒロイン役】摩美々,[Shy Heroine] Mamimi
+【控えめヒロイン役】咲耶,[Shy Heroine] Sakuya
+【控えめヒロイン役】結華,[Shy Heroine] Yuika
+【控えめヒロイン役】霧子,[Shy Heroine] Kiriko
+【控えめヒロイン役】果穂,[Shy Heroine] Kaho
+【控えめヒロイン役】智代子,[Shy Heroine] Chiyoko
+【控えめヒロイン役】樹里,[Shy Heroine] Juri
+【控えめヒロイン役】凛世,[Shy Heroine] Rinze
+【控えめヒロイン役】夏葉,[Shy Heroine] Natsuha
+【控えめヒロイン役】甘奈,[Shy Heroine] Amana
+【控えめヒロイン役】甜花,[Shy Heroine] Tenka
+【控えめヒロイン役】千雪,[Shy Heroine] Chiyuki
+【控えめヒロイン役】あさひ,[Shy Heroine] Asahi
+【控えめヒロイン役】冬優子,[Shy Heroine] Fuyuko
+【控えめヒロイン役】愛依,[Shy Heroine] Mei
+【控えめヒロイン役】透,[Shy Heroine] Toru
+【控えめヒロイン役】円香,[Shy Heroine] Madoka
+【控えめヒロイン役】小糸,[Shy Heroine] Koito
+【控えめヒロイン役】雛菜,[Shy Heroine] Hinana
+【控えめヒロイン役】にちか,[Shy Heroine] Nichika
+【控えめヒロイン役】美琴,[Shy Heroine] Mikoto
+【控えめヒロイン役】ルカ,[Shy Heroine] Luca
+【控えめヒロイン役】羽那,[Shy Heroine] Hana
+【控えめヒロイン役】はるき,[Shy Heroine] Haruki
+【会社の先輩役】真乃,[Company Senior] Mano
+【会社の先輩役】灯織,[Company Senior] Hiori
+【会社の先輩役】めぐる,[Company Senior] Meguru
+【会社の先輩役】恋鐘,[Company Senior] Kogane
+【会社の先輩役】摩美々,[Company Senior] Mamimi
+【会社の先輩役】咲耶,[Company Senior] Sakuya
+【会社の先輩役】結華,[Company Senior] Yuika
+【会社の先輩役】霧子,[Company Senior] Kiriko
+【会社の先輩役】果穂,[Company Senior] Kaho
+【会社の先輩役】智代子,[Company Senior] Chiyoko
+【会社の先輩役】樹里,[Company Senior] Juri
+【会社の先輩役】凛世,[Company Senior] Rinze
+【会社の先輩役】夏葉,[Company Senior] Natsuha
+【会社の先輩役】甘奈,[Company Senior] Amana
+【会社の先輩役】甜花,[Company Senior] Tenka
+【会社の先輩役】千雪,[Company Senior] Chiyuki
+【会社の先輩役】あさひ,[Company Senior] Asahi
+【会社の先輩役】冬優子,[Company Senior] Fuyuko
+【会社の先輩役】愛依,[Company Senior] Mei
+【会社の先輩役】透,[Company Senior] Toru
+【会社の先輩役】円香,[Company Senior] Madoka
+【会社の先輩役】小糸,[Company Senior] Koito
+【会社の先輩役】雛菜,[Company Senior] Hinana
+【会社の先輩役】にちか,[Company Senior] Nichika
+【会社の先輩役】美琴,[Company Senior] Mikoto
+【会社の先輩役】ルカ,[Company Senior] Luca
+【会社の先輩役】羽那,[Company Senior] Hana
+【会社の先輩役】はるき,[Company Senior] Haruki
+【ひと夏の恋人役】真乃,[Midsummer Lover] Mano
+【ひと夏の恋人役】灯織,[Midsummer Lover] Hiori
+【ひと夏の恋人役】めぐる,[Midsummer Lover] Meguru
+【ひと夏の恋人役】恋鐘,[Midsummer Lover] Kogane
+【ひと夏の恋人役】摩美々,[Midsummer Lover] Mamimi
+【ひと夏の恋人役】咲耶,[Midsummer Lover] Sakuya
+【ひと夏の恋人役】結華,[Midsummer Lover] Yuika
+【ひと夏の恋人役】霧子,[Midsummer Lover] Kiriko
+【ひと夏の恋人役】果穂,[Midsummer Lover] Kaho
+【ひと夏の恋人役】智代子,[Midsummer Lover] Chiyoko
+【ひと夏の恋人役】樹里,[Midsummer Lover] Juri
+【ひと夏の恋人役】凛世,[Midsummer Lover] Rinze
+【ひと夏の恋人役】夏葉,[Midsummer Lover] Natsuha
+【ひと夏の恋人役】甘奈,[Midsummer Lover] Amana
+【ひと夏の恋人役】甜花,[Midsummer Lover] Tenka
+【ひと夏の恋人役】千雪,[Midsummer Lover] Chiyuki
+【ひと夏の恋人役】あさひ,[Midsummer Lover] Asahi
+【ひと夏の恋人役】冬優子,[Midsummer Lover] Fuyuko
+【ひと夏の恋人役】愛依,[Midsummer Lover] Mei
+【ひと夏の恋人役】透,[Midsummer Lover] Toru
+【ひと夏の恋人役】円香,[Midsummer Lover] Madoka
+【ひと夏の恋人役】小糸,[Midsummer Lover] Koito
+【ひと夏の恋人役】雛菜,[Midsummer Lover] Hinana
+【ひと夏の恋人役】にちか,[Midsummer Lover] Nichika
+【ひと夏の恋人役】美琴,[Midsummer Lover] Mikoto
+【ひと夏の恋人役】ルカ,[Midsummer Lover] Luca
+【ひと夏の恋人役】羽那,[Midsummer Lover] Hana
+【ひと夏の恋人役】はるき,[Midsummer Lover] Haruki
+大人しいクラスメイト,Quiet Classmate
+小学校の先生,Elementary Teacher
+小学生男子A,Grade School Boy A
+小学生男子B,Grade School Boy B
+小学生男子C,Grade School Boy C
+小学生女子A,Grade School Girl A
+小学生女子B,Grade School Girl B
+小学生女子C,Grade School Girl C
+バスケ部員,Basketball Club
+担任の教師,Homeroom Teacher
+別の教師,Another Teacher
+明るい同級生,Cheerful Classmate
+めぐる＆明るい同級生,Meguru&Classmate
+怖そうな女子生徒,Scary-looking Girl
+めぐる＆小学生女子B,Meguru & Girl B
+写真シールの音声,Photobooth Voice
+赤ちゃんの母親,Baby's Mother
+客たち,Customers
+男性客,Male Customer
+めぐる＆赤ちゃん,Meguru & Baby
+配達員,Deliver Driver
+めぐるの母,Meguru's Mother
+めぐるの友達A,Meguru's Friend A
+めぐるの友達B,Meguru's Friend B
+めぐるの友達たち,Meguru's Friends
+めぐる＆プロデューサー,Meguru & Producer
+小糸＆子供たち,Koito & Children
+アイドルファン１,Idol Fan 1
+アイドルファン２,Idol Fan 2
+街頭ビジョン,Outdoor Screen
+フェススタッフ,Festival Staff
+少女１,Girl 1
+少女２,Girl 2
+少女１＆２,Girl 1 & 2
+質問者１,Questioner 1
+質問者２,Questioner 2
+振付師,Choreographer
+ダンサー仲間１,Fellow Dancer 1
+ダンサー仲間２,Fellow Dancer 2
+ダンサー仲間３,Fellow Dancer 3
+菜緒海,Naomi
+理空,Riku

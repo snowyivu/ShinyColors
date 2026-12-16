@@ -24,7 +24,7 @@ Umm.... what's it called... ?!"
 3003008020030,めぐる,……この間真乃と来た時、教えてもらったのにー……！,"...Mano just told us when we were here the 
 other day... !"
 3003008020040,めぐる,キン……キンなんとかだった……！,Tuff... tuff-something or other... !
-3003008020050,めぐる,……,"...... "
+3003008020050,めぐる,……,...... 
 3003008020060,めぐる,"～～っ、ダメだ！
 やっぱり真乃に来てもらわなきゃ！","～～Nghh, I can't remember!
 I should get Mano to come next time!"
@@ -56,7 +56,7 @@ Yeah, probably... "
 I definitely won't forget next time... !"
 3003008020210,めぐる,キンクロハジロ……キンクロハジロ……！,Tufted duck... tufted duck... !
 3003008020220,めぐる,よーしっ、覚えた！,"Alrighty, I've got it!"
-3003008020221,真乃＆灯織,ふふっ,"Heehee... "
+3003008020221,真乃＆灯織,ふふっ,Heehee... 
 3003008020230,めぐる,──！　えへへっ,──! Ehehe!
 3003008020240,真乃,……,......
 3003008020250,真乃,"コガモさんたちは──
@@ -76,8 +76,8 @@ birds to get going."
 3003008020330,真乃,"春になったら、お花とか、動物とか
 新しい生き物もいっぱい増えるんだ","When spring comes, there'll be lots of new flowers,
 and animals, and all sorts of living things around."
-3003008020340,真乃,きっと、ここも……,"Here too... "
-3003008020350,灯織,……そうだね……,"... You're right... "
+3003008020340,真乃,きっと、ここも……,Here too... 
+3003008020350,灯織,……そうだね……,... You're right... 
 3003008020360,めぐる,──じゃあ、これからもできるだけ走ろうよ！,"──Then, let's keep running around here as much as
 we can from now on!"
 3003008020370,めぐる,"ライブ前の特訓だけじゃなくて、
@@ -86,7 +86,7 @@ but in spring, summer, and fall── over and over."
 3003008020380,めぐる,"それで、いろんな子たちのこと、一緒に見よう？
 真乃に教えてもらいながら！","And then, let's spot all kinds of birds together, okay?
 And have Mano teach us about them!"
-3003008020381,真乃＆灯織,……,"...... "
+3003008020381,真乃＆灯織,……,...... 
 3003008020382,真乃＆灯織,うんっ,Yeah!
 3003008020390,めぐる,えへへっ,Ehehe!
 3003008020400,めぐる,"すっ、すっ……
@@ -100,7 +100,7 @@ Nice weather today... !"
 3003008020440,めぐる,"スズガモとヒドリガモは……
 いないかー……","The scaups, and the wigeons... 
 I don't see them around... "
-3003008020450,めぐる,──……,"──...... "
+3003008020450,めぐる,──……,──...... 
 3003008020460,めぐる,……あ,... Ah.
 3003008020470,めぐる,こっちはふきのとう！,These are butterburs!
 3003008020471,真乃,"『春になったら、お花とか、動物とか
@@ -110,8 +110,8 @@ and animals, and all sorts of living things around."""
 3003008020490,めぐる,"（渡り鳥はいなくなっちゃうけど、
 新しい花は見付けられる）","(The migratory birds have gone,
 but we can find new flowers growing.)"
-3003008020500,めぐる,……,"...... "
+3003008020500,めぐる,……,...... 
 3003008020510,めぐる,──うん！,──Yup!
 3003008020520,めぐる,よーし、もうひと頑張り！,"Okaay, I'll go a little further today!"
-info,produce_events/300300802.json,
-Translator,Rinka,
+info,produce_events/300300802.json,,
+Translator,Rinka,,

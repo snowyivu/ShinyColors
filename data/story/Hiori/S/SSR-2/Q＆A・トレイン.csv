@@ -15,14 +15,14 @@ legs... This is tough... "
 3002007020110,灯織,じゃあ──その子は白いですか？,Then── is it white?
 3002007020120,真乃,はい,Yes.
 3002007020130,めぐる,真乃はその子が好きですか？,"Do you like it, Mano?"
-3002007020140,真乃,はい……っ,"Yes... "
+3002007020140,真乃,はい……っ,Yes... 
 3002007020150,めぐる,"よーし
 灯織灯織、せーので言おっか！","Alright!
 Hiori, Hiori, let's say it on three!"
 3002007020160,灯織,うん,Yeah
 3002007020170,めぐる,せーのっ,"One, two... "
 3002007020171,灯織＆めぐる,『ピーちゃん』！,"""Pii-chan""!"
-3002007020180,真乃,ほわぁ,"Howaa... "
+3002007020180,真乃,ほわぁ,Howaa... 
 3002007020190,真乃,当たりだよっ,You got it!
 3002007020200,めぐる,やったね灯織ー！,"We did it, Hiori!"
 3002007020210,灯織,うん,Yeah.
@@ -39,7 +39,7 @@ Mano, thank you!"
 3002007020271,灯織＆めぐる,……ふふっ,... Hehe.
 3002007020280,灯織,わかりやすかった……よね,It was a little predictable... right?
 3002007020290,めぐる,うんっ,Yeah.
-3002007020300,真乃,そ、そっか……,"I-I see... "
+3002007020300,真乃,そ、そっか……,I-I see... 
 3002007020310,めぐる,えへへ,Ehehe.
 3002007020320,めぐる,……じゃーあ……次は灯織で！,"... Theeeen... It's your turn, Hiori!"
 3002007020330,灯織,えっ……私、まだ決めてない──,Eeh... I haven't decided what──
@@ -58,7 +58,7 @@ With that, let's begin the questioning!"
 3002007020390,真乃,"じゃ、じゃあ、いくね……っ
 ……生き物ですか？","Then, then, I'll start... 
 ... Is it a living thing?"
-3002007020400,灯織,はい……,"Yes... "
+3002007020400,灯織,はい……,Yes... 
 3002007020410,めぐる,２本足ですかっ？,Does it have two legs?
 3002007020420,灯織,はい,Yes.
 3002007020430,真乃,おっきいですか？,Is it big?
@@ -70,7 +70,7 @@ With that, let's begin the questioning!"
 3002007020470,めぐる,"ふーん……？　えへへっ
 じゃあ……人ですか？","Hmmm... ? Ehehe.
 Then... Is it human?"
-3002007020480,灯織,は、はい……,"Y-Yes... "
+3002007020480,灯織,は、はい……,Y-Yes... 
 3002007020490,真乃,私たちが、知ってる人ですか？,Is it someone we know?
 3002007020500,灯織,……はい,... Yes.
 3002007020510,めぐる,"はいはいっ！
@@ -80,7 +80,7 @@ Is it Producer!?"
 違います","W-What... !?
 No, that's wrong."
 3002007020530,めぐる,あれーっ？　違っちゃったかぁ,"Huuuh? So that's not it, huh... "
-3002007020540,真乃,……あと４問だね……っ,"... Four questions left.... "
+3002007020540,真乃,……あと４問だね……っ,... Four questions left.... 
 3002007020550,めぐる,"うん
 真乃、わかりそう？","Yeah.
 Mano, any clue?"
@@ -142,5 +142,5 @@ I win a piece of chocolate... right?"
 3002007020811,真乃＆めぐる,……！,...... !
 3002007020820,灯織,……ふふっ,... Hehe.
 3002007020830,灯織,正解は、正解だから,"The correct answer, is correct after all."
-info,produce_events/300200702.json,
-Translator,Rinka,
+info,produce_events/300200702.json,,
+Translator,Rinka,,

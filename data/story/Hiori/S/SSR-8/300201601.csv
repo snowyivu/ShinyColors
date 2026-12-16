@@ -34,7 +34,7 @@ We'll be on our way, please wait for us!"
 Can you come with me for just a little bit... ?"
 3002016010140,灯織,どうしたの、大丈夫？,"What's wrong, is everything okay?"
 3002016010150,真乃,急ぎの用事？,Did something come up?
-3002016010160,めぐる,実は……,"Actually... "
+3002016010160,めぐる,実は……,Actually... 
 3002016010170,めぐる,"１件、デリバリーを受注しました！
 お届け先は────","I just received a delivery request!
 The recipient is────"
@@ -78,7 +78,7 @@ Watch that crepe."
 3002016010350,灯織,"アイスが溶けてきてる
 零れそう","The ice cream is starting to melt.
 It's going to drip."
-3002016010360,真乃,ほわ……っ,"Howa... "
+3002016010360,真乃,ほわ……っ,Howa... 
 3002016010370,めぐる,"ハンカチ使う！？
 ちょっと待ってね……！","Do you need a handkerchief!?
 Wait just a minute, okay... !"
@@ -109,7 +109,7 @@ It sounded like I was rushing you."
 安全に気を付けて、心を込めて運ぶ","Swiftly, but carefully.
 We watch out for safety, while we deliver with all our 
 heart."
-3002016010480,灯織,これがイルミネデリバリーのモットー……,"This is Illumine Delivery's motto... "
+3002016010480,灯織,これがイルミネデリバリーのモットー……,This is Illumine Delivery's motto... 
 3002016010481,真乃＆めぐる,……！,...... !
 3002016010490,灯織,……違う？,... Isn't that right?
 3002016010491,真乃＆めぐる,……うん！,... Yeah!
@@ -117,11 +117,11 @@ heart."
 3002016010510,真乃,丁寧に,Carefully.
 3002016010520,灯織,安全に気を付けて,Watch out for safety.
 3002016010521,一同,心を込めて、運ぶ────,"Deliver, with all our heart────"
-3002016010522,一同,…………,"...... "
-3002016010523,一同,ふふっ………………,"Heehee... "
+3002016010522,一同,…………,...... 
+3002016010523,一同,ふふっ………………,Heehee... 
 3002016010530,真乃,────イルミネデリバリーです,────Illumine Delivery here.
 3002016010540,めぐる,こちら『未来のわたしたち』でお間違いないでしょうか！,"Is this the right address for ""us in the future""!?"
 3002016010550,灯織,ご注文のお品をお届けにまいりました,We've brought your order.
 3002016010551,一同,お待たせしました……！,Thank you for waiting... !
-info,produce_events/300201601.json,
-Translator,Rinka,
+info,produce_events/300201601.json,,
+Translator,Rinka,,

@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6003001090010,めぐる,プロデューサー！！,Producer!!
 0000000000000,プロデューサー,"わっ、め、めぐる……！？
 っと……","Woah, M-Meguru...?
@@ -109,5 +109,5 @@ It makes me happy to hear you say that!"
 6003001090210,めぐる,"プロデューサー、
 わたしのそばにいてくれてありがとう！","Producer, thank you for staying by my side!"
 6003001090220,めぐる,プロデューサーのこと、大好きだよ！,I love you!
-info,produce_events/600300109.json,
-Translator,,
+info,produce_events/600300109.json,,
+Translator,,,

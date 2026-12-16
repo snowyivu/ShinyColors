@@ -1,0 +1,83 @@
+id,name,text,trans
+0000000000000,真乃,～～♪,～～♪
+0000000000000,プロデューサー,（ああ、真乃だ──）,"(Ah, it's Mano──)"
+0000000000000,プロデューサー,（──よし、今度は驚かさないように……）,"(──Okay, I'll make sure not to surprise her 
+this time...)"
+1001002020020,真乃,あ──,Ah──
+0000000000000,プロデューサー,……すまん、やっぱり驚かせちゃったか,"...Sorry, I ended up surprising you after all."
+1001002020030,真乃,"プロデューサーさん……っ
+お疲れさまですっ","Producer-san...
+Good work today."
+0000000000000,プロデューサー,"真乃もお疲れ様
+どうした？　今日はお休みだったよな","You too, Mano.
+What are you doing here? Today's your day off, 
+right?"
+1001002020040,真乃,"そのっ……私、プロデューサーさんに差し入れを、
+って思って……たい焼きを持ってきたんです……けど……","Umm...I was thinking of buying some snacks for you, 
+so I bought... some Taiyaki. But, um..."
+1001002020050,真乃,"公園に、鳩さんがたくさんいたので……
+少し、寄ってしまって……","I saw a lot of pidgeons in the park, so...
+I came over here for a bit..."
+1001002020060,真乃,……,... 
+0000000000000,プロデューサー,"そうだったのか
+差し入れなんてごめんな、気を遣わせて──","So that's how it is.
+I'm sorry you had to buy all that snacks for me...
+you really don't have to──"
+1001002020070,真乃,ち、違うんですっ……,"No, that's not it...!"
+1001002020080,真乃,"たい焼きは、応援の気持ち……なので……
+私からも、お渡しできたら、って……","Taiyaki is, um... a way to support someone, so...
+I just thought that I want to give some to you, to..."
+0000000000000,プロデューサー,それ、リハーサルの時にも言ってたよな,"You said the same thing during rehearsals, 
+didn't you?"
+0000000000000,プロデューサー,──ありがとう、嬉しいよ,"──Thank you, Mano. I'm really happy to hear that."
+1001002020090,真乃,……,...
+0000000000000,プロデューサー,"……公園のステージは、今日も大盛況だったな
+やっぱり、最初から真乃の声に惹かれてた子たちは違う","...Your performance here today is another huge 
+success, huh? As expected of the little ones who 
+have been charmed by your voice since the beginning."
+1001002020100,真乃,ふふっ……,Hehee...
+1001002020110,真乃,"ここで歌っていると、
+鳩さんたちはよく聞きに来てくれます","If I sing here, the pidgeons comes flocking around 
+me often..."
+1001002020120,真乃,"……こうしていると、なんだか……
+私、前と変わっていないみたいです","...If I do that, it feels like...
+It feels like I haven't changed much since that day..."
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,……『アイドルになってみる気はない？』,"...""Would you like to become an idol?"""
+1001002020130,真乃,えっ……？,Eh...?
+0000000000000,プロデューサー,"『アイドルになって、
+今までとは違う世界を見てみないか？』","""Will you become an idol,
+and experience a whole new world from this one?"""
+1001002020140,真乃,"プロデューサーさん……？
+私、もう──","Producer-san...?
+I'm, um, I'm already an...──"
+1001002020150,真乃,"！
+あ……","!
+Ah..."
+0000000000000,プロデューサー,──返事、聞かせてもらってもいいか？,──Can I please hear your answer?
+1001002020160,真乃,"はい……
+あの……","Yes... 
+Umm..."
+1001002020170,真乃,"お気持ちはうれしいです……でも
+私はもう、イルミネーションスターズの櫻木真乃なんです","I'm happy for to hear your offer, but... 
+Right now, I've already become Mano Sakuragi 
+of illumination STARS."
+1001002020180,真乃,"だから──……
+新しくアイドルになることはできません","That's why──......
+I can't start over being an Idol from 
+the beginning again."
+1001002020190,真乃,"灯織ちゃんと、めぐるちゃんの隣で……
+アイドルをやっていますから……っ","Because right now, I'm...
+working as an Idol besides Hiori-chan and 
+Meguru-chan...!"
+0000000000000,プロデューサー,──それは残念,──That's really unfortunate.
+0000000000000,プロデューサー,"……ってことで、スカウトの人は退散だ
+今度は真乃のプロデューサーとして言わせてくれ","...With that last remark, the scouter goes away.
+This time, let me say this as your Producer, Mano."
+0000000000000,プロデューサー,そういうふうに思っててくれてありがとう、真乃,"Thank you for thinking that way, Mano."
+1001002020200,真乃,いえ──,"No, it's...──"
+1001002020210,真乃,"……ふふっ
+はい、プロデューサーさんっ","...Hehee.
+Your welcome, Producer-san!"
+info,produce_events/100100202.json,,
+Translator,bike,"The shiny tail, ever moving forward.",

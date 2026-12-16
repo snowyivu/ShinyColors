@@ -53,7 +53,7 @@ anywhere..."
 0000000000000,プロデューサー,"──ああ、それ！
 みんなのステージから俺が感じていたことだ！","──Aah, that's it!
 That's what I felt from your performance!"
-1002002020140,灯織,……,"...... "
+1002002020140,灯織,……,...... 
 1002002020150,灯織,……今の、プロデューサーの言葉ですよ,"...That one was your own words, you know?"
 0000000000000,プロデューサー,えっ……！？,Eh...!?
 1002002020160,灯織,……踏切の時,...That time at the railroad crossing.
@@ -74,5 +74,5 @@ I really mean what I say back then, so──"
 そんなの、わかってますから","...You're being way too desperate, Producer.
 I know that already. "
 1002002020190,灯織,あなたの気持ちだって、ちゃんと届いてるんですからね,"Your feelings reached me properly too, okay?"
-info,produce_events/100200202.json,
-Translator,bike,
+info,produce_events/100200202.json,,
+Translator,bike,,

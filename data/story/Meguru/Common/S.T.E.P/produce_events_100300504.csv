@@ -1,0 +1,85 @@
+id,name,text,trans
+0000000000000,写真シールの音声,"『可愛くポーズ！
+３、２、１────』","Now strike a cute pose! 
+In 3, 2, 1────"
+1003005040001,めぐる＆明るい同級生,！,!
+1003005040010,めぐる,いい写真撮れたねー,We managed to take some good onesー!
+0000000000000,明るい同級生,"へへっ
+めぐると写真撮りたかったんだ～","Ehehe... I've been wanting to take some pictures 
+with you, Meguru～"
+0000000000000,明るい同級生,"ふぅー……けっこう遊んだし
+ちょっと休憩しちゃおっか？","Phew, it's tiring having so much fun! 
+Should we take a break for now?"
+1003005040020,めぐる,しちゃおー,Let's～
+1003005040030,めぐる,あははっ,Hahaha!
+0000000000000,明るい同級生,"それでね……
+この間、推しがさ────","And get this! 
+The other day, my fave was like────"
+1003005040031,めぐる＆明るい同級生,！,!
+0000000000000,赤ちゃんの母親,よしよし……！,"Shhh, there, there...!"
+0000000000000,客たち,…………,......
+0000000000000,明るい同級生,あらら……大変だね,Oh dear... she looks overwhelmed...
+1003005040040,めぐる,……,......
+0000000000000,赤ちゃんの母親,すみません……すみません……,"Shhh, shhh... I'm so sorry for the noise..."
+0000000000000,男性客,……こんなところ連れてくんなよ,...Why even bring a baby to a place like this?
+0000000000000,明るい同級生,……めぐる？,...Meguru?
+1003005040050,めぐる,"いないないないない────
+ばぁー！","Peek...a...boo! Peek...aboo! 
+Booooo!"
+0000000000000,赤ちゃん,──……,──……
+1003005040060,めぐる,"いないないないなーい……
+ぶわぁー！？","Peeeeek...aboo!
+Boooー?!"
+1003005040061,めぐる＆赤ちゃん,あははっ！,Ahahaha!
+0000000000000,赤ちゃんの母親,あ、ありがとうございます……！,T-Thank you so much...!
+0000000000000,客たち,──────,──────
+0000000000000,明るい同級生,……,......
+0000000000000,明るい同級生,向いてると思うけどなー,I really think you'd be perfect for itー
+1003005040070,めぐる,……へっ？,...For what?
+0000000000000,明るい同級生,"アイドル！
+めぐるにさ","Y'know! 
+Being an idol! "
+1003005040080,めぐる,えーっ！？,Huh?!?!?
+1003005040090,めぐる,あんなすごい人たちみたいにはなれないよー,"C'mon now, they're amazing! I'm nothing like thatー"
+0000000000000,明るい同級生,そうかなぁ,You really don't think so?
+1003005040100,めぐる,だって、考えたことなかったし……,"I mean, I've never actually considered it...!"
+0000000000000,明るい同級生,ドルオタの私が言ってるのに？,"Even though I'M recommending you? 
+As a die-hard idol fan?"
+1003005040110,めぐる,……っ,......
+1003005040120,めぐる,えへへ……ありがとう,"Ehehe... well, I appreciate it!"
+1003005040130,めぐる,"でもね、少しでも
+誰かのためになれたらいいなって思ってるんだ","But y'know... if it meant I could be of help to others, 
+even just a little bit... I'd do it."
+1003005040140,めぐる,"あんなふうに、わたしも
+誰かを笑顔にできたらいいなって……！","I wish I could make everyone smile as easily 
+as they can...!"
+1003005040150,めぐる,"……って、できてるかどうかは
+わかんないんだけど……！","...But who knows if I could ever actually do that, 
+though...!"
+0000000000000,配達員,２８３さーん、郵便でーす,283 Production? There's mail for you. 
+0000000000000,プロデューサー,"ああ、どうも！
+お疲れ様でした","Ahh, right!
+Thank you very much! "
+0000000000000,プロデューサー,今日は────１通か……,"Just one today, huh..."
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,へぇ、他薦か……,...Oh? It's a letter of recommendation?
+0000000000000,プロデューサー,……ぷ、プリントシール……！？,...With a photobooth strip attached?!
+0000000000000,プロデューサー,"────
+いや、これは……","────
+No way, this is..."
+select,,この笑顔を探していた,The smile I've searched for
+0000000000000,プロデューサー,"……
+これはすごいぞ","...
+It's wonderful... "
+0000000000000,プロデューサー,"風野さんとは正反対のイメージ……
+けど、求めていたイメージとピッタリで……","She seems to be the complete opposite of 
+Kazano-san... but this might be what we've been 
+missing...!"
+0000000000000,プロデューサー,この子なら、きっと────,"With her, we could───!"
+0000000000000,プロデューサー,！,!
+0000000000000,プロデューサー,はづきさん！,Hazuki-san!
+0000000000000,プロデューサー,"いました
+もうひとりの────","I've found her! 
+Another member for───!"
+info,produce_events/100300504.json,,
+Translator,pyon,,

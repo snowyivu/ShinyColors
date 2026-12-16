@@ -54,7 +54,7 @@ I'm awake... "
 0000000000000,プロデューサー,"まだ高速のサービスエリアだ
 少しだけ休憩……何か飲みたいものとかあるか？","We're still at a highway service area.
 I'm taking a short break... Do you want anything to drink?"
-2003007110150,めぐる,飲みたいもの……えっと……,"A drink... Umm... "
+2003007110150,めぐる,飲みたいもの……えっと……,A drink... Umm... 
 2003007110160,めぐる,"ホットミルク……
 はちみつを……入れたの……","Hot milk... 
 With honey... inside... "
@@ -76,20 +76,20 @@ Where are you going... ?"
 Just lie down, okay?"
 2003007110200,めぐる,ひとりで、大丈夫……？,"Will you be, okay alone... ?"
 0000000000000,プロデューサー,ああ、すぐに戻るよ,"Yeah, I'll be back soon."
-2003007110210,めぐる,ん……,"Mmhm... "
+2003007110210,めぐる,ん……,Mmhm... 
 0000000000000,プロデューサー,"鍵を閉めておくな
 危ないからひとりで外に出ないように","I'll lock the door, okay?
 So that you don't leave while it's dark outside."
 2003007110220,めぐる,"うん……ありがとう……
 なにかあったら呼んで、ね……","Yeah... Thank you... 
 If there's anything, call me, ok... "
-2003007110230,めぐる,待ってる……,"I'm waiting... "
+2003007110230,めぐる,待ってる……,I'm waiting... 
 2003007110240,めぐる,すー、すー…………,"Suu, suu...... "
 0000000000000,プロデューサー,（……ブランケットは確かこの辺りに……）,(... The blanket should be around here... )
 0000000000000,プロデューサー,（あったあった）,(There it is!)
 0000000000000,プロデューサー,（あとは──）,(And then──)
-2003007110250,めぐる,んん……,"Hmm... "
-2003007110260,めぐる,──プロデューサー？　おかえりなさい……,"──Producer? Welcome back... "
+2003007110250,めぐる,んん……,Hmm... 
+2003007110260,めぐる,──プロデューサー？　おかえりなさい……,──Producer? Welcome back... 
 0000000000000,プロデューサー,ただいま、めぐる,"I'm back, Meguru."
 2003007110270,めぐる,あれ、これ……なーに？,"Huh, hey... what's this?"
 0000000000000,プロデューサー,"ポタージュだよ
@@ -100,15 +100,15 @@ They didn't have hot milk, so I got this instead."
 It's so warm... "
 2003007110290,めぐる,プロデューサー、も……,"Producer, you too... "
 0000000000000,プロデューサー,ん？,Hmm?
-2003007110300,めぐる,……,"...... "
+2003007110300,めぐる,……,...... 
 2003007110310,めぐる,"あったかく……してね……
 風邪……引かないように……","Stay warm... okay...
 So that you don't... catch a cold... "
 0000000000000,プロデューサー,……ああ、ありがとう。めぐる,"... Of course. Thanks, Meguru."
-2003007110320,めぐる,…………すー……すー……,"... Suu... Suu... "
+2003007110320,めぐる,…………すー……すー……,... Suu... Suu... 
 0000000000000,プロデューサー,……おやすみ,... Good night.
 0000000000000,プロデューサー,（……やっぱり仕事の時はココアよりもこの味だ──）,"(... Yeah, when I'm at work, this flavor
 suits me better than cocoa──)"
 0000000000000,プロデューサー,──よしっ！　家まであと少し……行くぞ！,──Alright! Just a little further to her house... Here I go!
-info,produce_events/200300711.json,
-Translator,Rinka,
+info,produce_events/200300711.json,,
+Translator,Rinka,,

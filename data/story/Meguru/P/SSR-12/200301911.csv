@@ -77,7 +77,7 @@ That's so weird!"
 0000000000000,プロデューサー,……変わらないよな,"...This never changes, huh...?"
 2003019110190,めぐる,……え？,...Eh?
 0000000000000,プロデューサー,いくつになってもさ────,No matter how old I getー
-0000000000000,プロデューサー,この風の気持ちよさは,"I get to enjoy this breeze all the same. "
+0000000000000,プロデューサー,この風の気持ちよさは,I get to enjoy this breeze all the same. 
 2003019110200,めぐる,…………,......
 2003019110210,めぐる,────うん！,───Mhm!
 2003019110220,めぐる,……ね、プロデューサー,"...Hey, Producer..."
@@ -132,5 +132,5 @@ Let's!"
 What's with the hug all of a sudden──"
 2003019110340,めぐる,"プロデューサー
 ────大好き！","I just love you so much, Producer! "
-info,produce_events/200301911.json,
-Translator,pyon,
+info,produce_events/200301911.json,,
+Translator,pyon,,

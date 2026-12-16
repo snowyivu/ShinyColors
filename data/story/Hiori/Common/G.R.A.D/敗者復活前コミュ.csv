@@ -3,7 +3,7 @@ id,name,text,trans
 本当はいけないと思うんだけどさ……","I think that it's not good for me to say this 
 as a Producer, but..."
 0000000000000,プロデューサー,勝たなくても、いいと思ってるんだ,I think it's okay even if you don't win.
-0000000000000,プロデューサー,勝つために出たわけじゃないから,"Because we didn't join this competition to win it. "
+0000000000000,プロデューサー,勝つために出たわけじゃないから,Because we didn't join this competition to win it. 
 0000000000000,プロデューサー,"だから、灯織は灯織のやりたいように
 思うように、やっておいで","That's why, go ahead and do it as you think 
 you want to."
@@ -20,5 +20,5 @@ Please, Producer."
 0000000000000,プロデューサー,"……わかった
 灯織──勝ってこい！","...Alright. 
 Hiori, go win this thing!"
-info,produce_events/600200304.json,
-Translator,bike,
+info,produce_events/600200304.json,,
+Translator,bike,,

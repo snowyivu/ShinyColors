@@ -50,7 +50,7 @@ as idols..."
 natural for me to stand by their side?"
 1002003020220,灯織,私がなりたかった、目指していたアイドルに──,Have I actually...
 1002003020230,灯織,ちゃんと近づけているのかな……？,gotten closer to being the Idol I wanted to become...?
-0000000000000,車内アナウンス,次は──お出口は右側です,"The doors will be opening on the right side. "
+0000000000000,車内アナウンス,次は──お出口は右側です,The doors will be opening on the right side. 
 1002003020240,灯織,あ、降りなきゃ……,"Ah, I need to get off..."
 0000000000000,プロデューサー,"灯織
 仕事の資料が来たから、目を通してほしいんだが──","Hiori. I got some work documents, can you look 
@@ -82,5 +82,5 @@ for today."
 1002003020320,灯織,"……いえ、わかりました
 今日は早めに休みます","...No, I understand. I'll leave early today."
 1002003020330,灯織,お疲れ様でした,Good work today.
-info,produce_events/100200302.json,
-Translator,bike,
+info,produce_events/100200302.json,,
+Translator,bike,,

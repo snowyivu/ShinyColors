@@ -59,7 +59,7 @@ flipped? "
 ただの私よりも、少し自信を持っている私になれるというか","Performing as the idol ""Hiori Kazano""...
 is like becoming a more confident version of myself. "
 0,プロデューサー,なるほど……その感覚は俺もわかる気がするな,"I see... actually, I understand that feeling quite well."
-2002010110240,灯織,もしかして、スーツですか？,"So your costume would be...your suit? "
+2002010110240,灯織,もしかして、スーツですか？,So your costume would be...your suit? 
 0,プロデューサー,"そう。だから、山歩きの時は
 オフっていうか、普通に楽しんでた部分もあってさ","That's right. Like when we were hiking! 
 Since I was technically off duty, I could enjoy myself 
@@ -76,5 +76,5 @@ these children won't be a problem. "
 楽しいイベントだ。灯織も楽しんでおいで","That's the spirit! It's shaping up to be a fun event. 
 Go out there and enjoy it, Hiori!"
 2002010110300,灯織,はいっ！,Here I go!
-info,produce_events/200201011.json,
-Translator,pyon,
+info,produce_events/200201011.json,,
+Translator,pyon,,

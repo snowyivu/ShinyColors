@@ -100,7 +100,7 @@ I was able to do it!"
 You did well."
 1001001050250,真乃,"みなさん、声援を送ってくれました
 私に……私の歌に……",Everyone cheered for me... and my song....
-0000000000000,プロデューサー,今までの、真乃の頑張りがあってのことだよ,"It's a sign of all of your hard work up to now. "
+0000000000000,プロデューサー,今までの、真乃の頑張りがあってのことだよ,It's a sign of all of your hard work up to now. 
 1001001050260,真乃,"私だけでは今この場に立てていません
 全部プロデューサーさんのおかげです","I can't attribute being at this place now just
 because of my own efforts. It's all because of
@@ -146,5 +146,5 @@ what's important to me."
 Get going."
 1001001050350,真乃,"はい、見ててくださいね
 プロデューサーさんっ","Understood. Please watch me, Producer-san."
-info,produce_events/100100105.json,
-Translator,,
+info,produce_events/100100105.json,,
+Translator,,,

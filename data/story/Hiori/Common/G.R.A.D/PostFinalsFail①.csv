@@ -20,7 +20,7 @@ This is an audition, you know?"
 to fulfill to be selected..."
 6002003090050,灯織,…………私は、今回の基準には合致しなかった,".......Yeah, and I didn't meet the criteria this time."
 6002003090060,灯織,そういうことでしょうか……？,Is that what you mean?
-0000000000000,プロデューサー,俺はそうだって思ってるよ,"At least that's what I think. "
+0000000000000,プロデューサー,俺はそうだって思ってるよ,At least that's what I think. 
 0000000000000,プロデューサー,"だから……あまり気に病みすぎないで、
 次のこと、考えていこう","That's why... you don't have to worry to much 
 about it. Let's start thinking about our next 
@@ -29,5 +29,5 @@ step, yeah?"
 out there."
 6002003090070,灯織,はい……！,Yes...!
 6002003090080,灯織,ありがとうございます、プロデューサー,"Thank you so much, Producer."
-info,produce_events/600200309.json,
-Translator,bike,
+info,produce_events/600200309.json,,
+Translator,bike,,
