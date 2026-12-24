@@ -231,7 +231,7 @@ leave them there..."
 大丈夫……っ？","...h... Hah...
 Are you okay...?"
 4001019060900,霧子,う、うん……っ！,Y-Yes...!
-4001019060910,社長,いや……,"No... "
+4001019060910,社長,いや……,No... 
 4001019060920,社長,"履けるな、おまえなら
 足に合わせるんじゃない──","If anyone can wear them, it's you.
 Like I say, don't match the shoes to your feet──"
@@ -290,5 +290,5 @@ that be him...?"
 4001019061140,あさひ,"サンタさん……っ！
 落とし物……預かってるっす……！！","Santa...
 Your lost present... We have it here!"
-info,game_event_communications/400101906.json,
-Translator,Rinka,
+info,game_event_communications/400101906.json,,
+Translator,Rinka,,

@@ -22,10 +22,10 @@ id,name,text,trans
 3007009020140,結華,──って、さくやん……！？,"Oh, Sakuyan...!?"
 3007009020150,咲耶,"失礼
 そんなに驚かせてしまうとは思っていなかった","Pardon, I didn't mean to scare you. You usually aren't so easily startled."
-3007009020160,咲耶,余程真剣に考えていたんだね,"You must have been completely lost in thought. "
+3007009020160,咲耶,余程真剣に考えていたんだね,You must have been completely lost in thought. 
 3007009020170,結華,"あー……まぁ、うん
 ちょっと人への贈り物をね～……","Ahah... I guess I was. Thinking about what gifts to get people, y'know!"
-3007009020180,結華,クリスマスだし,"It's Christmas and all. "
+3007009020180,結華,クリスマスだし,It's Christmas and all. 
 3007009020190,咲耶,そうか,So that was it!
 3007009020200,咲耶,"それだけ心がこもったプレゼントなら、
 相手も喜ばないはずがないね","If you're putting that much thought into this gift, I'm sure there's no way it won't make whoever it's for very happy."
@@ -34,7 +34,7 @@ id,name,text,trans
 そういう感想になったりしない……？","You sure they aren't gonna go ""This really isn't me"" or ""What's this all of a sudden"" instead...?"
 3007009020230,咲耶,まさか！,By no means!
 3007009020240,咲耶,"気持ちのこもった贈り物というのは、
-きっとどんな時だって幸せを運ぶものだよ","A gift that's filled with feelings will always be something that brings joy. "
+きっとどんな時だって幸せを運ぶものだよ",A gift that's filled with feelings will always be something that brings joy. 
 3007009020250,咲耶,"それに、結華がクリスマスプレゼントを用意するというのは
 別段イメージから離れるようには思わないけれど","I could be wrong, but giving Christmas gifts doesn't seem like something you'd be unused to, Yuika."
 3007009020260,咲耶,何が心配なんだい？,May I ask what exactly you're so worried about?
@@ -90,5 +90,5 @@ id,name,text,trans
 3007009020590,結華,"……おーけーおーけー
 負けたよさくやん、買ってくる","...Okay, okay! You win, Sakuyan. I'll go buy a card."
 3007009020600,結華,……ありがとね,Thanks for this.
-info,produce_events/300700902.json,
-Translator,,
+info,produce_events/300700902.json,,
+Translator,,,

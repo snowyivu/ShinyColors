@@ -76,7 +76,7 @@ So we can let it all out..."
 3012003020410,樹里＆凛世,ささげに　酢をかけ　さしすせそ,"""Sasage ni o ka ke, sa-shi-su-se-so!"""
 3012003020410,樹里＆凛世,その魚　浅瀬で　刺しました,"""Sono uo asase de sashimashita!"""
 3012003020420,樹里,ははっ……,Ha ha...
-3012003020430,凛世,ふふ……,"Fufu... "
+3012003020430,凛世,ふふ……,Fufu... 
 3012003020440,凛世,"どうにも……サ行は……
 物騒でございますね……","It seems... That the sa- sounds... 
 Are still difficult for me..."
@@ -125,5 +125,5 @@ To be done with a properly..."
 I shall take my leave..."
 3012003020720,樹里,"はは……
 さすが、凛世だな……","Ha ha. You really are something else, Rinze."
-info,produce_events/301200302.json,
-Translator,,
+info,produce_events/301200302.json,,
+Translator,,,

@@ -22,7 +22,7 @@ You're a lifesaver, Hazuki-san!"
 Getting official permission from schools is pretty
 complicated... "
 0000000000000,プロデューサー,そんなこと、言ってられないけど……！,I can't be saying things like that though... !
-1017005020040,あさひ,２８３……プロ……,"283... Pro... "
+1017005020040,あさひ,２８３……プロ……,283... Pro... 
 0000000000000,プロデューサー,"ん、そうだ……
 手土産……買っていかないと","Oh, that's right... 
 The gift... I need to go buy one."
@@ -51,9 +51,9 @@ someone else already."
 you to come here, didn't he... ?"
 0000000000000,トレーナー,じゃあ──────,Then──────
 0000000000000,プロデューサー,あれ、トレーナーさんから……珍しいな,"Huh, it's from the lesson trainer... that's rare."
-0000000000000,プロデューサー,はい────……,"Yes────..... "
+0000000000000,プロデューサー,はい────……,Yes────..... 
 0000000000000,プロデューサー,君っ……！,You... !
-1017005020090,あさひ,────……,"────...... "
+1017005020090,あさひ,────……,────...... 
 1017005020100,あさひ,……すべるなあ,... It's slippery.
 1017005020110,あさひ,あ、この前の人っす,"Ah, you're that guy from the other day."
 0000000000000,プロデューサー,"はぁはぁ……
@@ -72,7 +72,7 @@ shoes on. Is it easier to dance in those?"
 キュッてかっこよく止まれないっす！","When I spin, I can keep going like whoosh,
 but I can't finish off coolly like whoop!"
 1017005020150,あさひ,こんな感じで──,Kinda like this──
-0000000000000,プロデューサー,…………,"...... "
+0000000000000,プロデューサー,…………,...... 
 1017005020160,あさひ,ここ、どうしてもすべっちゃうっす,I just keep sliding around no matter what.
 0000000000000,プロデューサー,"…………すごいな
 また覚えたのか","...... That's amazing.
@@ -97,7 +97,7 @@ Leave that to me."
 少しだけ待ってほしい……順序を踏むことも大事だから","But remember, you'll be ""working"" from now on.
 So please wait a while... It's important to do things
 in the right order."
-1017005020190,あさひ,────……,"────...... "
+1017005020190,あさひ,────……,────...... 
 1017005020200,あさひ,"もう、いっす
 帰るっす","I'm done here.
 I'm going home."
@@ -105,7 +105,7 @@ I'm going home."
 0000000000000,プロデューサー,"……わかった
 でも、もう暗い時間だから車で送らせてくれ","... Alright.
 But it's getting dark, so let me send you back by car."
-1017005020210,あさひ,…………,"...... "
+1017005020210,あさひ,…………,...... 
 0000000000000,プロデューサー,じゃあ、また,"Then, see you."
 1017005020220,あさひ,はいっす,Okay.
 0000000000000,プロデューサー,"あー……
@@ -114,8 +114,8 @@ Was that the right way to handle it... ?"
 0000000000000,プロデューサー,"難しい……っていうのは言い訳だな……
 彼女のせいじゃない…………でも…………","I could say it's difficult... but that'd just be an excuse... 
 It's not her fault... but... "
-0000000000000,プロデューサー,ちょっと、調子が狂わされるなあ……,"This is driving me a little crazy... "
+0000000000000,プロデューサー,ちょっと、調子が狂わされるなあ……,This is driving me a little crazy... 
 1017005020230,あさひ,こんな感じで──,Kinda like this──
 0000000000000,プロデューサー,……調子、狂わされるけど──,"... A little crazy, but──"
-info,produce_events/101700502.json,
-Translator,Rinka,
+info,produce_events/101700502.json,,
+Translator,Rinka,,

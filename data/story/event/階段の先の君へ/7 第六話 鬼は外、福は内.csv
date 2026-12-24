@@ -5,7 +5,7 @@ id,name,text,trans
 4001021070021,一同,外ー！,Out!
 4001021070030,果穂,福はー？,And fortunes come?
 4001021070031,一同,内ー！,In!
-4001021070040,果穂,あたしたち……,"We are... "
+4001021070040,果穂,あたしたち……,We are... 
 4001021070041,一同,放課後クライマックスガールズです！,Hokago Climax Girls!
 4001021070050,果穂,"商店街のみなさんも、
 遠くから来てくれたみなさんも……","To everyone from the shopping district,
@@ -21,18 +21,18 @@ and everyone who came here from afar... "
 4001021070130,智代子,"うんうん！
 そうだよ樹里ちゃん、張りきってこう！","Yeah, yeah!
 That's right Juri-chan, bring out all your energy!"
-4001021070140,凛世,──お願いいたします……,"──Please grace us with your words... "
+4001021070140,凛世,──お願いいたします……,──Please grace us with your words... 
 4001021070150,樹里,"……わかったよ
 ってか、先に言っとけよな……！","...Okay, I'll do it.
 But next time, tell me beforehand...!"
-4001021070160,樹里,あー……,"Uhhh... "
+4001021070160,樹里,あー……,Uhhh... 
 4001021070170,樹里,"ええと、
 今日は集まってくれて、本当にありがとうございます","Umm,
 thanks a lot for gathering here today."
 4001021070180,樹里,"放課後クライマックスガールズの、
 西城樹里です","I'm Hokago Climax Girls'
 Juri Saijo."
-4001021070190,樹里,…………,"...... "
+4001021070190,樹里,…………,...... 
 4001021070200,樹里,"アタシたちは、２８３プロダクションという
 事務所に所属している、アイドルです","We're idols belonging to an
 agency called 283 Production."
@@ -54,7 +54,7 @@ became a part of Hokago Climax Girls, and... "
 4001021070270,樹里,チョコ,Choco.
 4001021070280,智代子,はーい！,Heeere!
 4001021070290,樹里,凛世,Rinze.
-4001021070300,凛世,はい……,"Here... "
+4001021070300,凛世,はい……,Here... 
 4001021070310,樹里,夏葉,Natsuha.
 4001021070320,夏葉,うふふ、はい,"Ufufu, I'm here."
 4001021070330,樹里,"それから、支えてくれるスタッフの人たち、
@@ -97,7 +97,7 @@ What are your thoughts, Juri?"
 0000000000000,プロデューサー,"はは、悪い
 でも気になってさ","Haha, sorry.
 But I want to know what you think."
-4001021070470,樹里,…………アタシは,"... As for me... "
+4001021070470,樹里,…………アタシは,... As for me... 
 4001021070480,樹里,"ちょっとだけ、前に進めた気がする
 ……ほんとに、一歩くらいだけど","I think that I could move forward, just a little bit.
 ... It's only by one small step, though."
@@ -143,5 +143,5 @@ Demons out!"
 4001021070571,一同,鬼は外ー！,Demons out!
 4001021070580,果穂,福は内ー！,Fortunes in!
 4001021070581,一同,福は内ー！,Fortunes in!
-info,game_event_communications/400102107.json,
-Translator,Rinka,
+info,game_event_communications/400102107.json,,
+Translator,Rinka,,

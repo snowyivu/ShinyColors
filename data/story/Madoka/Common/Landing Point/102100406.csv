@@ -28,7 +28,7 @@ the sake of others,"
 1021004060120,円香,それを聞く『ひとりひとり』の歌になれ,"My song becomes a song sung ""for each
 and everyone"" of those who hear it."
 1021004060130,円香,そして、それを聞きたいと集まった人がいることを,"And for those who come together, wanting to listen,"
-1021004060140,円香,私は,"I... "
+1021004060140,円香,私は,I... 
 0000000000000,プロデューサー,……ん？,... Hm?
 0000000000000,プロデューサー,歌声……？,A voice...?
 0000000000000,プロデューサー,誰かが歌っているのかな,Who's singing?
@@ -61,5 +61,5 @@ you know, unexpected tasks."
 0000000000000,プロデューサー,たっぷりエビグラタンかな,How about shrimp filled gratin?
 1021004060190,円香,そうですね,Why not.
 1021004060200,プロデューサー,行くか,Let's go then.
-info,produce_events/102100406.json,
-Translator,Mycstea,
+info,produce_events/102100406.json,,
+Translator,Mycstea,,

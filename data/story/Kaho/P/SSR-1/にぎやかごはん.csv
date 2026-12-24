@@ -61,7 +61,7 @@ I want to eat curry like an adult!"
 But this curry looks really good too!"
 2009004020140,果穂,"いただきますっ
 ……っ！？",Thank you for the meal...!?
-0000000000000,プロデューサー,（あ……もしかして……）,"(Ah... Maybe...) "
+0000000000000,プロデューサー,（あ……もしかして……）,(Ah... Maybe...) 
 2009004020150,果穂,"か……からいですー……
 し、舌がヒリヒリしますっ……","I-It's spicy...
 It's burning my tongue..."
@@ -94,7 +94,7 @@ much cheese... It looks so tasty! I'll go with it!"
 2009004020220,果穂,"……はいっ。スゴく熱そうですっ……！
 ゆっくり食べます！","...Yeah, it looks really good and hot...!
 I'll try to eat it slowly!"
-0000000000000,プロデューサー,そうだな、やけどしないように気を付けて,"Yeah try not to get burned while eating it. "
+0000000000000,プロデューサー,そうだな、やけどしないように気を付けて,Yeah try not to get burned while eating it. 
 2009004020230,果穂,"はいっ……
 ふうー……ふうー……",Yeah... Foo-Foo...
 2009004020240,果穂,"はむっ……
@@ -141,7 +141,7 @@ Why are they shaped so pretty?"
 2009004020350,果穂,あたしが丸めた時は変な形になっちゃって……,"But when I try to roll my hamburgers,
 they come out weirdly shaped..."
 0000000000000,プロデューサー,"そうか……
-味はどうだったんだ？","I see... What about how it tastes? "
+味はどうだったんだ？",I see... What about how it tastes? 
 2009004020360,果穂,"あ、美味しかったですっ。でも、形がやっぱり気になって
 ……こんなふうに、きれいに作れたらいいのになぁ","Ah, it tasted really good. Even with its weird shape.
 ...I wish I could make it as pretty like this."
@@ -157,5 +157,5 @@ practicing many times, right?"
 Thank you, Producer-san!"
 2009004020380,果穂,"あたし、もっともっとお手伝いして
 上手にハンバーグ、作れるようになりますっ！",I'll keep helping to make hamburgers 'til I'm good at it!
-info,produce_events/200900402.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900402.json,,
+Translator,W0ps (edited by meri),,

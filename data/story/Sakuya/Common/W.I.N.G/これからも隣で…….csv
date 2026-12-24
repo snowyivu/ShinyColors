@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6006001090010,咲耶,"やぁ、プロデューサー
 私を迎えに来てくれたのかい？","Hey, Producer. Did you come to get me?"
 0000000000000,プロデューサー,"ああ、はづきさんがここにいるって
@@ -126,5 +126,5 @@ From now on, I'll always be beside you."
 昇って行けそうな気がするよ","If I'm with you, I feel like no matter how high the 
 destination is, I can reach it."
 6006001090270,咲耶,これからもよろしく、プロデューサー,Please continue to take care of me... Producer.
-info,produce_events/600600109.json,
-Translator,Batsu,
+info,produce_events/600600109.json,,
+Translator,Batsu,,

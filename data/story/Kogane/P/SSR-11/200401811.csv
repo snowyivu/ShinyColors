@@ -16,7 +16,7 @@ you collapse from holding back too much. "
 2004018110050,恋鐘,うちのスマホからやね,My phone's ringin'.
 2004018110060,恋鐘,お母ちゃんから～！,It's from Ma〜!
 2004018110070,恋鐘,プロデューサー、ちょっと出るけん,"I'm gonna take this real quick, Producer. "
-0000000000000,プロデューサー,ああ,"Go ahead. "
+0000000000000,プロデューサー,ああ,Go ahead. 
 2004018110080,恋鐘,"もしもし、お母ちゃん～？
 ……ふふ、うん、うちは元気でやっとるよ～","Hello, Ma〜?
 ......Fufu, yeah, I'm doin' good〜"
@@ -26,7 +26,7 @@ I saw the TV show you were on the other day."""
 0000000000000,恋鐘の母,"『いっぱいカメラに映っとったね
 歌も踊りも上手で、うち、見入ってしまったとよ』","""You were on camera a lot. Your singin' 
 n' dancin' is great, too. I couldn't look away."""
-2004018110090,恋鐘,んふふ～、ありがとう,"Mhehe〜 Thank you. "
+2004018110090,恋鐘,んふふ～、ありがとう,Mhehe〜 Thank you. 
 0000000000000,恋鐘の母,"『……お父ちゃんも一緒に観とったよ
 心の入った歌やって言いよったばい』","""......Your Pa was watchin', too. 
 He said you were singin' from the heart."""
@@ -46,8 +46,8 @@ Your Pa's actually listenin' to our conversation. "
 ふたりがこがん、うちのこと気にしてくれて","......I'm real happy that y'all 
 both care about me so much. "
 0000000000000,恋鐘の母,『そいやったら──』,"""Then, how about──"""
-2004018110130,恋鐘,うちはまだまだ帰れんばい,"But I can't come home yet. "
-2004018110140,恋鐘,……まだ、ばりすごかアイドルになっとらんけん,"I haven't become an amazin' idol yet. "
+2004018110130,恋鐘,うちはまだまだ帰れんばい,But I can't come home yet. 
+2004018110140,恋鐘,……まだ、ばりすごかアイドルになっとらんけん,I haven't become an amazin' idol yet. 
 2004018110150,恋鐘,"うん……うん……じゃあまた
 今度はうちから電話する","Yeah... Mhm... Alright. 
 I'll call you again tomorrow. "
@@ -63,7 +63,7 @@ I can adjust your schedule────"
 2004018110180,恋鐘,"心配してくれてありがとう、プロデューサー
 ばってん、大丈夫","Thank you for worryin', Producer. 
 But it's alright. "
-2004018110190,恋鐘,……戻るとは、今じゃなかけん,"......It ain't time for me to go back yet. "
+2004018110190,恋鐘,……戻るとは、今じゃなかけん,......It ain't time for me to go back yet. 
 2004018110200,恋鐘,"うちはもっともっと……
 宇宙一のばりすごかアイドルにならんば！","I've gotta be better n' better......
 The most amazin' idol in the universe first! "
@@ -75,7 +75,7 @@ most amazing idol in the universe, Kogane?"
 2004018110220,恋鐘,"うちが世界中のみんなば
 笑顔にできるようになったら……やろか？","I reckon if I could make everyone 
 in the world smile... I'd have done it?"
-0000000000000,プロデューサー,それは……また一段と高い目標だ,"That is... an even higher goal. "
+0000000000000,プロデューサー,それは……また一段と高い目標だ,That is... an even higher goal. 
 0000000000000,プロデューサー,でも──うん、恋鐘らしい,"But── Yeah, it's definitely like you. "
 0000000000000,プロデューサー,"恋鐘を宇宙一のアイドルにするために
 俺ももっと頑張らないとな","I'll have to work harder too, so we can 
@@ -86,5 +86,5 @@ together from here on out!"
 2004018110240,恋鐘,"……まかせとって、プロデューサー！
 アイドルやらせたら、うちの右に出るもんはおらんけん","......Just leave it to me, Producer!
 There's no kinda idol better'n me!"
-info,produce_events/200401811.json,
-Translator,laynie,
+info,produce_events/200401811.json,,
+Translator,laynie,,

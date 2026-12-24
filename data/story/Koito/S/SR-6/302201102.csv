@@ -85,7 +85,7 @@ gave you, Fukumaru-san. It hasn't gone unnoticed."
 0000000000000,スタッフ,"一番人気の商品とか、
 こだわってる部分まで覚えてくださってるって","You've impressed us! You remembered even the small 
 details, which we're quite particular about. "
-0000000000000,スタッフ,お店の方も喜んでましたよ！,"Even the bakery staff were delighted. "
+0000000000000,スタッフ,お店の方も喜んでましたよ！,Even the bakery staff were delighted. 
 3022011020280,小糸,そ、そうなんですね……！,R-Really...?!
 3022011020290,小糸,ありがとうございます……！,"I-I'm glad, thank you so much...!"
 3022011020300,雛菜,"……あ、小糸ちゃん
@@ -106,5 +106,5 @@ I'll have some now...!"
 It's good isn't it, Koito-chan～?"
 3022011020390,小糸,……うん……！,M-Mhm...!
 3022011020400,小糸,美味しいよ……！,"It's really, really good...!"
-info,produce_events/302201102.json,
-Translator,pyon,
+info,produce_events/302201102.json,,
+Translator,pyon,,

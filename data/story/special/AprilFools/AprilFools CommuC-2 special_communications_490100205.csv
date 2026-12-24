@@ -1,0 +1,349 @@
+id,name,text,trans
+0000000000000,プロデューサー,（甜花の言う通り、大崎家の前まで来てみたが……）,"(Just like Tenka asked, I made my way to the front of the Osaki Residence.)"
+4901002050010,甜花,……鍵、開けたよ……,It's open...
+0000000000000,プロデューサー,あ、ああ……入るぞ,O-Okay. I'll let myself in.
+4901002050020,甜花,お帰りなさい……,Welcome home...
+4901002050030,甜花,──お兄ちゃん,Big brother.
+0000000000000,プロデューサー,"ん……！？
+甜花、今なんて──","Huh!?!
+Tenka, what did you just──"
+4901002050040,甘奈,"お兄ちゃんおっかえり～
+今日もお仕事お疲れ様☆","Welcome back, big bro.
+You must be tired from today's work."
+0000000000000,プロデューサー,"ああ、ありがとう……
+って、ふたりともその呼び方は……？","Oh, thank you for your concern.
+Wait, what's with you two calling me that?"
+4901002050050,甘奈,あれ？　何かおかしかった？,Hmm? Was it weird?
+0000000000000,プロデューサー,"おかしいっていうか……あっ、わかった
+はは、俺のことからかってるんだろ","Not that it's weird but... Oh, I get it.
+Haha, you two are trying to make fun of me, aren't you?"
+4901002050060,甜花,"……？
+なんの、こと？","Huh?
+What are you talking about?"
+0000000000000,プロデューサー,"（あ、あれ……？　なんだか、
+冗談という雰囲気でもないような……？）","(H-Huh? Is it just me or
+they don't seem to be joking about this?)"
+4901002050070,千雪,"ふふ、賑やかね
+何かあったの？","Fufu, you all seem to be having fun.
+Did something happen?"
+0000000000000,プロデューサー,"お、良かった……
+千雪も来てたのか","Oh, thank goodness.
+I see that you're here too, Chiyuki."
+4901002050080,千雪,"あら？
+どうして私の顔を見てそんなに安心するの──","Oh my.
+How come you look so relieved looking at my face,"
+4901002050090,千雪,──兄さん,Brother.
+0000000000000,プロデューサー,"（！　千雪まで！？
+一体、何がどうなってるんだ……）","(Not Chiyuki too!?
+Just what is going on here?)"
+4901002050100,千雪,"……甘奈ちゃん、甜花ちゃん
+兄さんどうかしたの？","Amana, Tenka, do you have any idea what happened to our brother?"
+4901002050110,甜花,……わからない,No idea...
+0000000000000,プロデューサー,"えっと……すまない、変なことを聞くかもしれないんだが
+俺は、みんなの……『何』だ？","Umm... I'm sorry if I'll be asking something weird
+but, what am I to you?"
+4901002050120,千雪,何って……私たちの家族で……,"What, you ask. We're a family."
+4901002050130,甘奈,長男、だよね☆,"The oldest son, remember?"
+0000000000000,プロデューサー,"な、なるほど……そう、だよな……
+俺は、長男……","I-I see... That's right...
+I'm the oldest one here..."
+0000000000000,プロデューサー,"（みんな真剣な顔で嘘を言っている様子ではないよな……
+ここは一旦、俺も兄として行動しよう）",(All of them look serious in what they're saying that they don't seem to be lying. I'll just pretend to be the brother for the mean time.)
+4901002050140,千雪,"──そういえば
+甜花ちゃん、あのことは兄さんにもうお願いしたの？","By the way, Tenka,
+have you asked brother about that thing?"
+4901002050150,甜花,"あ……ううん……
+今から話すところ……","Ah... not yet...
+Tenka is about to ask..."
+4901002050160,甜花,"お兄ちゃん……甜花ね……千雪お姉ちゃんに教わって
+お料理、してみたの……",Big bro... you see... Tenka tried cooking the dish that Big Sis Chiyuki taught her...
+4901002050170,甜花,お兄ちゃん、食べてくれる……？,Would you to have some?
+0000000000000,プロデューサー,"（え、えっと……これは妹からのお願いになるんだよな
+それなら……）","(L-Let's see... This is a favor coming from my little sister, right?
+In that case,)"
+select,,"今から
+ちょっと用事が……","There's something
+I need to do right now..."
+select,,"もちろん、
+いただくよ","Of course,
+I'd love to"
+select,,"みんなで
+一緒に食べよう","Let's eat it
+together"
+4901002050180,千雪,一緒に……ですか？,"Together, you say?"
+0000000000000,プロデューサー,"ああ、どうせなら
+家族団欒、一緒に食べたいと思ってな","Yeah. Since we're one big happy family, I was thinking that we can eat it together."
+0000000000000,プロデューサー,甜花、どうかな？,"What do you say, Tenka?"
+4901002050190,甜花,"うん……いっぱい作ったから
+千雪お姉ちゃんにも、なーちゃんにも食べてもらいたい……","Yes... Since Tenka made a lot, she wants Big Sis Chiyuki and Naa-chan to have a taste of it too..."
+4901002050200,甘奈,甜花ちゃん……！,Tenka!
+0000000000000,プロデューサー,"はは、決まりだな
+それじゃあ、準備しようか","Haha. Then, it's settled.
+Okay, let's get the table ready."
+4901002050210,甘奈,"うん！
+じゃあ今日は甘奈がお皿を出す係ねっ","Okay!
+I'll take out the plates today."
+0000000000000,プロデューサー,"それじゃあいいか？
+せーの……","Everyone ready?
+And──"
+4901002050211,一同,いただきまーす！,Thanks for the food!
+0000000000000,プロデューサー,"よし！　じゃあ、さっそく
+甜花のお手製料理を味わわせてもらおうかな",Alright! Let's cut to the chase and have a taste of the food prepared by Tenka!
+0000000000000,プロデューサー,"──んまい！
+こんなハンバーグが家で食べられるなんて、最高だよ",So good! To be able to taste this awesome hamburg steak at home is really the best!
+4901002050220,甜花,"にへへ……
+お兄ちゃん……よかった","Nihehe,
+Glad you liked it... Big bro..."
+4901002050230,千雪,"あっ、このたまごも
+ソースの味とぴったりで美味しいわ……！","Oh, this eggs goes perfect with the sauce.
+It's really delicious!"
+4901002050240,甘奈,"よかったね、甜花ちゃん
+頑張って作った甲斐あったね","Isn't that nice, Tenka!
+It made all your time and effort worthwhile."
+4901002050250,甜花,"うん……
+みんなが美味しいって言ってくれるの、嬉しい……","Yes...
+It makes Tenka happy that everyone is saying that it's delicious."
+4901002050251,甘奈＆千雪,ふふっ……,Fufu...
+0000000000000,プロデューサー,"（流されるままにご飯を食べることになったけど……
+こういう雰囲気、良いもんだよなぁ）",(I got dragged into eating a meal but... it's nice to have an atmosphere like this.)
+4901002050260,甘奈,"あっ！　お兄ちゃん、お箸が止まってるよ？
+甘奈、もらっちゃおうかなー","Ah! Big bro, did you just stopped eating?
+In that case, I guess I'll take that."
+0000000000000,プロデューサー,"な……！　これは味わって食べてるんだ
+たとえ甘奈にだろうと甜花のハンバーグはわけてやれないぞ","Wha! I'm just savoring it as I eat.
+I won't share Tenka's hamburg steak, not even to you."
+4901002050270,甜花,"にへへ……
+おかわりもあるから、ね","Nihehe,
+There are plenty of seconds."
+4901002050271,一同,ごちそうさまでした！,Thank you for the wonderful meal!
+4901002050280,甘奈,"ふぅ……！
+甘奈、お腹いっぱい……！","Whew,
+I'm full!"
+4901002050290,千雪,"私もよ
+甜花ちゃんのお料理が美味しくて、たくさん食べちゃった♪","Me too.
+Tenka's cooking is so delicious that I've eaten quite a lot."
+0000000000000,プロデューサー,ああ……、しばらく動けそうにないよ……,Yeah... I don't think I'll be moving for a while...
+4901002050300,甜花,にへへ……お粗末さまでした……！,"Nihehe, Tenka's glad that you were satisfied with what she served!"
+4901002050310,甘奈,"それじゃあ……
+お兄ちゃん、次は甘奈たちと遊ぼ！","Okay,
+Big bro, play with us next!"
+4901002050320,甜花,甜花も……一緒にゲームしたい……,Tenka also... wants to plays games with you...
+4901002050330,千雪,あらあら……兄さんったら人気者ですね♪,"Oh my, aren't you popular, brother♪"
+0000000000000,プロデューサー,はは、そうだな……,"Haha, looks that way."
+0000000000000,プロデューサー,"でも、ごめん……もう行くよ
+帰らないといけない場所があるんだ……","But, please forgive me. I really have to leave.
+There's a place that I need to go back to."
+4901002050340,甘奈,"え……お兄ちゃん、どっか行っちゃうの……？
+やだよ……","Eh? You're going away, big bro?
+No, I don't want that."
+0000000000000,プロデューサー,ああ……残念だけど……,Yes... I'm afraid I can't stay...
+4901002050350,甜花,"そんな……甜花のお料理……
+本当は美味しくなかったから……？","No... Is it because...
+Tenka's cooking was actually bad?"
+0000000000000,プロデューサー,"ち、違う……！
+そういうことじゃなくて──","N-No, that's not it."
+4901002050360,千雪,"……こら、ふたりとも
+兄さんを困らせちゃダメでしょ？","Now, you two.
+We shouldn't be making things hard for your brother, remember?"
+4901002050370,甘奈,でも……！,But!
+4901002050380,千雪,"ちょっと落ち着いて
+兄さんの話を聞きましょう","Let's calm down first and
+listen to what our brother has to say."
+4901002050390,甘奈,……うん……,...Okay.
+4901002050400,千雪,兄さん……どうしても、行ってしまうんですか？,"Big brother... Do you really have to go, no matter what?"
+0000000000000,プロデューサー,ああ、とても大事な仕事を残してきているからな……,Yes. There's this very important work that I left behind so...
+4901002050410,千雪,"甘奈ちゃんも甜花ちゃんも、こんなに悲しんでるのに？
+それに、私だって……","Even if this is making Amana and Tenka this sad?
+Not to mention, I feel the same as them..."
+0000000000000,プロデューサー,"……ごめん
+それでも、行かなくちゃいけない","I'm really sorry.
+But, I have to go."
+4901002050420,千雪,"そこまで言うなら……わかりました
+甘奈ちゃんも甜花ちゃんも、お兄ちゃんを困らせちゃダメよ","If you insist then... okay.
+Amana, Tenka, let's not make this harder for our brother."
+4901002050430,甜花,うん……わかった……,Okay... Tenka understands...
+4901002050440,甘奈,そうだね……大事なことなんだもんね……,"Yeah... It's really that important, isn't it."
+0000000000000,プロデューサー,すまない……でも、お皿くらいは洗って──,"I'm really sorry... But, at the very least, let me wash──"
+0000000000000,プロデューサー,"あ、れ……？
+めまいが……","Hmm?
+I'm feeling dizzy..."
+4901002050450,千雪,"……どうやら、もう時間がないみたいですね
+それじゃあ、いつまでもお待ちしておりますから──","It seems that you don't have much time left. In that case, please do remember that we'll be always be here waiting for you."
+4901002050451,一同,行ってらっしゃい、お兄ちゃん,"Take care, big bro."
+0000000000000,プロデューサー,ん……,Hmm...
+4901002050460,千雪,"あら？
+ごめんなさい、起こしちゃいましたか……？","Oh, I'm sorry. Did I wake you up?"
+0000000000000,プロデューサー,"あ、いや……
+うたたねだったから、すぐに目が覚めたみたいだ","No, it's alright.
+I seem to have just dozed off so I woke up right away."
+4901002050470,甘奈,"大丈夫？
+プロデューサーさん、最近働きすぎじゃない……？","You sure you're alright, Producer?
+You've been working too much lately."
+4901002050480,甜花,"プロデューサーさん……
+無理しちゃ……ダメだよ……","Producer...
+It's bad... to overwork..."
+0000000000000,プロデューサー,"はは、ふたりとも、心配してくれてありがとうな
+確かに、ちょっと疲れがたまってたみたいだ","Haha, thank you for worrying about me, you two.
+Yeah, I guess I've accumulated a little stress lately."
+4901002050490,千雪,良かったら、コーヒーでも淹れてきましょうか？,"If you like, how about I make you a cup of coffee?"
+0000000000000,プロデューサー,"ああ……そうだな
+それじゃあ、お願いしようかな","Hmm... Sure,
+I'll take up your offer then."
+4901002050500,千雪,"ふふ……少し待っていてくださいね
+すぐに戻ってきますから","Fufu... Please wait for a while.
+I'll be right back."
+0000000000000,プロデューサー,ありがとう、千雪,"Thank you, Chiyuki."
+0000000000000,プロデューサー,"……アルストロメリアは
+家族みたいにあったかいな……","Alstroemeria sure has this
+family-like warmth to it."
+4901002050510,甘奈,"えー？
+どうしたの急に？","Eh?
+What's with that out of the blue?"
+0000000000000,プロデューサー,いや……なんとなく、そう思ってな,Well... I just think so.
+4901002050520,千雪,"ふふ、そう言ってもらえるの
+なんだか嬉しいですね","Fufu,
+I'm very happy to be told that."
+4901002050530,甜花,"うん……！
+甜花も……一緒……！","Yes!
+Tenka... think so too!"
+4901002050540,甘奈,"えへへ、そうだね
+なんとなく、あったかい気持ちになるね","Ehehe, yeah.
+It kinda feels very touching."
+4901002050541,一同,ふふ……！,Fufu...
+0000000000000,プロデューサー,"（たとえ違う世界でも、甜花が頑張って作ってくれたんだ
+食べないわけにはいかない……！）","(Even if this is a different world, Tenka did her best to make this for me.
+There's no way I wouldn't eat it!)"
+4901002050550,甜花,"にへへ……ありがとう、お兄ちゃん……！
+すぐ持ってくるね……！","Nihehe, thank you, big bro!
+Tenka will bring it right away!"
+4901002050560,甜花,お待たせ……,Sorry to kept you waiting...
+0000000000000,プロデューサー,おっ、美味しそうなハンバーグだな！,"Ooh, what a tasty-looking hamburg steak!"
+0000000000000,プロデューサー,それじゃあ、さっそく──,"Okay, I'll have a bite right away."
+4901002050570,甜花,…………っ,......
+0000000000000,プロデューサー,"あー……甜花？
+そんなにじっと見られると、食べづらいんだが……","Umm, Tenka?
+You staring me like that kinda makes it hard for me to eat."
+4901002050580,甜花,"あっ……！
+ご、ごめんなさい……","Ah!
+T-Tenka's sorry about that..."
+0000000000000,プロデューサー,"いや、はは……
+気を取り直して──ぱくっ","It's alright. Haha.
+Going back── *om*"
+0000000000000,プロデューサー,もぐもぐ……,*Nom nom*
+4901002050590,甜花,…………どう、かな？,...How is it?
+0000000000000,プロデューサー,"──うん！
+すごく美味しいよ、甜花！","Yeah!
+This is really delicious, Tenka!"
+4901002050600,甜花,やった……！,Tenka did it!
+0000000000000,プロデューサー,これなら、どんどん箸が進んじゃうな……！,"With a dish this good, I'm going to eat a lot of it!"
+4901002050610,甜花,"にへへ……お兄ちゃん……
+焦らないで……","Nihehe, big bro...
+You can take your time..."
+0000000000000,プロデューサー,"あ……はは、そうだな
+でもそれくらい美味しいよ","Oh. Haha, right.
+But it's really that good."
+0000000000000,プロデューサー,"弟子の甜花がこんなに上手なら、
+師匠の千雪はもっとすごいんだろうな","If Apprentice Tenka is this good, I guess Master Chiyuki would even be more amazing."
+4901002050620,千雪,"あら？　そんなふうに言われちゃったら、
+私も頑張っちゃおうかなっ","Oh. After being complimented like that,
+I guess I cook something too."
+4901002050630,千雪,ちょっと待っててね♪,Please wait for a while♪
+0000000000000,プロデューサー,ん？,Hmm?
+4901002050640,千雪,"お待たせしました～
+千雪特製、野菜炒めの完成ですっ","Here you go.
+The Chiyuki Special Vegetable Stir Fry."
+0000000000000,プロデューサー,"おお……！
+これは、また美味しそうな……","Ooh!
+I got served another wonderful dish."
+4901002050650,千雪,ふふっ、た～んと召し上がれ♪,"Fufu, please enjoy what I cooked♪"
+0000000000000,プロデューサー,"ああ、それじゃあ
+遠慮なく、いただきます！","Okay.
+I'll be helping myself to this then!"
+0000000000000,プロデューサー,"──うまい！
+それに、優しい味がする！","So good!
+And it has that subtle flavor!"
+4901002050660,千雪,ふふ、兄さんの口に合ったようで良かった……,"Fufu, I'm glad that it is to your liking, brother."
+4901002050670,甜花,"にへへ……千雪さん良かったね……
+ハイ、ターッチ！　いえい♪","Nihehe, isn't that nice, Chiyuki.
+High five! Yay!"
+4901002050680,千雪,"ふふ、ありがとう甜花ちゃん
+ハイ、ターッチ！","Fufu. Thank you, Tenka.
+High five!"
+4901002050690,甘奈,"あ～！　ふたりだけお兄ちゃんに食べてもらって、
+なんかズルいな～！",Ah! It's kinda unfair that only you two get to cook something for big bro!
+4901002050700,甘奈,甘奈も、何か作ってくる！,I'm going to cook something too!
+0000000000000,プロデューサー,"え……！？
+あ、甘奈、さすがにこれ以上はお腹が……","Huh!?
+A-Amana, my stomach wouldn't be able to handle any more than these."
+4901002050710,甘奈,お兄ちゃん……甘奈の料理だけ、食べられないの……？,Big bro... Is my cooking would be the only one that you won't eat?
+0000000000000,プロデューサー,うっ、そんな目で見られると……しかしなぁ……,Uuh  If you look at me with those eyes... But still...
+4901002050720,千雪,甘奈ちゃん、あんまり兄さんを困らせちゃダメよ,"Amana, you shouldn't be making things hard for your brother."
+4901002050730,甘奈,"でも～……
+甘奈だけ、食べてもらってない……",But... I feel left out with him not eating something I made...
+0000000000000,プロデューサー,"そうだな……じゃあ明日の朝ごはんは
+甘奈に作ってもらうっていうのはどうだ？","Let's see... Well, how does making my breakfast tomorrow sound?"
+4901002050740,甘奈,"え！　いいの！？
+やったー☆","Eh? Really?
+Alright!"
+4901002050750,千雪,ふふ……良かったわね、甘奈ちゃん,"Fufu. Isn't that nice, Amana?"
+4901002050760,甘奈,"うん！　明日の朝は
+とびっきり美味しいの作ってあげるからね、お兄ちゃん！","Yes! I'm so going to make you a very delicious breakfast tomorrow, big bro!"
+0000000000000,プロデューサー,はは、楽しみにしておくよ,"Haha, I'm looking forward to it."
+4901002050770,甜花,ふぁ……ん……,Fuwaa... mmm...
+0000000000000,プロデューサー,あれ？　甜花、眠いのか？,"Hmm? Are you sleepy, Tenka?"
+4901002050780,甜花,"うん……でも……
+まだ、お兄ちゃんと……遊びたい……","Yes... but...
+Tenka still wants... to play with you some more..."
+0000000000000,プロデューサー,"はは、別に今日だけじゃないんだから
+今日はこのくらいにしとこう","Haha, it's not like we can only do this today.
+Let's call it a day."
+4901002050790,甘奈,"そうだね、甜花ちゃん
+お兄ちゃんには、明日また思いっきり遊んでもらおう！","Big bro's right, Tenka.
+Just ask him to play with you as much as you like tomorrow, okay!"
+4901002050800,甜花,"うん……わかった……
+おやすみなさい……お兄ちゃん……","Okay... Tenka understands...
+Good night... big bro..."
+4901002050810,甘奈,お休みなさ～い☆,Good night.
+4901002050820,千雪,"私も、今日はもうお休みしますね
+お休みなさい、兄さん","I'm going to bed too.
+Good night, brother."
+0000000000000,プロデューサー,ああ、お休み,"Yeah, good night."
+0000000000000,プロデューサー,"──さて、俺もそろそろ寝とこうかな
+明日も仕事があるし……","Well, I better get some sleep myself.
+I still have work to do for tomorrow."
+0000000000000,プロデューサー,"……ん？　仕事？
+今、何か引っかかったような……","Hmm? Work?
+It feels like I've been held up..."
+0000000000000,プロデューサー,"…………まぁいいや
+お休み～……","Oh well.
+Good night."
+0000000000000,,『古びたメモを発見した』,"""There was an old note."""
+0000000000000,,//背景：大崎家リビング（朝）,
+4901002050830,甜花,え？　用事？,Eh? Something to do?
+0000000000000,プロデューサー,"ああ、ちょっと……予定があって
+だから……ごめん！","Yes, I have this schedule so...
+I'm sorry!"
+4901002050840,甘奈,あ！　お兄ちゃん！？,Ah! Big bro!?
+0000000000000,プロデューサー,"（すまない……！
+今は、こんなことをしている場合じゃないんだ……！）","(I'm sorry!
+But I shouldn't be doing this right now!)"
+0000000000000,プロデューサー,"……あれ？
+ど、どうしてここに戻ってきちゃうんだ……？","Huh?
+W-Why am I here again?"
+4901002050850,千雪,"ふふ、兄さんったら
+慌てちゃって可愛い……♪","Fufu. Oh you, brother.
+You're so cute when you when flustering like that...♪"
+4901002050860,甘奈,"えへへ、
+お兄ちゃんはず～っとおうちにいるんだよ☆","Ehehe!
+Big bro, you will always be here in our house."
+0000000000000,プロデューサー,"そ、そんなはずはない……！
+もう一度だ……！","T-That's not true!
+I'll try once more!"
+0000000000000,プロデューサー,どうして……どうして出られないんだ……！,Why? Why can't I get out of here!
+4901002050870,甜花,お兄ちゃん……お帰りなさい……,Welcome home... Big bro...
+4901002050880,甜花,"甜花の料理、食べて……
+ね？","Please eat the dish Tenka cooked...
+Okay?"
+0000000000000,,『古びたメモを発見した』,"""There was an old note."""
+info,special_communications/490100205.json,,
+Translator,,,

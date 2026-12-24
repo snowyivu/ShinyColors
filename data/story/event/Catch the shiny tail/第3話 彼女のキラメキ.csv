@@ -20,7 +20,7 @@ Don't apologize."
 0000000000000,プロデューサー,"真乃が連絡くれたから、
 みんなの状況がわかって助かってるくらいだ","I'm glad you contacted me,
 because now I know the situation on the ground."
-4001009040040,真乃,そんな……,"It's nothing... "
+4001009040040,真乃,そんな……,It's nothing... 
 0000000000000,プロデューサー,"……えーと、そしたら……
 灯織とめぐるも、今一緒にいるってことでいいんだよな？","... Ummm, and also... 
 Can I confirm that Hiori and Meguru are with you too?"
@@ -55,7 +55,7 @@ he'll pick us up partway!"
 I feel kind of sorry though... "
 4001009040180,灯織,でも、嬉しい,But I'm glad.
 4001009040190,めぐる,えへへ、言っとく,"Ehehe, I'll let him know."
-4001009040200,真乃,……,"...... "
+4001009040200,真乃,……,...... 
 4001009040210,めぐる,"──迷惑かけちゃってごめんなさい、プロデューサー
 でもありがとう！　すっごく嬉しい！","──Sorry for causing you trouble, Producer.
 But thank you! We're so glad you'll come get us!"
@@ -71,7 +71,7 @@ I'll tell them to let their parents know too."
 4001009040250,真乃,"（めぐるちゃん……すごいなぁ……
 電話……すごく、テキパキしてる……）","(Meguru-chan... is so amazing... 
 She's talking on the phone so decisively... )"
-4001009040260,真乃,……,"...... "
+4001009040260,真乃,……,...... 
 4001009040270,めぐる,"ほんとにありがとう……！
 帰りは絶対乗り過ごしたりしないからっ！","Really, thank you so much...!
 We definitely won't miss our stop on the way back!"
@@ -125,7 +125,7 @@ See you later!"
 次は電車の時間調べなきゃだね！","Thanks for just now, Mano and Hiori!
 So we've got to check the train schedule next, right?"
 4001009040480,灯織,うん,Yeah.
-4001009040490,真乃,……,"...... "
+4001009040490,真乃,……,...... 
 4001009040500,真乃,（やっぱり……すごいなぁ）,(She really is... amazing.)
 4001009040510,真乃,……めぐるちゃんも、ありがとう,"... Thank you, Meguru-chan."
 4001009040520,めぐる,え？,Huh?
@@ -144,7 +144,7 @@ so we may have to wait another 30 minutes."
 4001009040581,真乃＆めぐる,！,!
 4001009040590,真乃,そ、そんなに……,T-That long...?
 4001009040600,灯織,ちょっと、他のルートも調べてみるから──,"Hold on, I'll try checking other routes too──"
-4001009040610,めぐる,うーん……,"Hmmm... "
+4001009040610,めぐる,うーん……,Hmmm... 
 4001009040620,めぐる,"──はいはい！　だったら、
 せっかくだから餃子を食べて帰るっていうのはどう？！","──Oh, hey! In that case,
 why don't we eat some gyoza while we're here?!"
@@ -169,7 +169,7 @@ So if you're okay with it──"
 I want to eat some gyoza too."
 4001009040740,灯織,真乃まで……！,"Mano, not you too...!"
 4001009040750,灯織,──でも、お店で食べてる時間はないと思う,──But I don't think we have time to eat in-store.
-4001009040751,真乃＆めぐる,……,"...... "
+4001009040751,真乃＆めぐる,……,...... 
 4001009040760,灯織,"──だから、テイクアウトのにして、
 ホームの待合室で食べよう","──So, let's order takeout,
 and eat in the waiting room on the platform."
@@ -179,5 +179,5 @@ and eat in the waiting room on the platform."
 4001009040790,めぐる,"えっへへー
 それじゃあ！　餃子ミッション、スタートだねっ！","Eh-heheh!
 With that! Our gyoza mission, starts now!"
-info,game_event_communications/400100904.json,
-Translator,Rinka,
+info,game_event_communications/400100904.json,,
+Translator,Rinka,,

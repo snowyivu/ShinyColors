@@ -46,10 +46,10 @@ you, Kaho."
 0000000000000,プロデューサー,協力すれば、きっとあっという間に終わるはずだぞ！,"If we work together, we should be able to finish this
 up in the blink of an eye!"
 2009006020120,果穂,"きょう・りょく・わざ……！
-カッコいいです！","Cooperation technique...! That sounds so cool! "
+カッコいいです！",Cooperation technique...! That sounds so cool! 
 0000000000000,プロデューサー,それじゃあ早速役割分担だ！,Then it's time to separate the roles!
 2009006020130,果穂,"はい！
-じゃあ、あたしがホウキでもっとゴミを集めて……","Yep! Now I'll use my broom to collect more trash! "
+じゃあ、あたしがホウキでもっとゴミを集めて……",Yep! Now I'll use my broom to collect more trash! 
 0000000000000,プロデューサー,"俺がちりとりを固定しておこう
 そうすれば、丈の長いホウキでも掃きやすいだろ？","Then I'll fix the dust pan in place.
 Is it going to be easy for you to sweep with how long
@@ -113,5 +113,5 @@ fun!"
 2009006020290,果穂,"今はプロデューサーさんが一緒で、
 もっともっと楽しいんです！　えへへ","Now that you're joining in, Producer-san, this is going
 to be so much more fun! Ehehe!"
-info,produce_events/200900602.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900602.json,,
+Translator,W0ps (edited by meri),,

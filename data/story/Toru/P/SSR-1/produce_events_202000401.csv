@@ -66,16 +66,14 @@ Aren't you making some already?"
 You'll just have to drink this."
 0000000000000,プロデューサー,"俺の分だけじゃなくて
 透の分も作りたいってこと","I want to be able to make not just my share,
-but yours too, Toru.
-"
+but yours too, Toru."
 0000000000000,プロデューサー,"なんていうか……
 透の力になれるように頑張っていきたい、みたいなことだ","Like, how do I put this...
 I want to be of help to Toru, you see."
 2020004010160,透,──そっか,──I see.
 2020004010170,透,"ふふっ
 それって、なんか正解っぽいね","Fufu.
-That sounds about right.
-"
+That sounds about right."
 2020004010180,透,『一生のうちにやりたい10のこと』っぽい,"""10 Things You Want To Do In Your Lifetime""-like."
 0000000000000,プロデューサー,"だろ？　テンション的には、
 『一生かけてやり遂げたいこと』くらいの感じだからな！","Right? Kinda fits the mood of ""10 Things You Want 
@@ -87,8 +85,7 @@ But... that's how I really feel."
 0000000000000,プロデューサー,──アンケート、ちゃんと頑張って答えること,"──Like, answering this questionnaire to the best 
 of my ability."
 2020004010200,透,はーい……,Got it...
-2020004010210,透,ありがと、アイスコーヒー,"Thanks for the iced coffee.
-"
+2020004010210,透,ありがと、アイスコーヒー,"Thanks for the iced coffee."
 2020004010220,透,飲んどく,I'll have it.
 2020004010230,透,"……ふふっ
 真似じゃん、私の","...Fufu.
@@ -143,5 +140,5 @@ I'll make you iced coffee."
 2020004010350,透,"ふふっ
 アイスコーヒー、作ってくる","Fufu.
 I'll go make that iced coffee."
-info,produce_events/202000401.json,
-Translator,Emelia&OrangeKabocha,
+info,produce_events/202000401.json,,
+Translator,Emelia&OrangeKabocha,,

@@ -16,7 +16,7 @@ Start......!"
 4001022030060,甜花,"す、すごい……！
 なーちゃん、いい感じ……！","G-Great......!
 Naa-chan, you're doing well......!"
-4001022030070,甘奈,う、うん……っ,"Y-Yeah... "
+4001022030070,甘奈,う、うん……っ,Y-Yeah... 
 4001022030080,甜花,いち、に、いち、に……,"One, two, one, two......"
 4001022030090,甘奈,"力を抜かなきゃ……
 屈んで、ゴリラになっちゃうんだよね……！","Gotta relax... 
@@ -54,14 +54,14 @@ I'll have a special instructor for walking lessons so it's A-OK☆"
 4001022030220,甘奈,"えっとー
 『アプリコット』……みたいな名前で──","Umm──
 I think it was called...""Apricot""──"
-4001022030230,千雪,……,"...... "
+4001022030230,千雪,……,...... 
 4001022030240,甘奈,"──でもね、オーディションまでに
 できるだけレッスン入れなきゃなんだけど","──But you know, I really need to have as many
 lessons as I can before the audition, but... "
 4001022030250,甘奈,"先生の予約がなかなか取れないんだ……
 明後日は取れそうなんだけど、場所がなくて","The instructor's schedule is already packed too... 
 The day after tomorrow could work, but we don't have a venue... "
-4001022030260,千雪,明後日……,"The day after tomorrow...... "
+4001022030260,千雪,明後日……,The day after tomorrow...... 
 4001022030270,千雪,──あ、私がここ予約しちゃってるから……！,"──Aah, I've booked this lesson studio for that day...!"
 4001022030280,甘奈,"あっ、ううん！
 そういうことじゃないんだ……！","Ah, no!
@@ -69,21 +69,21 @@ Don't worry about that...!"
 4001022030290,甘奈,"先に予約してたんだもん！
 明後日は千雪さんが頑張る時間だよっ☆","You're the one who booked it first!
 That's your turn to give it your all, Chiyuki-san☆"
-4001022030300,千雪,で、でも……,"B-But... "
+4001022030300,千雪,で、でも……,B-But... 
 0000000000000,プロデューサー,"『自分のことも大事に考えてくれ
 レッスンも今週はみっちり入ってるからな』","""Don't forget to think of yourself too.
 Your schedule this week is packed with lessons."""
 4001022030310,甘奈,"『新しい雑誌だって言ってたから、
 どんな感じかはまだわからないんだけど……』","""They said it's a new magazine,
 so I don't know what it's going to be like yet, but... """
-4001022030320,千雪,…………っ,"...... "
+4001022030320,千雪,…………っ,...... 
 4001022030330,千雪,"……
 ごめんね……","... 
 I'm so sorry... "
 4001022030340,甘奈,"ううん！　甘奈こそヘンなこと言っちゃった……
 プロデューサーさんにも相談するから大丈夫っ！","No, don't be! I'm sorry for saying weird stuff too... 
 I'll discuss it with Producer-san, so I'll be alright!"
-4001022030350,千雪,う、うん……,"Y-Yeah... "
+4001022030350,千雪,う、うん……,Y-Yeah... 
 4001022030360,甜花,……,......
 4001022030370,千雪,──あっ、そうだ、これ……！,"──Ah, right, this is for you...!"
 4001022030380,千雪,"あのね、
@@ -126,7 +126,7 @@ Let's go ask Mama!"
 4001022030580,甜花,"うんっ……！
 メッセ、する……！","Yeah......!
 Tenka'll... send a message......!"
-4001022030590,甜花,……,"...... "
+4001022030590,甜花,……,...... 
 4001022030600,甘奈,"……
 ……千雪さんは──","...... 
 ......Does Chiyuki-san... "
@@ -156,7 +156,7 @@ But, if that was true... "
 4001022030700,千雪,"……
 ごめんね……","... 
 I'm sorry... "
-4001022030710,千雪,…………,"...... "
+4001022030710,千雪,…………,...... 
 4001022030720,千雪,"あーっ……
 ダメダメダメ…………","Aah...!
 No no no no... "
@@ -201,5 +201,5 @@ being selected as the winner──"
 ウチは聞いておらずでして──────","I mean, I'm grateful that you think of her so highly,
 but I wasn't informed of any of this──"
 4001022030850,甜花,…………,............
-info,game_event_communications/400102203.json,
-Translator,Rinka,
+info,game_event_communications/400102203.json,,
+Translator,Rinka,,

@@ -41,7 +41,7 @@ of the performance."
 5007002040100,美琴,"……レッスンの段取りを付けたのは私じゃない
 ステージの打ち合わせもかなり綿密なものになるし","...I'm not the one who schedules all the lessons.
 You're the one who handles all of the logistics, too."
-5007002040110,美琴,頼りにしてるの,"You've been reliable yourself. "
+5007002040110,美琴,頼りにしてるの,You've been reliable yourself. 
 0000000000000,マネージャー,"……美琴
 あの……────","...Mikoto.
 I need to talk to you...────"
@@ -149,7 +149,7 @@ I really am────"
 仕方ないと思うけど","If the performance can't be done properly...
 Then it's a shame, but I think it's inevitable. "
 5007002040290,美琴,"────こういうことやらせてもらえるの、
-なかなかない機会だから","────It's rare to be given an opportunity to do something like this. "
+なかなかない機会だから",────It's rare to be given an opportunity to do something like this. 
 0000000000000,プロデューサー,"……それは俺の言葉だ
 曲なんかもどうしていくか、早々に詰めよう","...I should be the one saying that. Let's try and
 figure out what we're doing for the music as soon
@@ -181,5 +181,5 @@ All this talk of FanFest... and gratitude..."
 0000000000000,美琴,────感謝,────Gratitude.
 5007002040330,にちか,って,What am I supposed────
 5007002040340,にちか,何に────────？,To feel grateful for────?
-info,produce_events/500700204.json,
-Translator,Belvera,
+info,produce_events/500700204.json,,
+Translator,Belvera,,

@@ -107,7 +107,7 @@ this is bad. "
 4001029070450,冬優子,"ニンゲンを呼び出したいだけなら
 戻す方の魔法は要らないのに","If all you wanted to do was summon a human, you 
 wouldn't need the magic to put them back."
-4001029070460,冬優子,そっちの本まで持っていくなんて……！,"But they took that book anyway...! "
+4001029070460,冬優子,そっちの本まで持っていくなんて……！,But they took that book anyway...! 
 0000000000000,プロデューサー,"ここまで全て
 織り込み済みってわけか"," It looks like everything up until now
 has been orchestrated. "
@@ -152,5 +152,5 @@ until we get out of this forest!"
 4001029070580,愛依,作戦とか！　無いの！？,Like a plan or something? Anything?!
 4001029070590,冬優子,んなもんあると思う！？,What do you think?!
 4001029070600,冬優子,──ただ、走って逃げ切るの！,Just run until we get out of here!
-info,game_event_communications/400102907.json,
-Translator,pyon,
+info,game_event_communications/400102907.json,,
+Translator,pyon,,

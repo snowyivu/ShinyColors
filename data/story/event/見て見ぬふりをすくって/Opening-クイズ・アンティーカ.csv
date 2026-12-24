@@ -42,7 +42,7 @@ to match up our answers too."
 4001034010130,摩美々,言えば言うほどそれっぽくなるんですケド,"It'll sound like one the more we keep talking,
 you know."
 4001034010140,恋鐘,ふぇ～？！,Fweh～?!
-4001034010150,霧子,ふふふっ……,"Fufufu... "
+4001034010150,霧子,ふふふっ……,Fufufu... 
 0000000000000,天の声,──さぁ！,─Now!
 0000000000000,天の声,"ゲーム開始前から仲の良さを見せつけてくれた
 アンティーカのみなさんですが、結果はどうなるのか！","The members of L'Antica have shown us how well
@@ -57,11 +57,11 @@ What is Tsukioka-san's specialty dish?"
 4001034010160,恋鐘,"こいはサービス問題ばい！
 みんな楽勝やろ～？","This question's a giveaway!
 Ain't it easy for y'all～?"
-4001034010170,摩美々,…………,"...... "
+4001034010170,摩美々,…………,...... 
 4001034010180,咲耶,"……いや
 むしろこれは、悩ましいのではないか……？","...No...
 On the contrary, isn't this quite difficult...?"
-4001034010190,霧子,うん……,"Yeah... "
+4001034010190,霧子,うん……,Yeah... 
 4001034010200,霧子,"なんでも……
 上手だから……","Everything...
 you make is good... "
@@ -106,7 +106,7 @@ don't you think..."
 4001034010300,霧子,"ふふ……
 みんな……おそろい……","Fufu... 
 All of us are... the same... "
-4001034010310,摩美々,あー……,"Ahh... "
+4001034010310,摩美々,あー……,Ahh... 
 4001034010320,摩美々,まぁ、うん……,"Well, yeah... "
 4001034010330,霧子,"今度は……
 恋鐘ちゃんも……","Next time... 
@@ -135,7 +135,7 @@ to look forward to for next time!"
 これからもガッツリ狙っていきますよ～！","We'll be gunning for that chance
 to win the grand prize from here on too～!"
 4001034010390,摩美々,中身気になるしねー,Makes you wonder what's inside.
-4001034010400,霧子,うん……,"Yeah... "
+4001034010400,霧子,うん……,Yeah... 
 0000000000000,天の声,"それは受け取ってみてからのお楽しみですね！
 今度は獲得してくれると信じてますよ～","That's for you to find out when you get it!
 I have faith that you'll secure your victory next time～"
@@ -161,7 +161,7 @@ So Kiriko, anything you want to eat?"
 4001034010490,霧子,"美味しい……
 ビュッフェがあるって……","I heard... 
 there's a nice buffet place... "
-4001034010500,霧子,スタイリストさんが……,"The stylist told me... "
+4001034010500,霧子,スタイリストさんが……,The stylist told me... 
 4001034010510,恋鐘,"よかね～！
 い～っぱい食べんばね！","Sounds good～!
 Let's have ourselves a feast～!"
@@ -179,5 +179,5 @@ Were you talking about someplace to eat?"
 みんなで行こ～って！",We're headin' over to a nice buffet!
 4001034010590,咲耶,フフ、それは素晴らしい,"Fufu, well that sounds splendid."
 4001034010600,咲耶,ぜひ参加したいな,I'd definitely like to join you.
-info,game_event_communications/400103401.json,
-Translator,"Lewdacriz, Rinka",
+info,game_event_communications/400103401.json,,
+Translator,"Lewdacriz, Rinka",,

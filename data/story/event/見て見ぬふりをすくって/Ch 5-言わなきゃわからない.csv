@@ -20,7 +20,7 @@ No one said you all can just give up here."
 4001034060080,摩美々,休む算段の前に、続きー,Do another one before we think about resting.
 4001034060090,結華,珍しいね,That's pretty rare.
 4001034060100,恋鐘,珍しか～！,Rare for sure～!
-4001034060110,摩美々,…………,"...... "
+4001034060110,摩美々,…………,...... 
 4001034060120,霧子,"でも……
 楽しいな……","But...
 this is fun..."
@@ -69,7 +69,7 @@ Mamimi..."
 4001034060280,咲耶,"私たちにとっては……
 きっと、杞憂だったんだ……！","I'm sure that for us...
 It's nothing to worry about... !"
-4001034060290,摩美々,……,"...... "
+4001034060290,摩美々,……,...... 
 4001034060300,摩美々,"それじゃー白状その２
 三峰からぁ","And now, confession number 2.
 Let's hear it from Mitsumine."
@@ -132,7 +132,7 @@ Would you like to try your hand on a lifeline?"
 That's just perfect for us."
 4001034060550,咲耶,──ああ,──Yes.
 4001034060560,咲耶,私も摩美々に一票だ,I second Mamimi's suggestion.
-4001034060570,霧子,うん……,"Yes... "
+4001034060570,霧子,うん……,Yes... 
 4001034060580,結華,アタリの『お助け』を狙わなきゃだねぇ,We've got to aim for the best one.
 4001034060590,恋鐘,絶対引けるばい！,We're gonna get it for sure!
 0000000000000,スタッフ,"──それでは改めて、簡単ですが、ルールの説明を
@@ -145,7 +145,7 @@ Those are the rules."
 0000000000000,スタッフ,"カードはみなさんに同行しているスタッフも持っています
 どなたが引かれますか？","The staff members travelling with each of you have
 the cards on hand. Which one of you shall draw?"
-4001034060600,咲耶,──……,"──...... "
+4001034060600,咲耶,──……,──...... 
 4001034060610,咲耶,私が引いても、いいだろうか,Would it be alright if I try?
 4001034060620,咲耶,"きっとみんなが欲しいカードを引いてみせる
 ただ──","I'll surely draw the card that we all want.
@@ -162,5 +162,5 @@ Do yer best, Sakuya～!"
 4001034060680,結華,ファイト、さくやん！,"Fight on, Sakuyan!"
 4001034060690,咲耶,──ああ！,──Of course!
 4001034060700,咲耶,私が引いたカードは────,The card I drew is────
-info,game_event_communications/400103406.json,
-Translator,"Lewdacriz, Rinka",
+info,game_event_communications/400103406.json,,
+Translator,"Lewdacriz, Rinka",,

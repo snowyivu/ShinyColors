@@ -55,7 +55,7 @@ id,name,text,trans
 2013004020250,夏葉,……,......
 0000000000000,プロデューサー,いつもの夏葉で良いと思うんだ,I think you're fine as you usually are.
 0000000000000,プロデューサー,"大事なのは想像することだって、
-俺に教えてくれたじゃないか","Do you remember what you told me? The most important thing is the image in your head. "
+俺に教えてくれたじゃないか",Do you remember what you told me? The most important thing is the image in your head. 
 0000000000000,プロデューサー,ポーズとか目に見える形だけじゃなく,It's not just about the kind of pose you're making.
 0000000000000,プロデューサー,"夏葉が今いちばん想いを届けたい相手を
 心に思い浮かべてみるんだ……",Try thinking about who you most want to get your feelings across to.
@@ -71,5 +71,5 @@ id,name,text,trans
 2013004020300,夏葉,あら、偶然ね？,"Well now, isn't that funny?"
 2013004020310,夏葉,"私もアナタに同じことを思ったのよ
 ……うふふ",I was thinking just the same about you... Ufufu.
-info,produce_events/201300402.json,
-Translator,vio,
+info,produce_events/201300402.json,,
+Translator,vio,,

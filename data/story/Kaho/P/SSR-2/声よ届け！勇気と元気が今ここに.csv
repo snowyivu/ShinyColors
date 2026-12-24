@@ -79,7 +79,7 @@ your cheering is
 powerful? "
 select,,果穂は強いな,"You're really
 strong, Kaho."
-2009006040190,果穂,無敵……！,"Invincible! "
+2009006040190,果穂,無敵……！,Invincible! 
 2009006040200,果穂,"プロデューサーさんっ！
 どういうことですか！？",Producer-san! What are you saying!?
 0000000000000,プロデューサー,果穂はファンから声援をもらうと、強くなるだろ？,"Every time you get encouragement from your fans,
@@ -98,7 +98,7 @@ supporting and the ones who are supporting you."
 めいっぱいのパフォーマンスでお返しできる……","You're able to give back that powerful support with
 your hearty performances..."
 0000000000000,プロデューサー,だから果穂は、無敵なんだ！,"So that's why you're invincible, Kaho!"
-2009006040220,果穂,わあ……！,"Wow...! "
+2009006040220,果穂,わあ……！,Wow...! 
 2009006040230,果穂,"あたし、応援の声が聞こえると、
 その声に応えたくていっぱいがんばれちゃいます","When I hear the voices of everyone cheering me on,
 I try my very best to answer back to those voices!"
@@ -129,7 +129,7 @@ Producer-san!"
 0000000000000,プロデューサー,"それなら果穂がもっと強くなれるように
 いっぱい応援してサポートしないとな","If that's the case, then I might have to give you lots
 more support so that you can become even stronger."
-2009006040300,果穂,はい……！,"Yeah! "
+2009006040300,果穂,はい……！,Yeah! 
 2009006040310,果穂,"ステージに立ってても、
 プロデューサーさんの声が聞こえる気がするんです","Even when I'm standing up on stage, I can still hear
 Producer-san's voice in my heart."
@@ -150,7 +150,7 @@ Kaho. So you're much more stronger than me."
 もっともっと強くて……","B-But you're way way more stronger than me,
 Producer-san!"
 0000000000000,プロデューサー,いやいや、果穂はもっともっともっと……,"No no, Kaho is more more more..."
-2009006040370,果穂,もっともっともっともっと！,"More more more! "
+2009006040370,果穂,もっともっともっともっと！,More more more! 
 0000000000000,プロデューサー,（……このままだと終わらなくなるな）,(This is going to never end at all...)
 0000000000000,プロデューサー,じゃあ……,Well then...
 0000000000000,プロデューサー,"俺と果穂がコンビを組んだら……
@@ -166,5 +166,5 @@ more stronger."
 2009006040400,果穂,"はいっ！
 最強コンビは、どんな困難にも絶対負けません！","Yep! Our powerful combination won't ever lose to any
 kind of hardships that we'll face!"
-info,produce_events/200900604.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900604.json,,
+Translator,W0ps (edited by meri),,

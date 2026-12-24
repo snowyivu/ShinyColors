@@ -14,7 +14,7 @@ You worked really hard with me!"
 7012001070040,凛世,"凛世を、応援してくださる、
 ファンのみなさまと……","Having supported Rinze...
 All of the fans, and..."
-7012001070050,凛世,プロデューサーさまの、おかげです……,"Producer-sama... This is all thanks to you... "
+7012001070050,凛世,プロデューサーさまの、おかげです……,Producer-sama... This is all thanks to you... 
 0000000000000,プロデューサー,何言っているんだ、凛世,"Why do you say that, Rinze?"
 7012001070060,凛世,……？,...?
 0000000000000,プロデューサー,俺たちが凛世を連れてきたんじゃない,It's not that we brought you here.
@@ -37,5 +37,5 @@ Victory is definitely yours!"
 0000000000000,プロデューサー,最後まで、一緒に頑張ろうな！,Let's give it our all until the end!
 7012001070110,凛世,"プロデューサーさま……
 はい……！",Producer-sama... Yes...!
-info,produce_events/701200107.json,
-Translator,alice,
+info,produce_events/701200107.json,,
+Translator,alice,,

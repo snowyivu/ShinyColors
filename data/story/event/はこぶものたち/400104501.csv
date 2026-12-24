@@ -12,7 +12,7 @@ It's kinda early but I'll get started!"""
 0000000000000,アカウント２,『頑張って兄やん』,"""Do your best, Big Bro"""
 0000000000000,アカウント３,『頑張って』,"""Good luck"""
 0000000000000,あるアカウント,『オン！！』,"""On!!"""
-4001045010040,灯織,……,"...... "
+4001045010040,灯織,……,...... 
 4001045010050,灯織,"聞こえるんだと思う
 自分がなんで走ってるのか、とか……","I think he can hear them.
 The reason he's running... "
@@ -144,7 +144,7 @@ I'll burn them off by running to the office!"
 Chicken, takoyaki!"
 4001045010320,真乃,"みなさんのフードデリバリーが
 もっともっとたくさんの方に温もりを届けられるように",I hope your food delivery can bring warmth to more and more people.
-4001045010330,真乃,心を込めて、応援します……っ,"I'm rooting for you from the bottom of my heart... "
+4001045010330,真乃,心を込めて、応援します……っ,I'm rooting for you from the bottom of my heart... 
 0000000000000,あるアカウント,『風、つよっ』,"""The wind's strong!"""
 4001045010340,灯織,……,......
 0000000000000,あるアカウント,"『ヤバい
@@ -188,7 +188,7 @@ or burgers, and fries..."
 4001045010410,灯織,"たくさん詰めた
 大きいカバンをしょって","He carries them all,
 stuffed into a big bag."
-4001045010420,灯織,それを待っている人のところへ,"And to the people waiting... "
+4001045010420,灯織,それを待っている人のところへ,And to the people waiting... 
 4001045010430,灯織,"一生懸命、
 自転車を漕いで届けるの","He pedals his bike,
 with all his might, to deliver them."
@@ -201,7 +201,7 @@ on a huge road."
 どんなに大変でも、１回300円くらいの報酬だったりして","The wind might be strong too... 
 But no matter how hard it gets, he only gets around 
 300 yen per trip."
-4001045010470,灯織,でも,"Even so... "
+4001045010470,灯織,でも,Even so... 
 4001045010480,めぐる,"んー……っ
 美味しいーーー！","Mmmm...!
 It tastes greaaaat!"
@@ -212,7 +212,7 @@ he gets closer to someone's smile... "
 もう呼び出し鳴ってる～　さすがピークタイム！！』","""Next!
 My bell's ringing already～ That's peak hours for you!!"""
 0000000000000,あるアカウント,『いっくよー！！』,"""Here I go!!"""
-4001045010500,灯織,──────……,"──────...... "
+4001045010500,灯織,──────……,──────...... 
 4001045010510,灯織,……いいな,... Must be nice.
 4001045010520,灯織,……あ、真乃,"... Ah, Mano."
 4001045010530,真乃,"『メッセージありがとう
@@ -221,7 +221,7 @@ I just finished up now."""
 4001045010540,めぐる,"『お疲れさまー！！
 その感じ、上手くいったって感じがする！』","""Good work!!
 Seems like it went really well!"""
-4001045010550,灯織,めぐる……,"Meguru... "
+4001045010550,灯織,めぐる……,Meguru... 
 4001045010560,灯織,"『私もそう思った』
 ────","""I think so too.""
 ────"
@@ -232,5 +232,5 @@ You'll both stop by the office later, right!?"""
 『寄るよ』────","It's a feast... 
 ""I'll stop by""────"
 4001045010590,灯織,…………いいな,... Must be nice.
-info,game_event_communications/400104501.json,
-Translator,"Ru Ru, Rinka",
+info,game_event_communications/400104501.json,,
+Translator,"Ru Ru, Rinka",,

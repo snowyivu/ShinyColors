@@ -72,7 +72,7 @@ Thank you all very much..."
 3012007020450,智代子,"夏葉ちゃん……！
 ありがとう。夏葉ちゃんの気持ち、絶対ムダにしないよ！",Natsuha-chan! Thanks! I'll definitely put this to good use!
 3012007020460,智代子,私もツヤツヤの髪になるぞー！　おーっ！,"Now, onto the journey for beautiful, shiny hair! Forward!"
-3012007020470,凛世,はい……,"Yes... "
+3012007020470,凛世,はい……,Yes... 
 3012007020471,一同,ふぅ～……！,Whew～！
 3012007020480,樹里,"あー……
 やっぱ、温泉はいいな……",Ahhh... Onsens are the best...
@@ -95,5 +95,5 @@ How perfect the water is..."
 3012007020580,智代子,──じゃあ、もう少し温泉を堪能したい人～？,"In that case, who else wants to stay a bit longer in the onsen?"
 3012007020581,一同,はーい,Me!
 3012007020582,一同,ふふっ,Fufu...
-info,produce_events/301200702.json,
-Translator,,
+info,produce_events/301200702.json,,
+Translator,,,

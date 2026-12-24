@@ -67,7 +67,7 @@ you're stuck on."
 0000000000000,プロデューサー,"あ……
 いや、えっと……！","Ah...
 No, umm...!"
-2005006020180,摩美々,ふふー,"Fufu... "
+2005006020180,摩美々,ふふー,Fufu... 
 2005006020190,摩美々,"…………
 ……プロデューサー、次の仕事の資料、ありますか？","......
 Say, Producer, got some things for the next job?"
@@ -130,5 +130,5 @@ of having some motivation."
 2005006020320,摩美々,"まぁでも……プロデューサーがそう言うなら、
 試してみないこともないですかねー","But, if you say so, 
 Then maybe it won't hurt to try."
-info,produce_events/200500602.json,
-Translator,,
+info,produce_events/200500602.json,,
+Translator,,,

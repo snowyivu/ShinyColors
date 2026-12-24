@@ -7,7 +7,7 @@ Ornaments."
 4001055060040,小糸,"ぴぇ……！
 と、透ちゃん……","Pyeh...!
 T-Toru-chan... "
-4001055060050,透,────すみませーん……,"────Sooorry... "
+4001055060050,透,────すみませーん……,────Sooorry... 
 4001055060060,透,"……やば
 めっちゃ落ちた、引っ張ったら","... Dang.
 Lots fell, when I pulled."
@@ -30,7 +30,7 @@ I wish I could give it to you in person."""
 0000000000000,咲耶,"────できた……！
 星、つけたよ……！","───I did it...!
 I put the star on...!"
-4001055060110,咲耶,──────……,"──────...... "
+4001055060110,咲耶,──────……,──────...... 
 4001055060120,凛世,"────『シュトレン　西洋菓子春夏秋冬・４巻』……
 古い……料理本……","──""Stollen - Sweet Treats for All Seasons, Vol. 4""
 It is... an old cookbook... "
@@ -43,7 +43,7 @@ Could it be a grandchild... of this ""Gramma""...?"
 なんで渡さないのかな……","Y-Yeah... 
 But why didn't they send it...?"
 4001055060170,凛世,『来年の分』……というのも……,"""For next year""... this part seems... "
-4001055060180,小糸,ぴぇ……,"Pyeh... "
+4001055060180,小糸,ぴぇ……,Pyeh... 
 4001055060190,咲耶,────カウンターに持っていけば、済むことなんだ,"────If we bring this to the counter, it will all be
 over with."
 4001055060200,咲耶,そうなのだけれど────,"That is true, but────"
@@ -58,7 +58,7 @@ with incredible passion."
 She says she'd even like to show you a real, all-out
 dance performance, too────"
 0000000000000,プロデューサー,ははっ、廊下でも目立ってるぞ？,"Haha, you stand out even in the corridors, you know?"
-4001055060220,灯織,そんな……,"No way... "
+4001055060220,灯織,そんな……,No way... 
 0000000000000,ルカ,練習生？,A trainee?
 4001055060240,灯織,"……まだまだ、全然です
 でも────","...... No, I've still got a long way to go.
@@ -71,8 +71,8 @@ me through my performances."
 4001055060260,凛世,"……
 『来年』とは……来年でしょうか……","...... 
 ""Next year""... Does this truly mean, next year...?"
-4001055060270,小糸,…………,"...... "
-4001055060280,咲耶,どうだろう、ずいぶん古いようだから……,"I'm not sure about that. It seems to be quite old... "
+4001055060270,小糸,…………,...... 
+4001055060280,咲耶,どうだろう、ずいぶん古いようだから……,I'm not sure about that. It seems to be quite old... 
 4001055060290,透,"え、渡せてるじゃん
 来年なってたら","Huh, but they'd have given it.
 If ""next year"" came."
@@ -89,7 +89,7 @@ And this card... remained here... "
 けれど────","... If it would make her happy, then I'd love to do it.
 But────"
 4001055060350,透,保留？　じゃあ,Should we leave it? Then.
-4001055060360,凛世,それは……,"That would be... "
+4001055060360,凛世,それは……,That would be... 
 4001055060370,透,あ、渡す？　カウンター,"Ah, or hand it over? To the counter."
 4001055060380,灯織,────あの、お疲れ様です……！,"────Umm, good work today...!"
 4001055060390,ルカ,"あぁ──
@@ -101,7 +101,7 @@ Your towels always have such cute colors."
 4001055060410,ルカ,"……興味あんのかよ
 これは気に入ってるヤツ、ほら","... What, you're interested in that?
 This is my personal favorite, see."
-4001055060420,灯織,あっ……,"Ah... "
+4001055060420,灯織,あっ……,Ah... 
 4001055060430,灯織,"これ……！
 フクロウ模様のタオル……！","This is...!
 An owl-print towel...!"
@@ -112,7 +112,7 @@ The house numbers... match up────"
 4001055060460,透,"おー……
 犬","Ooh... 
 A dog."
-4001055060470,小糸,お、おっきいお家ばっかりだね……,"T-The houses are all so big... "
+4001055060470,小糸,お、おっきいお家ばっかりだね……,T-The houses are all so big... 
 4001055060480,凛世,"はい……
 電飾も……たくさん……","Yes... 
 And there are many... decorative lights... "
@@ -133,7 +133,7 @@ If this is the recipient's house or... "
 おばあさんがご健在かどうかはわからないけれど────","Yes.
 We can't tell if the old woman is here or not, but────"
 4001055060550,咲耶,お住まいは確かに存在しているようだ,"At the very least, we've confirmed that this address does exist."
-4001055060551,凛世＆透＆小糸,……,"...... "
+4001055060551,凛世＆透＆小糸,……,...... 
 0000000000000,off,"おばば
 メリークリスマス","Gramma,
 Merry Christmas."
@@ -204,7 +204,7 @@ She seems like, one of our trainees. By the way she acts..."
 自分が自分以上にいいものだって錯覚してしまうんですよね","... Normally, thanks to Mano and Meguru,
 I tend to delude myself into thinking that I'm better
 than I really am."
-4001055060760,灯織,でも……,"But... "
+4001055060760,灯織,でも……,But... 
 4001055060770,灯織,"自然に名前を知ってもらえるくらい
 私もいいものにならないと","I've got to become even better,
 so that people will naturally know my name."
@@ -217,7 +217,7 @@ Alright, I get it."
 4001055060790,凛世,"嫌い……好き……
 嫌い……好き…………","Hates me... likes me...
 Hates me... likes me..."
-4001055060800,凛世,嫌い……,"Hates me... "
+4001055060800,凛世,嫌い……,Hates me... 
 4001055060810,透,……えっ,... Eh?
 4001055060820,凛世,"────あの……申し訳ございません……！
 おかしな……ことを……","────Umm... please excuse me...!
@@ -230,7 +230,7 @@ I could never...!"
 4001055060860,凛世,"……！
 あ、あの……あの…………","......!
 Uh, umm... umm... "
-4001055060870,凛世,────は、はい……,"────Y-Yes... "
+4001055060870,凛世,────は、はい……,────Y-Yes... 
 4001055060880,透,"おおー
 あざす","Ooooh.
 Thanks."
@@ -249,7 +249,7 @@ Call me and I'll pick you up────"
 I'll finally wear contacts again and give it my all."
 0000000000000,マネージャー,────……,────......
 4001055060920,透,じゃ、お先ーす,"Then, laters."
-4001055060930,凛世,は、はい……,"Y-Yes... "
+4001055060930,凛世,は、はい……,Y-Yes... 
 4001055060940,凛世,…………あの──────,..... Excuse me──────
 4001055060950,凛世,"あの……
 小糸……さんは…………","Umm... 
@@ -262,10 +262,10 @@ marshmallows on it?"
 0000000000000,教師,ダメー,No.
 0000000000000,クラスメイトたち,ぎゃはは……！,Gyahahah...!
 4001055060970,小糸,……──────,.....──────
-4001055060980,小糸,──────お、お先に……,"──────P-Please excuse me... "
-4001055060990,凛世,小糸さんは…………,"Does Koito-san... "
+4001055060980,小糸,──────お、お先に……,──────P-Please excuse me... 
+4001055060990,凛世,小糸さんは…………,Does Koito-san... 
 4001055061000,凛世,"き、嫌いでしょうか……
 凛世のこと…………！","D-Does she perhaps, h-hate... 
 Does she hate Rinze...!?"
-info,game_event_communications/400105506.json,
-Translator,"Rinka, Ruru",
+info,game_event_communications/400105506.json,,
+Translator,"Rinka, Ruru",,

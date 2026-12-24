@@ -11,8 +11,7 @@ This one."
 捨てるの、これ",────You're throwing this away?
 0000000000000,プロデューサー,"……え？
 あぁ……","...Eh?
-Ahh...
-"
+Ahh..."
 0000000000000,プロデューサー,"そうじゃないか、
 ごみのステッカー貼ってあるし","I thought so.
 Since it has a “trash this” label on it and all."
@@ -62,8 +61,7 @@ and take flight."
 I feel like we should leave it somewhere safe..."
 2020007010160,透,"……
 そっか","...
-I see.
-"
+I see."
 2020007010170,透,生きられないかもなんだ,So there's a chance it might not live.
 0000000000000,プロデューサー,"まぁ……
 ごみって言い方するのは、気が引けるよ","Well...
@@ -71,8 +69,7 @@ Calling it “trash” might have been a little harsh."
 0000000000000,プロデューサー,楽器なんだもんな,It's still a musical instrument.
 2020007010180,透,"……
 ……えい","...
-...here goes.
-"
+...here goes."
 2020007010190,透,"……
 動かないね","...
 It's not moving."
@@ -85,8 +82,7 @@ Wanna re-adjust the strings?"
 0000000000000,プロデューサー,これ、捨てるのやめてさ,I've decided to keep it.
 2020007010220,透,"あー……
 ……────","Ah...
-...────
-"
+...────"
 2020007010230,透,"ふふ
 セミかな、鳴かなくても","Fufu.
 I wonder if it's still a cicada, 
@@ -168,5 +164,5 @@ A cicada."
 2020007010470,透,"……ね
 久しぶり、ギター","...Right?
 It's been awhile, guitar."
-info,produce_events/202000701.json,
-Translator,OrangeKabocha,
+info,produce_events/202000701.json,,
+Translator,OrangeKabocha,,

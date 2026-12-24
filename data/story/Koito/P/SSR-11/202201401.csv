@@ -25,7 +25,7 @@ like this, face to face."
 まだ慣れない部分もありますけど","Well... it's really different to high school.
 There's still so much I'm not used to yet."
 2022014010090,小糸,……想像してたより楽しいです,...But it's more fun than I imagined!
-0000000000000,プロデューサー,それはよかった,"I'm so glad to hear it. "
+0000000000000,プロデューサー,それはよかった,I'm so glad to hear it. 
 0000000000000,プロデューサー,っと、あんまり時間を取っても悪いよな,"I don't want to take up too much of your time, so..."
 0000000000000,プロデューサー,"──はい、これ
 小糸へのファンレター","─Here it is,
@@ -67,7 +67,7 @@ feelings."""
 2022014010170,小糸,"（あの頃のわたしがこの人の力になれたなら
 ……嬉しいな）","(If the ""me"" from back then was able to give this 
 person so much courage... I'm really glad...!)"
-2022014010180,小糸,（海の絵……）,"(It's a... picture of the ocean.) "
+2022014010180,小糸,（海の絵……）,(It's a... picture of the ocean.) 
 2022014010190,小糸,（──……わたしは）,(──......I)
 2022014010200,小糸,"（この人に胸を張って
 ありがとうって言える自分になれてるのかな……？）","(As things are now... 
@@ -98,7 +98,7 @@ at the risk of sounding overbearing..."
 0000000000000,プロデューサー,"遠方への移動の手続きは
 それなりに経験があるから","I do have some experience in planning long distance
 travel like this, so..."
-0000000000000,プロデューサー,何か力になれたらって思ったんだ,"I'd like to help wherever possible. "
+0000000000000,プロデューサー,何か力になれたらって思ったんだ,I'd like to help wherever possible. 
 2022014010290,小糸,"……！　そう、ですよね
 わたしたちの移動、いつもプロデューサーさんが……","T-That's right...! You always did manage our 
 travel arrangements..."
@@ -120,7 +120,7 @@ but it's natural to worry about going to new places
 alone. "
 2022014010330,小糸,"は、はい
 そうします……！","O-Of course, I'll keep you updated...!"
-0000000000000,プロデューサー,いつでも頼ってくれていいから,"You can always count on me. "
+0000000000000,プロデューサー,いつでも頼ってくれていいから,You can always count on me. 
 2022014010340,小糸,……！,...!
 0000000000000,プロデューサー,とはいえ、余計なお世話かもしれないけどな,"Though, saying that... 
 it's technically none of my business..."
@@ -129,5 +129,5 @@ it's technically none of my business..."
 わたし、もう大学生ですし","B-But y'know, I'm a university student now!"
 2022014010370,小糸,全然、自分で準備できますけど……,I can handle this much by myself...
 2022014010380,小糸,……でも、ありがとうございます……！,"...But thank you, for always thinking of me...!"
-info,produce_events/202201401.json,
-Translator,pyon,
+info,produce_events/202201401.json,,
+Translator,pyon,,

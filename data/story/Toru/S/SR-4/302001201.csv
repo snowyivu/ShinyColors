@@ -24,8 +24,7 @@ Toru-senpai～?"
 3020012010130,透,……んー,... Mm...
 3020012010140,透,"ヨーグルト？
 味","Yogurt?
-Flavour.
-"
+Flavour."
 3020012010150,雛菜,そうなんだ～,I see～
 3020012010160,小糸,ほ、ホワイトサワー……！,W-White sour...!
 3020012010170,透,え？,Eh?
@@ -98,8 +97,7 @@ Toru-chan...!"
 これ",I wonder if I can turn this in.
 3020012010460,透,"アイス
 もう１個","Exchange it for
-one more ice-cream.
-"
+one more ice-cream."
 3020012010470,小糸,"え、えっと……
 どうかな……？","U-Um...
 I wonder......?"
@@ -116,5 +114,5 @@ Ohh."
 3020012010540,透,"じゃ
 当てにいくか",Guess I'll try winning it.
 3020012010550,透,『素敵な夏』,『A wonderful summer』.
-info,produce_events/302001201.json,
-Translator,OrangeKabocha,
+info,produce_events/302001201.json,,
+Translator,OrangeKabocha,,

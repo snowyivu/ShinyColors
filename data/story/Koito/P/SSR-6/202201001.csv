@@ -71,14 +71,14 @@ suddenly asked to be my friend───"
 そ、それだけなんですけど……","S-So... 
 I've just been thinking about it, is all..."
 0000000000000,プロデューサー,そうか、ちょっとびっくりしちゃったんだな,"Oh, I see. It surprised you?"
-0000000000000,プロデューサー,小糸とは少しタイプが違う子みたいだったし,"You do seem like two very different kinds of people. "
+0000000000000,プロデューサー,小糸とは少しタイプが違う子みたいだったし,You do seem like two very different kinds of people. 
 2022010010160,小糸,は、はい──,M-Mhm──
 2022010010170,小糸,す、少し……緊張しちゃって,"A-Admittedly, it made me a little nervous..."
 2022010010180,小糸,"……でも、まだ収録はあるから
 仲良くしないと、ですよね","...But since we have more work together, 
 it's important we get along!"
 0000000000000,プロデューサー,それは、そうだけど……でも──,"True... but you know,"
-0000000000000,プロデューサー,無理をする必要はないからな？,"There's no need to push yourself too much. "
+0000000000000,プロデューサー,無理をする必要はないからな？,There's no need to push yourself too much. 
 0000000000000,プロデューサー,"緊張しすぎて小糸の負担になるようなら
 俺もちゃんと考えたいからさ","If you're ever feeling overwhelmed, let me know.
 We can think things through together. "
@@ -91,5 +91,5 @@ Producer-san..."
 0000000000000,プロデューサー,ん？　今何か言ったか？,Hm? Did you say something just now?
 2022010010210,小糸,い、いえ、なんでもないです,"N-Nope, nothing!"
 2022010010220,小糸,なんでも……────,Nothing at all...──
-info,produce_events/202201001.json,
-Translator,pyon,
+info,produce_events/202201001.json,,
+Translator,pyon,,

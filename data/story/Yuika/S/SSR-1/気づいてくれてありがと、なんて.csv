@@ -62,11 +62,9 @@ We've gotta get back to practice!"
 3007004010300,恋鐘,結華！,Yuika!
 3007004010310,結華,"あはは、こがたんは全力だなぁ
 ……あ、そうだ。その元気、分けてくれたら頑張れるかも！","Ahahah! You're so full of enthusiasm, Kogatan! ...Oh, I know. Maybe if you lent me some of your energy I'd feel more motivated myself."
-3007004010320,恋鐘,どういうことね？,"Whatcha mean?
-"
+3007004010320,恋鐘,どういうことね？,"Whatcha mean?"
 3007004010330,結華,"三峰のこと応援してよ！　そうだなぁ、さくやんみたいな
-王子様っぽい感じだったら言うことないね！","Try cheering Mitsumine on! Oh, how about you make like Sakuyan and act all princely when you do it too!
-"
+王子様っぽい感じだったら言うことないね！","Try cheering Mitsumine on! Oh, how about you make like Sakuyan and act all princely when you do it too!"
 3007004010340,咲耶,"恋鐘が私になるのか
 フフ、それはちょっと見てみたいかな","Kogane impersonating me? Heh, I would certainly like to see that."
 3007004010350,結華,ねぇねぇこがたん、どう？,"Oh please, Kogatan! Will you do that for me?"
@@ -112,5 +110,5 @@ Let's get back to practicin'!"
 3007004010640,結華,ほいほい、おっけー,"Yup yup, OK!"
 3007004010650,結華,……じゃ、頑張りますか！,"...Alright, let's do our best!"
 3007004010660,咲耶,そうだね,Let's.
-info,produce_events/300700401.json,
-Translator,,
+info,produce_events/300700401.json,,
+Translator,,,

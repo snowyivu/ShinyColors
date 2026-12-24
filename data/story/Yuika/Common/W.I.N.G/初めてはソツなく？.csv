@@ -53,21 +53,17 @@ important! ...Alrighty, Mitsumine is now in work mode!"
 新人ではあるけど、結華はもうれっきとした──","...You really do get it, right? You may be a newbie,
 but you're already acting like you know it all,
 Yuika──"
-0000000000000,番組スタッフ,三峰結華さん。そろそろ、スタンバイお願いしまーす,"Calling Yuika Mitsumine! Please prepare for stand-by.
-"
+0000000000000,番組スタッフ,三峰結華さん。そろそろ、スタンバイお願いしまーす,"Calling Yuika Mitsumine! Please prepare for stand-by."
 1007001020100,結華,"あらら、三峰呼ばれてる
 ありがたいお説教聞けなくて残念だなぁ……","Oop, looks like I'm on! That's too bad, now I can't hear
 the rest of your lecture..."
-1007001020110,結華,先行くね、Ｐたん！,"Catch you later, P-tan!
-"
-0000000000000,プロデューサー,あっ、おい……,"Hey, uh...
-"
+1007001020110,結華,先行くね、Ｐたん！,"Catch you later, P-tan!"
+0000000000000,プロデューサー,あっ、おい……,"Hey, uh..."
 0000000000000,プロデューサー,"大丈夫か……？
 ──って、俺もスタジオ行かないと","Will she be alright...?
 ──Right, I should head over to the studio too."
 1007001020120,結華,ふう、終わった終わった。プロデューサーもお疲れー,"Whew, it's over! Good work on your end too, Producer."
-1007001020130,結華,三峰の初ラジオ、どうだった？,"So... How was Mitsumine's debut radio appearance?
-"
+1007001020130,結華,三峰の初ラジオ、どうだった？,"So... How was Mitsumine's debut radio appearance?"
 select,,"楽しそうな
 ラジオだったよ","You seemed
 to be enjoying
@@ -143,8 +139,7 @@ I've got high hopes then!"
 1007001020250,結華,え、そこまで？,"Uh, did you really?"
 0000000000000,プロデューサー,ああ、結華の返しが面白くて、ずっと笑ってたよ,"Uh-huh. Your responses were so funny I couldn't stop
 laughing."
-1007001020260,結華,んー……？　そんなに面白いとこあったかな……？,"Hmmm...? Did I say anything that funny, though...?
-"
+1007001020260,結華,んー……？　そんなに面白いとこあったかな……？,"Hmmm...? Did I say anything that funny, though...?"
 1007001020270,結華,"……はっ！　三峰、わかっちゃったかも！
 これはプロデューサーなりの気遣いなんだね！？","...Oh! I think I get it now! This is you trying to hard to
 praise me out of politeness, right?"
@@ -164,5 +159,5 @@ laugh until your sides hurt all over again, Producer!"
 0000000000000,プロデューサー,"……やる気なのはいいけど、あくまでアイドルとして、
 ってところは、忘れないようにしてくれよ","...It's good to stay motivated, but don't forget that
 you're doing this as an idol, OK?"
-info,produce_events/100700102.json,
-Translator,Belvera,
+info,produce_events/100700102.json,,
+Translator,Belvera,,

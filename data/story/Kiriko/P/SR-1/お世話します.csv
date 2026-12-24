@@ -17,8 +17,7 @@ If there's anything on your mind, anything at all, feel free to let me know."
 2008003020030,霧子,"はい……ありがとうございます
 ……えっと……そ、それじゃ……","I will. Thank you for worrying about me.
 Umm... w-well..."
-0000000000000,プロデューサー,どうした、さっそく何かあったか？,"So, did something come to mind right away?
-"
+0000000000000,プロデューサー,どうした、さっそく何かあったか？,"So, did something come to mind right away?"
 0000000000000,霧子,……,......
 0000000000000,プロデューサー,……ん？　どうしたんだ、霧子？,"...Hmm? What's the matter, Kiriko?"
 2008003020050,霧子,"あの……プロデューサーさん……
@@ -52,7 +51,7 @@ I will come... along with you."
 2008003020100,霧子,"栄養ドリンクだけじゃ……心配です……
 ちゃんとした栄養食品も、買っておかないと……！","I don't feel at ease... if you'll only get a supplemental nutrition drink.
 We must buy some nutritious food too. "
-2008003020110,霧子,よかったら……わたしにも選ばせてください……！,"If you won't mind... please let me choose what to buy too. "
+2008003020110,霧子,よかったら……わたしにも選ばせてください……！,If you won't mind... please let me choose what to buy too. 
 0000000000000,プロデューサー,"そうだな……まあ、息抜きにもなるし……
 一緒に行ってくれるか？","Well, seeing that it could become some sort of breather too,
 how about you come along too? "
@@ -126,9 +125,8 @@ Your presence was quite reassuring."
 after you for this whole day... Producer."
 2008003020270,霧子,"はい……
 プロデューサーさん……！","Please do so...
-Producer.
-"
-0000000000000,プロデューサー,とりあえず仮眠でも取るか……,"I think I take a nap for the time being. "
+Producer."
+0000000000000,プロデューサー,とりあえず仮眠でも取るか……,I think I take a nap for the time being. 
 2008003020280,霧子,"そ、それなら……ブランケットと、クッションと……
 それと、おでこに貼る冷却シートもあります……！","I-In that case... we have a blanket and cushion...
 And also some forehead cooling pads."
@@ -160,5 +158,5 @@ Then..."
 0000000000000,プロデューサー,ああ……すまん、寝てしまいそうだ……,Sure... Sorry but I think I'm getting sleepy now...
 2008003020360,霧子,今日は……一日、お隣にいますから……,"Today... I will be by your side, this entire day."
 0000000000000,プロデューサー,（ん……霧子が横にいると、温かいな……）,(Mmm... It feels so warm with her by my side...)
-info,produce_events/200800302.json,
-Translator,,
+info,produce_events/200800302.json,,
+Translator,,,

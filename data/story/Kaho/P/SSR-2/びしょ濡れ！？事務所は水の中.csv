@@ -27,7 +27,7 @@ the office!"
 色んなことができそうです！","We could have a bunch of fish around like
 an aquarium? I bet it could do a lot of other things
 too!"
-2009006010080,果穂,スッゴく楽しそうですっ,"This is gonna be so much fun! "
+2009006010080,果穂,スッゴく楽しそうですっ,This is gonna be so much fun! 
 0000000000000,プロデューサー,なるほどな……,I see...
 0000000000000,プロデューサー,"（面白い発想だけど……
 果穂はちょっと勘違いをしているようだ）","(That sounds like an interesting idea,
@@ -45,7 +45,7 @@ if it does!"
 0000000000000,プロデューサー,"事務所が水浸しになって、
 パソコンや書類も使えなくなっちゃうな","If the office was submerged underwater, I wouldn't
 be able to use my PC or write out papers."
-2009006010090,果穂,えぇ！？,"What? "
+2009006010090,果穂,えぇ！？,What? 
 2009006010100,果穂,"そ、それは大変ですっ！
 みんなお仕事ができなくなっちゃいます！","T-That sounds awful!
 Everyone wouldn't be able to do work in the office!"
@@ -56,20 +56,20 @@ Um, would the seats be alright?"
 0000000000000,プロデューサー,"か、果穂、すまん！
 今のは冗談だっ","K-Kaho, I'm sorry! It was just a joke."
 2009006010130,果穂,"えっ？
-そ、そうなんですか？","Huh? J-Just a joke? "
+そ、そうなんですか？",Huh? J-Just a joke? 
 0000000000000,プロデューサー,"ああ、湿度がどれだけ高くなっても
 実際に水の中になったりしないんだ","Yeah, It doesn't matter how high the humidity
 becomes, water won't actually get inside the office."
 2009006010140,果穂,じゃあ、水びたしにならないってことですか……？,"So, does that mean it won't get flooded? "
-0000000000000,プロデューサー,ああ、そういうことだ,"Yeah that's right. "
-2009006010150,果穂,よ、よかった～……,"W-What a relief. "
-0000000000000,プロデューサー,怖がらせて悪かったな,"Forgive me if I scared you. "
+0000000000000,プロデューサー,ああ、そういうことだ,Yeah that's right. 
+2009006010150,果穂,よ、よかった～……,W-What a relief. 
+0000000000000,プロデューサー,怖がらせて悪かったな,Forgive me if I scared you. 
 2009006010160,果穂,えへへ、ちょっとびっくりしちゃっただけです！,"Hehe, you had me nervous there for a minute!"
 2009006010170,果穂,"でも……！　
 もし本当に事務所が大ピンチになったら……",But! If the office ever would get into some big pinch...
-2009006010180,果穂,あたしが、ヒーローみたいに救ってみせます！,"I'll save it just like how a hero would! "
+2009006010180,果穂,あたしが、ヒーローみたいに救ってみせます！,I'll save it just like how a hero would! 
 2009006010190,果穂,"……？
-どういうことですか？","...? What's the matter? "
+どういうことですか？",...? What's the matter? 
 0000000000000,プロデューサー,"事務所の中が水中になったら……なんて、
 俺にはなかなか浮かばないからな","Well, if the inside of the office became submerged
 underwater...  I don't think I would float very well."
@@ -79,7 +79,7 @@ underwater...  I don't think I would float very well."
 0000000000000,プロデューサー,"うん
 ただ、湿度についてちょっと勘違いをしてるみたいだ","Yes, but you seem to have a slight
 misunderstanding of how humidity works."
-2009006010210,果穂,そうなんですか？,"Really? "
+2009006010210,果穂,そうなんですか？,Really? 
 0000000000000,プロデューサー,ああ、湿度っていうのは……,"Ah, so well humidity is..."
 0000000000000,プロデューサー,"──だから、湿度が100パーセントになっても
 事務所が水の中になるわけじゃないんだ","So even if the humidity within the office became
@@ -108,7 +108,7 @@ any water!"
 0000000000000,プロデューサー,"その謎の答えは……
 図書館にあるかもしれないな",The answer to this puzzle... might exist in a library.
 2009006010290,果穂,"！
-図書館にはいっぱい本がありますもんね！","Aren't there a lot of books in a library! "
+図書館にはいっぱい本がありますもんね！",Aren't there a lot of books in a library! 
 0000000000000,プロデューサー,"そういうことだ
 ……さて、今日の仕事はこれで終わりだ","That is true... Now then, looks like I'm done with work
 for today."
@@ -122,5 +122,5 @@ Would you like to go explore the library together? "
 プロデューサーさんと一緒に図書館探検、楽しみですっ！","Yaay! 
 Exploring a library together with Producer-san
 sounds like a lot of fun! "
-info,produce_events/200900601.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900601.json,,
+Translator,W0ps (edited by meri),,

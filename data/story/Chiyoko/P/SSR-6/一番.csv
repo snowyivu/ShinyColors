@@ -79,8 +79,8 @@ No, no, that's not it!"
 0000000000000,プロデューサー,"……最初の方、質問がさ
 ちょっと意地悪な感じだっただろ？","... The first question from that reporter,
 it was a little mean-spirited, wasn't it?"
-2010011030150,智代子,……,"...... "
-0000000000000,プロデューサー,だけど──……,"But──.... "
+2010011030150,智代子,……,...... 
+0000000000000,プロデューサー,だけど──……,But──.... 
 0000000000000,プロデューサー,"智代子はさ、本心を全部、
 ちゃんと自分の言葉で伝えて、乗り切ってた","You handled it well, and managed to express your 
 true feelings in your own words."
@@ -88,7 +88,7 @@ true feelings in your own words."
 そう伝えたくて","I just wanted to tell you that
 you were really cool back there."
 2010011030160,智代子,……！,......!
-2010011030170,智代子,ふふっ……,"Hehe... "
+2010011030170,智代子,ふふっ……,Hehe... 
 2010011030180,智代子,"……練習をすればするほど、
 これまでの『森の少女』との差を痛感するんです","...The more I practice, the more I truly feel the
 gap between me and the ""forest maiden"" up to now."
@@ -188,5 +188,5 @@ number one favorite, Chiyoko."
 2010011030450,智代子,"はいっ、もちろんです！
 ありがとうございます、プロデューサーさん！","Yes, of course!
 Thank you so much, Producer-san!"
-info,produce_events/201001103.json,
-Translator,Rinka,
+info,produce_events/201001103.json,,
+Translator,Rinka,,

@@ -1,12 +1,12 @@
 id,name,text,trans
-4001021010010,樹里,おはようございま──……,"Good aftern──... "
-4001021010020,凛世,……,"...... "
-0000000000000,プロデューサー,──なるほど……,"──I see... "
-4001021010030,夏葉,それで私たちが──……,"So that's why we──...... "
+4001021010010,樹里,おはようございま──……,Good aftern──... 
+4001021010020,凛世,……,...... 
+0000000000000,プロデューサー,──なるほど……,──I see... 
+4001021010030,夏葉,それで私たちが──……,So that's why we──...... 
 4001021010040,樹里,……来客中か？,... Is there a visitor?
-4001021010050,凛世,そのようです……,"It appears so... "
+4001021010050,凛世,そのようです……,It appears so... 
 4001021010060,樹里,入んないほうがいーか……？,Should we stay out...?
-4001021010070,凛世,…………,"...... "
+4001021010070,凛世,…………,...... 
 4001021010080,夏葉,"──プロデューサー
 私は是非参加させてもらいたいわ","──Producer.
 I would love to participate."
@@ -15,7 +15,7 @@ I would love to participate."
 特に樹里や凛世は──……","Yes, I think so too.
 Especially Juri and Rinze, they──..."
 4001021010100,樹里,えっ、アタシ！？,"Huh, me!?"
-4001021010110,凛世,樹里さん……,"Juri-san... "
+4001021010110,凛世,樹里さん……,Juri-san... 
 4001021010120,夏葉,"……樹里、凛世！
 来てたのね、ちょうどよかったわ","... Juri, Rinze!
 You're here, good timing!"
@@ -24,9 +24,9 @@ You're here, good timing!"
 ふたりとも、入ってご挨拶を","The Chairman of the Shopping District Association is here.
 Come in and say hi, you two."
 4001021010140,樹里,えっ、ああ、はい,"Uh, yeah, alright."
-4001021010150,凛世,……失礼致します……,"... Pardon our intrusion... "
-4001021010160,樹里,って──……,"Wait──... "
-4001021010170,凛世,あ……,"Ah... "
+4001021010150,凛世,……失礼致します……,... Pardon our intrusion... 
+4001021010160,樹里,って──……,Wait──... 
+4001021010170,凛世,あ……,Ah... 
 4001021010180,樹里,"……おっちゃん！
 こんなとこでどうしたんだよ！","... Hey, Gramps!
 What're you doing here!?"
@@ -106,7 +106,7 @@ with Producer-san here, but... "
 4001021010360,樹里,"おっちゃんにも……この街にも
 色々世話になってるからな","I owe a lot to you, Gramps
 ... and this whole town, too."
-4001021010370,凛世,はい……,"Yes... "
+4001021010370,凛世,はい……,Yes... 
 4001021010380,樹里,"だから、アタシに出来そうなこととかあったら
 すぐ教えてくれよ、プロデューサー","So if there's anything we can do,
 let us know right away, Producer."
@@ -154,6 +154,6 @@ The shop we always buy snacks from...!?"
 どうやらもう一度説明が必要になったみたいね","Fufu.
 It seems we may have to explain things from the top again."
 4001021010510,樹里,……だな,... Seems so.
-4001021010520,凛世,はい……,"Yes... "
-info,game_event_communications/400102101.json,
-Translator,Rinka,
+4001021010520,凛世,はい……,Yes... 
+info,game_event_communications/400102101.json,,
+Translator,Rinka,,

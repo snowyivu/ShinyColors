@@ -1,0 +1,81 @@
+id,name,text,trans
+0000000000000,先生,じゃあ次……福丸、次のページから読んで,"Next is...Fukumaru-san! 
+Please start from the next page. "
+1022005030010,小糸,は、はいっ……！,Y-Yes...!
+1022005030020,小糸,……え、ええと……,...U-Um...
+1022005030030,小糸,こ、こいぬのポチ、は……,"T-The little p-puppy... P-Pochi, is..."
+1022005030040,小糸,"お、おかあさんを、さがして……
+まちから、まち、と……","I-Is s-searching... for his m-mommy... 
+f-from town to... town to... uh...."
+1022005030050,小糸,"っ……！　ま、ま、まち、から……まち、へと……
+てんてんと、あるいて……","...! T-T-Town to... uh, um... 
+W-Walking along... s-step by... by step..."
+0000000000000,先生,"よし、そこまで
+……ちょっと元気がないな……","Okay, let's stop there.
+...You sound a little disheartened."
+0000000000000,先生,"間違ってもいいから、もっと大きな声で
+しっかりと読むようにな","It's alright to make mistakes, 
+just make sure to keep reading nice and loud. "
+0000000000000,先生,聞いてるみんなに届くような声で,With a voice that'll reach everybody listening.
+1022005030060,小糸,…………はい……,......U-Understood...
+0000000000000,先生,よし、じゃあ次は──,"Alright then, who's next──"
+1022005030070,小糸,しっかり……,To properly...
+1022005030080,小糸,みんなに、とどくように……,Reach everybody... 
+1022005030090,小糸,聞いてるみんなに届くように──,To reach everybody listening──
+1022005030100,透,ねー,Heyー
+1022005030110,透,"小糸ちゃん、わかる？
+ここ──","Do you get this, Koito-chan?
+Hereー"
+1022005030120,小糸,"さ、さすがに２年生の課題は
+解けないよ……！","O-Of course not, this is second year homework!
+I haven't even learned this yet...! "
+1022005030130,透,"あー
+やっぱり？","Ahhhー
+Was worth a shot?"
+1022005030140,透,ここ、後まわし、と,Leaving this one then. For later.
+1022005030150,小糸,…………,......
+1022005030160,小糸,ね、ねぇ、透ちゃん……,"H-Hey, Toru-chan..."
+1022005030170,透,んー？,Mmー?
+1022005030180,小糸,"透ちゃんは……
+楽しい？　アイドル、やってて……","Is it fun for you? 
+Being an idol...?"
+1022005030190,透,"え？
+あー、さぁ……","Eh? Ahhh.
+Who knows..."
+1022005030200,小糸,わ、わからないの……？,Y-You don't know...?
+1022005030210,透,んー,Mmー
+1022005030220,小糸,……あの……あのね──,...So then... um...
+1022005030230,小糸,こ、怖いとか……思ったこと、ない？,Have you ever thought it was... scary...?
+1022005030240,小糸,みんなから見られたり、するの……,"Y'know, everyone watching you and stuff...?"
+1022005030250,透,ん……,Hm...
+1022005030260,小糸,だ、だって、緊張するでしょ？,"T-That kind of thing makes people nervous, right?"
+1022005030270,小糸,"みんなの前で踊ったり
+歌ったりするの",Singing and dancing in front of other people...
+1022005030280,小糸,"──間違えたらどうしようって……
+怖くなったりしない？","──Knowing that if you make mistakes, there's 
+nowhere to hide... that doesn't scare you?"
+1022005030290,透,あー,Ahー
+1022005030300,透,──もうなったから、アイドル,──Well it's decided now. I'm already an idol.
+1022005030310,小糸,…………そっか……,...I-I see...
+1022005030320,透,小糸ちゃんは、怖い？,"Does it scare you, Koito-chan?"
+1022005030330,小糸,"え……？
+う、うん……","Eh...?
+O-Of course it does..."
+1022005030340,小糸,わたしだったら……怖いなって思うかも……,If it were me... I know I'd be terrified... 
+1022005030350,小糸,だから、透ちゃんはどうなのかなって,So I wanted to hear what you thought!
+1022005030360,透,そっか,Gotcha...
+1022005030370,透,でも──,But──
+1022005030380,透,"わかんないじゃん？
+やってみないと","How will you know for sure?
+If you don't try it?"
+1022005030390,小糸,……やって、みないと……？,...If I don't... try?
+1022005030400,小糸,あ……,Oh...?
+1022005030410,小糸,ま、円香ちゃんと雛菜ちゃんかな？,I-Is that Madoka-chan and Hinana-chan?
+1022005030420,透,だね,Must be.
+1022005030430,透,鍵、開けてくる,I'll go grab the key.
+1022005030440,小糸,う、うん……！,S-Sure...!
+1022005030450,小糸,…………,......
+1022005030460,小糸,怖くなかったら……,I-If I wasn't so scared...
+1022005030470,小糸,──……楽しい？,──Would it actually be... fun...?
+info,produce_events/102200503.json,,
+Translator,pyon,,

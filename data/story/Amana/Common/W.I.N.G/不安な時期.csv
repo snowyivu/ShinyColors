@@ -124,7 +124,7 @@ bad, right?"
 to drag her down..."
 0000000000000,プロデューサー,だったら、甜花に負けないくらい甘奈も輝けばいい,"Well then, let's make you shine just as bright as Tenka."
 1014001040330,甘奈,それって……どういう……,What do you... mean by that...
-0000000000000,プロデューサー,甘奈が、甜花のライバルになるってことだ,"It means you are also Tenka's rival. "
+0000000000000,プロデューサー,甘奈が、甜花のライバルになるってことだ,It means you are also Tenka's rival. 
 1014001040340,甘奈,"ライバル？
 こんなに仲良しなのに？","Rival? Even though we always get along well
 together?"
@@ -147,5 +147,5 @@ better as well."
 めっちゃかわいー双子アイドルになれるよう、がんばるね☆","Yeah, I believe you! From now on, it'll be really fun,
 and we'll be the super cutest twin idols. I'll do my
 best☆"
-info,produce_events/101400104.json,
-Translator,,
+info,produce_events/101400104.json,,
+Translator,,,

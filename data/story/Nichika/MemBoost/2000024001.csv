@@ -1,0 +1,58 @@
+id,name,text,trans
+00000000000000,プロデューサー,（駄目だ……今、目を閉じたら……──）,(No... If I close my eyes now...──)
+00000000000000,プロデューサー,"（絶対に寝る……！　耐えろ、耐えるんだ……
+──でも、３秒……いや、５秒、だけ……）","(I’ll fall asleep for sure...! Stay awake. Stay awake...
+──But just 3 seconds... no, 5...)"
+00000000000000,プロデューサー,……………………………………,……………………………………
+20000240010010,にちか,お疲れ様でーす,Hellooo!
+20000240010020,にちか,……？,......?
+00000000000000,プロデューサー,"……………………………………
+……………………………………","……………………………………
+……………………………………"
+20000240010030,にちか,え……ガチ寝？,Eh... is he asleep for real?
+20000240010040,にちか,"うーわ……
+寝るとか……流石だなー……","Wooow...
+Sleeping on the job... Impressive..."
+20000240010050,にちか,うん、起こしてあげないと,"Yep, better wake him up."
+20000240010060,にちか,…………────！,…………────！
+20000240010070,にちか,…………,…………
+20000240010080,にちか,"プロデューサーさーん、起きてくださーい
+打ち合わせの時間、もう過ぎてるんですけどー","Producer-saaan, wake uuup.
+Our meeting should’ve started by now, you know."
+00000000000000,プロデューサー,……！！,……！！
+00000000000000,プロデューサー,あっ………………にちか──！,Ah............ Nichika──!
+20000240010090,にちか,おはようございます,Good morning.
+00000000000000,プロデューサー,……しまった、俺──,"...Oh no, I──"
+00000000000000,プロデューサー,ごめん！　すまんっ！　申し訳ないっ……！！,Sorry! I’m so sorry! I really am...!!
+20000240010100,にちか,……大分、お疲れみたいですねー,...You look pretty worn out.
+00000000000000,プロデューサー,"その……ここのところ残業続きで、あまり眠れてなくて──
+なんて、言い訳にしかならないけどな","Well... I’ve been working late night after night,
+so I haven’t been sleeping much──
+That’s just an excuse, though."
+20000240010110,にちか,…………,…………
+20000240010120,にちか,"じゃ、終わらせましょ
+さっさと","Then let’s get this wrapped up.
+The sooner the better."
+00000000000000,プロデューサー,……ああ、そうだな,"...Yeah, let’s."
+20000240010130,にちか,──終わりましたー？　ゴミ出しー,──You done taking out the trash yet?
+00000000000000,プロデューサー,"ああ、今終わったところだ
+──そろそろ出発するけど行けそうか？","Yeah, just finished.
+──It’s about time to head out. Ready to go?"
+20000240010140,にちか,"はい、行けますー
+むしろこっちが待ってます","Yep, all set.
+I’m the one waiting on you, actually."
+00000000000000,プロデューサー,"あ、ははっ……すまん！
+じゃあ、行くか","Ah, haha... sorry!
+Let’s get going, then."
+20000240010150,にちか,"……あの
+食べるタイミングあったらでいいので、これ","...Um... here.
+For whenever you get a chance to eat."
+00000000000000,プロデューサー,"もしかして……お弁当、か？
+──ありがとう。ちゃんとタイミング見つけて、食べるよ","Is this... a bento for me?
+──Thanks. I’ll make time to eat it."
+20000240010160,にちか,"……残り物、入れただけなので
+感想はいらないです","...I just packed up some leftovers.
+No need to tell me what you think."
+00000000000000,プロデューサー,……ああ、了解だ,"...Yeah, got it."
+info,produce_events/2000024001.json,,
+Translator,eDen,,

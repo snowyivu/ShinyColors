@@ -6,12 +6,12 @@ first... )"
 0000000000000,プロデューサー,（……もう空か、おかわり──）,(... Already empty? Time for a refill──)
 0000000000000,プロデューサー,（…………まあいいや、キリがよくなってから……）,"(... Never mind, I'll do it once I'm done with this
 part... )"
-2015009040010,甜花,…………,"...... "
+2015009040010,甜花,…………,...... 
 0000000000000,プロデューサー,（……よし、ここまで終われば大丈夫だな）,"(... Alright, I guess it's fine if I stop here for now)"
 0000000000000,プロデューサー,（ちょっと、コーヒーを……）,(Time to refill my coffee... )
 0000000000000,プロデューサー,…………！？,...... !?
 0000000000000,プロデューサー,どうした！？　何があっ──,What's wrong!? Did somethi──
-2015009040020,甜花,あ、あうう……,"A-Auu... "
+2015009040020,甜花,あ、あうう……,A-Auu... 
 0000000000000,プロデューサー,"て、甜花！？
 どうした！？　どこかぶつけたか！？","T-Tenka!?
 What happened!? Did you bump into something!?"
@@ -29,14 +29,14 @@ coffee grinder, and the coffee filters... )"
 0000000000000,プロデューサー,"もしかして──
 コーヒー、淹れようとしてくれてたのか？","Don't tell me──
 Were you going to make some coffee?"
-2015009040050,甜花,え、えと……,"U-Umm... "
+2015009040050,甜花,え、えと……,U-Umm... 
 2015009040060,甜花,"プロデューサーさん、忙しそうで……
 コップ、空っぽで……","Producer-san, you looked busy...
 and your cup, was empty... "
 2015009040070,甜花,"甜花が、淹れたら……
 喜んでくれる、かな、って……","So Tenka thought, if she made some coffee...
 then it'd make you happy, maybe... "
-2015009040080,甜花,でも……,"But... "
+2015009040080,甜花,でも……,But... 
 0000000000000,プロデューサー,"そうだったのか……
 ありがとな、甜花","So that's what happened... 
 Thank you, Tenka."
@@ -76,7 +76,7 @@ to do... a good job... !"
 0000000000000,プロデューサー,"甜花はミル挽きのコーヒー初めてだよな？
 この後のやり方を教えるから……","This is the first time you're making coffee with a
 hand grinder, right? I'll show you how to do it, so... "
-2015009040130,甜花,わあ……,"Whoa... "
+2015009040130,甜花,わあ……,Whoa... 
 2015009040140,甜花,"プロデューサーさん、コーヒー……！
 コーヒーのにおい……！！！！","Producer-san, it's coffee... !
 It smells like coffee... !!!!"
@@ -90,8 +90,8 @@ you had work to do, too... "
 0000000000000,プロデューサー,"いや、いい気分転換になったよ
 ……それよりほら、淹れたてを飲んでみよう","No, it made for a pretty good change of pace.
 ... More importantly, here, try it freshly brewed."
-2015009040170,甜花,う、うん……,"O-Okay... "
-2015009040180,甜花,…………,"...... "
+2015009040170,甜花,う、うん……,O-Okay... 
+2015009040180,甜花,…………,...... 
 2015009040181,甜花,……にがい,... Bitter.
 0000000000000,プロデューサー,はは、甜花はあんまりコーヒー飲まないからな,"Haha, that's because you don't drink coffee much, 
 Tenka."
@@ -117,17 +117,17 @@ chocolate or tea instead... "
 2015009040240,甜花,"あ、熱かった……
 ……もう一回……！","R-Really hot... 
 ... One more try... !"
-2015009040250,甜花,…………,"...... "
-2015009040251,甜花,にがい……,"It's bitter... "
+2015009040250,甜花,…………,...... 
+2015009040251,甜花,にがい……,It's bitter... 
 0000000000000,プロデューサー,"初めてだから、濃くしすぎたのかもしれないな
 無理に飲まなくても……","It's your first time, so maybe that was too strong.
 You don't have to force yourself to... "
-2015009040260,甜花,だ、大丈夫……,"I-It's okay... "
+2015009040260,甜花,だ、大丈夫……,I-It's okay... 
 2015009040270,甜花,"ちょっとずつ、なら……飲める……
 大丈夫……だから……","It'll be fine... if Tenka drinks...
 a little at a time... "
 2015009040280,甜花,"プロデューサーさん、お仕事のあいだ……
 甜花、ここで……飲んでる……ね……","Producer-san, while you do your work...
 Tenka will, stay here... and drink it... okay?"
-info,produce_events/201500904.json,
-Translator,"@kotonekotoP, Rinka",
+info,produce_events/201500904.json,,
+Translator,"@kotonekotoP, Rinka",,

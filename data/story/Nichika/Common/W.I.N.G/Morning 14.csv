@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,"この前のオーディション、ちょっと難しいかもしれない
+にちかの方がパフォーマンスは上だけど、先方は────","About that last audition... It might not go your way.
+You gave the better performance, Nichika, but the client────"
+1024001001410010,にちか,"ばーかばーか
+あほまぬけー！！","Duuummy! Duuummy!
+Idiot! Morooon!!"
+0000000000000,プロデューサー,……えっ,...Eh?
+1024001001410020,にちか,"壁に言ってます！
+ばーかばーか────","I’m talking to the wall!
+Duuummy! Duuummy────"
+1024001001410030,にちか,あほまぬけー！！！！,Idiot! Morooon!!!!
+select,,"……思いっきり、
+言っていいぞ！","...Go on, let it all out!"
+select,,"すまん……
+どんな批判も受ける","I’m sorry...
+I can take whatever criticism you’ve got."
+select,,"……にちか
+ええと……","...Nichika, um..."
+1024001001410040,にちか,"……っ
+はい……","...!
+Okay..."
+1024001001410050,にちか,"ばーかばーーーか
+あほまぬけーーーーー！！！！！","Duuummy! Duuuuummy!
+Idiot! Morooooon!!!!!"
+1024001001410060,にちか,"……あーーーーー！
+すっきりしましたーーーーー！！！！！！","...Ahhhhh!
+I feel soooo much better!!!!!!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001001410070,にちか,──え？,──Eh?
+0000000000000,プロデューサー,……えっ,...Eh?
+1024001001410080,にちか,"あははっ、プロデューサーさんのことじゃないですよ！
+言ってもよかったら、めちゃめちゃ言いますけど！！","Ahaha, I wasn’t talking about you, Producer-san!
+If I’m allowed to, though, I’ve got plenty to say!!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001001410090,にちか,……なんですかっ！,...What is it?!
+0000000000000,プロデューサー,いや、その……,"Well, um..."
+1024001001410100,にちか,"言うことがないんだったら、黙っててください！！
+ばーかばーかあほまぬけーーーー！！！","If you’ve got nothing to say, then please keep quiet!!
+Duuummy! Duuummy! Idiot! Morooooon!!!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100141.json,,
+Translator,eDen,,

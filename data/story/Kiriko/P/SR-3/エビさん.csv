@@ -69,7 +69,7 @@ A really, really delicious... Mister Tempura."
 2008006020130,霧子,"きゃ…………！？
 ど……どうしたんですか……？","Kyaa...!?
 W-What happened...?"
-0000000000000,プロデューサー,き、霧子……！,"K-Kiriko...! "
+0000000000000,プロデューサー,き、霧子……！,K-Kiriko...! 
 0000000000000,プロデューサー,…………て、てんぷら……！,T-Tempura...!
 2008006020140,霧子,"…………は、はい。これは……
 てんぷらうどん……です……","Y-Yes...
@@ -172,5 +172,5 @@ What a relief..."
 2008006020370,霧子,"はい……！　プロデューサーさんは……
 プロデューサーさんです……！","Yes! Producer...
 You are yourself...!"
-info,produce_events/200800602.json,
-Translator,,
+info,produce_events/200800602.json,,
+Translator,,,

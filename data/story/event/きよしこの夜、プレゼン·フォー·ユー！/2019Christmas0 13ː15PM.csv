@@ -40,7 +40,7 @@ to our producer before he leaves on his trip!"
 4001019010210,千雪,"プロデューサーさん、
 クリスマスまでお疲れ様です……！","Producer-san,
 thank you for working so hard up until Christmas!"
-4001019010220,霧子,すっ……すっ……,"Suu... Suu... "
+4001019010220,霧子,すっ……すっ……,Suu... Suu... 
 4001019010230,霧子,はっ……はっ……,Hah... Hah...
 4001019010240,結華,"うんうん。プロデューサー、ありがとう
 今日も三峰たちのために頑張ってくれて……！","Yup, thanks Producer!
@@ -223,5 +223,5 @@ and the same!"
 0000000000000,無線連絡,"『──……トナカイ…………
 マワシテオク……』","""──... I'll turn over...
 ... Sleigh..."""
-info,game_event_communications/400101901.json,
-Translator,Rinka,
+info,game_event_communications/400101901.json,,
+Translator,Rinka,,

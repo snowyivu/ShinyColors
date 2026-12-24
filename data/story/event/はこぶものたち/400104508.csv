@@ -21,7 +21,7 @@ Next is, tidying up the audience seats."
 4001045080100,灯織,行って、少し休む？,Should we go over and take a short break?
 4001045080101,真乃＆めぐる,うん……っ,"(Yeah...!)
 (Okay...!)"
-4001045080110,灯織,──────……,"──────...... "
+4001045080110,灯織,──────……,──────...... 
 4001045080120,めぐる,だーれもいないね,There's noooo one here.
 4001045080130,真乃,"うん
 とっても静か……","Yeah.
@@ -31,7 +31,7 @@ It's so quiet... "
 4001045080160,めぐる,"──さっきまで
 あんなに人がいたのにね","──But just now it was 
 filled with so many people."
-4001045080170,真乃,うん……,"Yeah... "
+4001045080170,真乃,うん……,Yeah... 
 0000000000000,プロデューサー,"失礼いたしますー……
 本日はどうも、お世話になっております","Excuse me... 
 Thank you for today as well."
@@ -68,18 +68,18 @@ Is there a name or anything written on it?"
 ちょっと待ってー！","Uhmm... 
 Give me a sec!"
 4001045080230,真乃,雨、降ってくるのかな……？,Do you think it'll rain...?
-4001045080240,灯織,そんなふうには見えないけど……,"It doesn't seem like it... "
+4001045080240,灯織,そんなふうには見えないけど……,It doesn't seem like it... 
 4001045080250,めぐる,"ぜーったい、何がなんでも
 濡れたくないって思ったのかも！","Maybe they really didn't want to get wet,
 no way, no how!"
-4001045080251,一同,ふふふっ……,"Hehehe.... "
+4001045080251,一同,ふふふっ……,Hehehe.... 
 4001045080260,灯織,"────
 ホームチームの人だね、この座席だと","────
 It's someone on the home team, based on this seat."
 4001045080270,真乃,……この前も、来てくれてたかな,... Do you think maybe they came here that time?
-4001045080280,灯織,うん……,"Yeah... "
-4001045080290,めぐる,どんな人なんだろうね,"I wonder what kind of person it belongs to... "
-4001045080300,灯織,……,"...... "
+4001045080280,灯織,うん……,Yeah... 
+4001045080290,めぐる,どんな人なんだろうね,I wonder what kind of person it belongs to... 
+4001045080300,灯織,……,...... 
 4001045080310,灯織,"……誰かを応援してる人
 この席の人も、隣の席の人も────","... They're supporting someone.
 The person in this seat, and the one in the next seat too────"
@@ -87,7 +87,7 @@ The person in this seat, and the one in the next seat too────"
 みんな、誰かを応援しにきた人","──And the person in the seat next to that... 
 All of them, came here to cheer someone on."
 4001045080330,灯織,……傘を持っていたり、持っていなかったりして,"... Whether they brought an umbrella here, or not."
-4001045080340,真乃,うん……,"Yeah... "
+4001045080340,真乃,うん……,Yeah... 
 4001045080350,めぐる,うん……！,Yeah...!
 4001045080360,真乃,"ふふ……
 席がいっぱい……","Heehee... 
@@ -103,7 +103,7 @@ someone like this... "
 Let's wipe them all one by one!"
 4001045080400,めぐる,あの時座っててくれた人と,"For the people that were sitting here that time, and... "
 4001045080410,めぐる,これから座ってくれる人の分！,The people who are going to sit here too!
-4001045080420,灯織,うん……,"Yeah... "
+4001045080420,灯織,うん……,Yeah... 
 4001045080430,灯織,応援,Our support.
 4001045080440,灯織,"今度はちゃんと
 届けたい","Let's deliver it
@@ -115,7 +115,7 @@ I'll be heading off now."
 0000000000000,事務長,"こっちこそ、
 あんなにたくさん仕事してもらってねぇ","No, it's our pleasure.
 You've done so much work for us too."
-0000000000000,プロデューサー,いえ……,"Not at all... "
+0000000000000,プロデューサー,いえ……,Not at all... 
 0000000000000,事務長,"これね、ボランティアだっていうけどさ
 せめて持ってってちょうだいよ","Here, I know you're here as volunteers, but
 please take this at least."
@@ -129,8 +129,8 @@ The discounts are better than the usual coupons!"
 0000000000000,事務長,"あの人たちもねぇ
 よくしたいって思ってるだけなのよ、きっとね","Those guys definitely just want
 to do some good too, I'm sure."
-0000000000000,プロデューサー,────……,"────...... "
-4001045080450,めぐる,────あ……,"────Ah... "
+0000000000000,プロデューサー,────……,────...... 
+4001045080450,めぐる,────あ……,────Ah... 
 4001045080460,めぐる,今の、配達員さんだったね！,"That was a delivery driver, right!"
 4001045080470,真乃,うん……っ,Yeah...!
 4001045080471,一同,頑張ってー！,Do your best!
@@ -168,8 +168,8 @@ makes me feel like I can do my best too... "
 『オン！』だけでいい","... That's why,
 I only need his ""On!"""
 0000000000000,プロデューサー,……──────,......──────
-0000000000000,プロデューサー,春が来るんだなぁ,"Feels like spring is coming... "
-4001045080620,灯織,……,"...... "
+0000000000000,プロデューサー,春が来るんだなぁ,Feels like spring is coming... 
+4001045080620,灯織,……,...... 
 4001045080630,灯織,走ってほしい,I want him to run.
 4001045080640,灯織,"……もし、自分のために
 走ってるんだとしても","... Even if, he's just
@@ -200,7 +200,7 @@ I want it, let's order some!"
 たこ焼き……っ","Yeah... 
 Takoyaki... "
 4001045080740,灯織,うん,Yeah.
-4001045080741,一同,ふふふっ……,"Hehehe... "
+4001045080741,一同,ふふふっ……,Hehehe... 
 4001045080750,灯織,応援するから,I'm rooting for you.
-info,game_event_communications/400104508.json,
-Translator,Rinka,
+info,game_event_communications/400104508.json,,
+Translator,Rinka,,

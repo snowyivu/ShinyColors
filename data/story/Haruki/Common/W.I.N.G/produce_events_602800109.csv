@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6028001090010,はるき,────────……,────────......
 0000000000000,プロデューサー,はるき……やっぱりここにいた,Haruki... I knew you'd be here.
 0000000000000,プロデューサー,……今、どうして手を見つめてたんだ？,...Why were you looking at your hands just now?
@@ -120,5 +120,5 @@ together with me?"
 6028001090260,はるき,"ふふっ……
 よろしくお願いしますね？","Fufu...
 Please take good care of me, okay?"
-info,produce_events/602800109.json,
-Translator,Burbur,
+info,produce_events/602800109.json,,
+Translator,Burbur,,

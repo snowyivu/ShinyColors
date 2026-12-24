@@ -23,7 +23,7 @@ Do your best, Hiori...!"
 the light in your hearts and on your bikes."
 4001009010100,灯織,ありがとうございました,Thank you very much.
 4001009010101,真乃＆めぐる,！,!
-4001009010110,真乃,良かったぁ……,"Thank goodness... "
+4001009010110,真乃,良かったぁ……,Thank goodness... 
 4001009010120,めぐる,うん、うんっ──！,"Yeah, yeah──!"
 4001009010130,めぐる,"全部終わったら、
 灯織に、かっこよかったよって言わなきゃだね！","Once it's all over,
@@ -43,7 +43,7 @@ Meguru-chan."
 4001009010190,真乃,"今日は灯織ちゃんのお仕事だけど──
 ボランティアとしてだったら、参加しても大丈夫だよねっ","Today is a job for Hiori-chan, but──
 We should be able to help, as volunteers, right?"
-4001009010200,めぐる,うんっ！　えへへ……,"Yeah! Ehehe... "
+4001009010200,めぐる,うんっ！　えへへ……,Yeah! Ehehe... 
 4001009010210,めぐる,──じゃあ、行こっか！,"──Then, let's get going!"
 4001009010220,真乃,うんっ,Alright.
 4001009010230,灯織,"自転車は、スピードが出ていれば車と同じです
@@ -80,7 +80,7 @@ I won't say sorry, but thank──"
 4001009010420,灯織,"……すみません
 歩いている方の近くでは、徐行をお願いします","... I'm sorry,
 but please go slowly when you're near pedestrians."
-4001009010430,真乃,ほわ……,"Howa... "
+4001009010430,真乃,ほわ……,Howa... 
 4001009010440,真乃,灯織ちゃん、本物のおまわりさんみたい……,"Hiori-chan, is just like a real police officer... "
 4001009010450,めぐる,ほんとだねー……！,She sure is...!
 4001009010460,めぐる,"──うんっ！　すっごくかっこよかったよ！
@@ -101,13 +101,13 @@ Please continue to protect the safety of this town!"
 Ah, umm."
 4001009010540,真乃,お願いしますっ……,Please protect it...!
 4001009010550,灯織,！,!
-4001009010560,灯織,……もう……,"... Geez... "
+4001009010560,灯織,……もう……,... Geez... 
 4001009010570,灯織,"……努力します
 よろしくお願いします","... I'll put in my best effort.
 I look forward to your cooperation."
-4001009010571,一同,……,"...... "
-4001009010580,灯織,……ふっ,"... Pfft... "
-4001009010581,一同,ふふっ,"Heehee... "
+4001009010571,一同,……,...... 
+4001009010580,灯織,……ふっ,... Pfft... 
+4001009010581,一同,ふふっ,Heehee... 
 4001009010590,めぐる,──まだまだ頑張ってね、灯織！,"──Keep at it, Hiori!"
 4001009010600,真乃,灯織ちゃんの署長さん姿、いっぱい見てるねっ,"We'll be watching you work as the Chief, Hiori-chan."
 4001009010610,灯織,うん、ありがとう,"Yeah, thank you."
@@ -115,5 +115,5 @@ I look forward to your cooperation."
 4001009010630,めぐる,もっちろん！,Of course!
 4001009010640,めぐる,頑張ろうね、真乃！,"Let's do our best, Mano!"
 4001009010650,真乃,うんっ,Yeah!
-info,game_event_communications/400100901.json,
-Translator,Rinka,
+info,game_event_communications/400100901.json,,
+Translator,Rinka,,

@@ -26,7 +26,7 @@ there are other things people would like to know."
 詳しめに……書きましょう……","In that case...
 Let's make sure to write them down clearly..."
 3011009020120,智代子,"うん！
-みんな喜ぶと思うよ！","Alright! People will be excited to hear about this! "
+みんな喜ぶと思うよ！",Alright! People will be excited to hear about this! 
 3011009020130,智代子,『宇宙規模の感動！』間違いなし！,"This will definitely be ""astronomically moving!"""
 3011009020140,凛世,"ふふ……
 はい……",Fufu... Indeed...
@@ -109,5 +109,5 @@ activities you've really been into doing recently?"""
 3011009020450,凛世,『銀河級にスゴい！』……,"""Galactically great..."""
 3011009020460,樹里,……ははっ,Haha.
 3011009020470,樹里,絶対それ、言うと思った,I knew you two would say that!
-info,produce_events/301100902.json,
-Translator,,
+info,produce_events/301100902.json,,
+Translator,,,

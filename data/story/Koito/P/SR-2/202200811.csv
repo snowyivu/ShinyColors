@@ -80,7 +80,7 @@ I was about to say it myself..."
 0000000000000,プロデューサー,"『福丸小糸』
 うん、良い名前だよな","Y'know, ""Koito Fukumaru"" really is 
 a wonderful name. "
-0000000000000,プロデューサー,親御さんに感謝だな,"You should be grateful to your parents. "
+0000000000000,プロデューサー,親御さんに感謝だな,You should be grateful to your parents. 
 2022008110200,小糸,…………はい,...Yeah.
 2022008110210,小糸,"雑誌とか……何かの番組に出た時
 名前のテロップが出るじゃないですか","Y'know...in magazines, or on TV...
@@ -90,8 +90,8 @@ When they feature your name...?"
 2022008110230,小糸,"それを見る度……実は
 ちょっといいなって思ってます","When it comes to things like that...
 I start to like it a little more..."
-2022008110240,小糸,わたしの名前,"...my name. "
-0000000000000,プロデューサー,……そうだよな！,"...I'm glad! "
+2022008110240,小糸,わたしの名前,...my name. 
+0000000000000,プロデューサー,……そうだよな！,...I'm glad! 
 0000000000000,プロデューサー,"──よし
 今度こそ本当に終わりだ","─Alright then!
 Looks like our time is up. "
@@ -104,5 +104,5 @@ for your lessons."
 2022008110270,小糸,"春が……
 すぐそこまで来てるみたいです","Spring is...
 right around the corner, after all...!"
-info,produce_events/202200811.json,
-Translator,pyonP,
+info,produce_events/202200811.json,,
+Translator,pyonP,,

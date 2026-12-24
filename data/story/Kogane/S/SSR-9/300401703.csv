@@ -28,14 +28,14 @@ But only while it's rainin'!!"
 3004017030140,恋鐘,"うち、洗濯物取りこんどるけん、
 そい猫がこたつに入らんように見張っとって～！","I'm takin' in the laundry, so y'all keep an eye on her 
 n' make sure she doesn't get in the kotatsu〜!"
-3004017030150,摩美々,時、すでに遅しー,"Too late. "
+3004017030150,摩美々,時、すでに遅しー,Too late. 
 3004017030160,霧子,"うん……
 もう……こたつの中に……","Yeah...... 
 She's already...... in the kotatsu......"
 3004017030170,恋鐘,え～～～！！,Huh〜!?
 3004017030180,恋鐘,のんきに寝とるばい……,She's sleepin' without a care in the world......
 3004017030190,摩美々,"ふふー
-気持ちよさそうー","Fufu. I bet that feels good. "
+気持ちよさそうー",Fufu. I bet that feels good. 
 3004017030200,恋鐘,うちんこと、別荘かなんかかと思っとるんやろか……,"Wonder if she thinks this is a vacation home 
 or somethin'......"
 3004017030210,霧子,"……
@@ -66,8 +66,8 @@ a baby sparrow practicin' how to fly......"
 3004017030360,恋鐘,"すずめの親のやって来て、
 子すずめと一緒にどっか飛んでいったんよ……",The mama sparrow came n' flew off with her baby......
 3004017030370,摩美々,"それでこの子は
-獲物を取り損ねたんだぁ","And so the cat missed her prey. "
-3004017030380,恋鐘,……そういうことばい,"......That's right. "
+獲物を取り損ねたんだぁ",And so the cat missed her prey. 
+3004017030380,恋鐘,……そういうことばい,......That's right. 
 3004017030390,恋鐘,"こっちば向いて、
 ばり恨めしか～！　って顔でにらまれてしもうて……",She turned n' looked at me with a real bitter face......
 3004017030400,恋鐘,"うちも悪かった～……って反省したけん
@@ -111,5 +111,5 @@ getting lots of love......"
 可愛かけん……","It's just......
 cause she's cute......"
 3004017030570,恋鐘,我慢しとるんやけどね……！,I can't help myself......!
-info,produce_events/300401703.json,
-Translator,laynie,
+info,produce_events/300401703.json,,
+Translator,laynie,,

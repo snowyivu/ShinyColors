@@ -1,0 +1,42 @@
+id,name,text,trans
+1024001001310010,にちか,"あーーーー
+じゃーまーでーすーー！！　どいてください！！！","Ahhhh!
+You’re in my waaay!! Move, please!!!"
+0000000000000,プロデューサー,"──えっ
+……うわ……よっ、と……！","──Eh?
+...Whoa... there we go...!"
+0000000000000,プロデューサー,"……えっと
+すみません……","...Um...
+Sorry about that..."
+1024001001310020,にちか,"言われませんか？　お姉ちゃんに
+もっとスマートにお願いしますって","Doesn’t my big sister ever ask you
+to handle things a little more smoothly?"
+select,,"まぁ、言われても
+おかしくないよな","Well, I wouldn’t be surprised if she did."
+select,,気を付けます,I’ll be more careful.
+select,,"え？　うーん……
+特にそんなことは","Eh? Hmm...
+Not that I can recall."
+1024001001310030,にちか,"ですねー！
+しゃきしゃきしないといつか怒られると思います！","Riiight!
+I bet she’ll tell you off one day if you keep dawdling!"
+1024001001310040,にちか,うちのお兄ちゃんにはなれないなー,Guess you wouldn’t cut it as my big brother.
+0000000000000,プロデューサー,"……はは、七草家か
+大変そうだなぁ……","...Haha, in the Nanakusa family, huh?
+Sounds like I’d have my hands full..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001001310050,にちか,"はい！
+それがいいと思います！","Yep!
+I think that’s for the best!"
+1024001001310060,にちか,最悪、静かに嫌われます,"Worst case, she’ll start to hate you
+and never say a word."
+0000000000000,プロデューサー,えっ……それは困るというか……,"Eh...? Well, I’d rather she didn’t..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001001310070,にちか,"えー
+それはなんていうか、あれですねー","Ehh?
+Well, then... how do I put this...?"
+0000000000000,プロデューサー,……えっ,...Eh?
+1024001001310080,にちか,諦められてますねー,Guess she’s given up on you.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100131.json,,
+Translator,eDen,,

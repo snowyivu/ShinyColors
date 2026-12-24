@@ -26,7 +26,7 @@ but it seems that it would be hard to do both of them."
 0000000000000,プロデューサー,"どっちがいいか少し迷っていてな……
 摩美々の意見も聞かせてくれ","I'm a little torn on which one to take. Could you give 
 me some of your thoughts on them, Mamimi?"
-2005007010060,摩美々,どれどれー……,"Let's see... "
+2005007010060,摩美々,どれどれー……,Let's see... 
 2005007010070,摩美々,……こっち一択ですねー,"It has to be this one, right."
 0000000000000,プロデューサー,"そ、そうか
 相変わらずだが……即決だな","I-I see.
@@ -96,8 +96,7 @@ decision."
 2005007010220,摩美々,……方向性の違いってやつですねー,"...This is one of those ""difference on which direction 
 to take"" kind of thing, isn't it?"
 0000000000000,プロデューサー,え？,Eh?
-2005007010230,摩美々,──ということで、解散ー,"With that said, meeting over.
-"
+2005007010230,摩美々,──ということで、解散ー,"With that said, meeting over."
 0000000000000,プロデューサー,ま、摩美々……,M-Mamimi...
 2005007010240,摩美々,"まぁ、それは冗談ですケド……
 ……でも","That was a joke, just now.
@@ -128,5 +127,5 @@ Uhh... chance."
 2005007010320,摩美々,そーそー、チェンジでしたぁ,"Right, change..."
 2005007010330,摩美々,ふふー……,Fufu.
 0000000000000,プロデューサー,────適当じゃないか！！,THAT WAS COMPLETELY HALF-HEARTED!!!
-info,produce_events/200500701.json,
-Translator,,
+info,produce_events/200500701.json,,
+Translator,,,

@@ -7,7 +7,7 @@ id,name,text,trans
 It seems the sea has captured her gaze. "
 3008022010040,結華,妬けちゃうよねぇ,"Makes you a little jealous, huh?"
 3008022010050,咲耶,"フフ
-そうだね","Fufu. That it does. "
+そうだね",Fufu. That it does. 
 3008022010060,結華,"『海の近くなら……
 美味しいお魚が食べられるかな……』","""If we're near the sea... 
 I wonder if we can eat some yummy fish......"""
@@ -104,7 +104,7 @@ Everyone come with〜"
 3008022010490,恋鐘,こがん気持ち、なんて言うとやろ～？,What do you call this feelin'〜?
 3008022010500,結華,幸福感……達成感……じゃ、足りない気がするし──,"Happiness... or accomplishment... 
 But those don't feel like enough──"
-3008022010510,摩美々,ランナーズハイ……はちょっと違うかぁ,"A runner's high... isn't quite right. "
+3008022010510,摩美々,ランナーズハイ……はちょっと違うかぁ,A runner's high... isn't quite right. 
 3008022010520,咲耶,フフ、近そうな気もするけれど──,"Fufu, I think that's pretty close, though──"
 3008022010530,霧子,"────
 陶酔……？","────
@@ -141,5 +141,5 @@ What kind of scenery... is waiting for us up ahead......"
 3008022010660,霧子,"────……
 うん……これからも……","────......
 Yeah... now and forever......"
-info,produce_events/300802201.json,
-Translator,laynie,
+info,produce_events/300802201.json,,
+Translator,laynie,,

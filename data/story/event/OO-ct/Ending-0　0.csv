@@ -79,7 +79,7 @@ Mikoto-san..."
 0000000000000,芸能記事,『独占！　シーズ、プライベートフォト！』,"""Exclusive! New Private Photographs of SHHis!"""
 4001038080231,ルカ,──────っ……,─────aaaaa...
 4001038080240,ルカ,────────ぁ………………,────────aaa...
-4001038080250,ルカ,病んだ,"It hurts. "
+4001038080250,ルカ,病んだ,It hurts. 
 4001038080260,にちか,────美琴さん……？,────Mikoto-san...?
 4001038080270,美琴,……ああ、お疲れ様,"...Oh, hello there."
 4001038080280,にちか,"お疲れ様です！
@@ -191,5 +191,5 @@ The place where you can feel the excitement of the
 audience the most."
 4001038080801,にちか＆美琴,ここを上がったら──────,"(The moment you rise above it, you'll be all alone.)
 [Everything exists for the moment you rise above it.]"
-info,game_event_communications/400103808.json,
-Translator,Belvera,
+info,game_event_communications/400103808.json,,
+Translator,Belvera,,

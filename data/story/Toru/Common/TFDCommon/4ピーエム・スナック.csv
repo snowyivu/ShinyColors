@@ -1,13 +1,11 @@
 id,name,text,trans
 5006002010010,雛菜,"──よし～
 いっただっきます～！","──Done～
-Bon appetit～！
-"
+Bon appetit～！"
 5006002010020,雛菜,……ん～♡,...Mm～♡
 5006002010030,透,"いいね
 それ","That.
-Looks good.
-"
+Looks good."
 5006002010040,雛菜,"うん～
 みんなの分、冷蔵庫にあったよ～？","Yep～
 There's everyone's share in the fridge, you know～?"
@@ -109,5 +107,5 @@ gathering all of you here...!"
 0000000000000,プロデューサー,"──早速だけど
 『感謝祭』について、相談させてくれ！","──Without further ado,
 let's talk about the fan festival!"
-info,produce_events/500600201.json,
-Translator,OrangeKabocha,
+info,produce_events/500600201.json,,
+Translator,OrangeKabocha,,

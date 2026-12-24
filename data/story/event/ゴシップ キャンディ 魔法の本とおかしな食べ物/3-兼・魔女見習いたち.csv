@@ -98,7 +98,7 @@ To take a walk in the forest...!"
 0000000000000,プロデューサー,"大事な本だったみたいで
 すごく探していたらしい","It seems like an important book. 
 The library staff were seriously searching for it."
-4001029040370,円香,……管理、杜撰すぎでしょ,"You're being too laidback. "
+4001029040370,円香,……管理、杜撰すぎでしょ,You're being too laidback. 
 4001029040380,円香,"この分じゃ、対になる本も
 無いんじゃないの？","At this rate you'll never find the book that pairs 
 with this one, will you?"
@@ -152,7 +152,7 @@ There might be no way of getting home at all. "
 0000000000000,プロデューサー,"うん、それでもさ
 帰らなきゃならないから","Even so, 
 I need to get home. "
-0000000000000,プロデューサー,何か方法を探すよ,"I'll find a way. "
+0000000000000,プロデューサー,何か方法を探すよ,I'll find a way. 
 4001029040560,円香,…………,......
 4001029040570,小糸,"……あ、あの……
 じゃあ！","...U-Uhm...
@@ -173,5 +173,5 @@ Since it might be useful to you. "
 you won't be able to find where you put it...!"
 0000000000000,プロデューサー,おう、わかったよ,"Alright, got it!"
 0000000000000,プロデューサー,……みんな、ありがとな,...Thanks everyone.
-info,game_event_communications/400102904.json,
-Translator,pyon,
+info,game_event_communications/400102904.json,,
+Translator,pyon,,

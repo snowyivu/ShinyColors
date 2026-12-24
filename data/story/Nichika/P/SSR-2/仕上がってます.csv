@@ -1,0 +1,111 @@
+id,name,text,trans
+0,プロデューサー,────早く来すぎたか,────Maybe I got here too early.
+0,プロデューサー,もう支度できてるかな……,I wonder if she’s ready yet...
+2024005110010,にちか,"──あっ、プロデューサーさん！
+おはようございます！","──Ah, Producer-san!
+Good morning!"
+0,プロデューサー,"おっ、にちか……おはよう！
+どうだ、もう出れるか？","Oh, Nichika... Morning!
+Ready to head out?"
+2024005110020,にちか,"えっ……見ればわかりますよね！？
+無理ですけど！","Eh...? Can’t you tell just by looking?!
+I’m not ready!"
+0,プロデューサー,……あ、おう────,"...Ah, right────"
+2024005110030,にちか,"あーっ、じゃあ、はい！
+お願いできますか、これ！","Ah, then here!
+Can you take care of this for me?"
+0,プロデューサー,えっ……,Eh...?
+2024005110040,にちか,"ごみ！　１階に出すとこあるので！
+あと３分くらいでごみの車来ちゃうのでー！","The trash! There’s a spot for it on the 1st floor!
+The garbage truck will be here in about 3 minutes!"
+0,プロデューサー,"お、おう……！
+１階だな","O-okay...!
+1st floor, got it."
+2024005110050,にちか,あーっ、もうひと袋お願いしますーー！！！,"Ah, one more bag, pleeease!!!"
+0,プロデューサー,おう……！,Got it...!
+0,ダンストレーナー,"よくできました、って言ってあげたいとこかな
+べつに目立って上手くなったわけじゃないけど……","I’d like to tell her she’s done well.
+She hasn’t made a big leap in her dancing, but..."
+0,ダンストレーナー,"持久力はついたし、
+体の軸も安定してきたっていうか","She’s built up her stamina, and I’d say
+she’s better at staying centered when she moves."
+0,ダンストレーナー,"いかにも『夏の特訓！』て感じのこと、
+できたんじゃないです？","That’s what you’d hope to get out of
+“intensive summer training,” wouldn’t you say?"
+0,フロアマネージャー,"あぁ、シフトは減っちゃったけど
+変わらず頑張ってくれてますよ","Ah, she’s working fewer shifts these days,
+but she still works just as hard for us."
+0,フロアマネージャー,"──あはは、にっちーの手書きポップ？　結構いいんだよね
+ああいうのも家で作ってきてくれるしね","──Ahaha, Nicchi’s handwritten signs? Pretty good, huh?
+She even makes those at home and brings them in for us."
+0,プロデューサー,"……ええと
+あのDVDもにちか持ってったのか……","...Umm...
+So Nichika borrowed that DVD, too..."
+0,プロデューサー,────なんだかんだ、この列の全部観ちゃったんだな,────She ended up watching every last one in this row.
+2024005110060,にちか,"ちょっ……
+ぼーっと立ってるのめっちゃ怖いですよ！？","Hey...
+Do you know how creepy it is when you just stand there
+staring into space?!"
+0,プロデューサー,……あぁ,...Ah.
+2024005110070,にちか,"ちょっと、洗濯物ダッシュで干すので
+ごみ出したら車で待っててくださいー！","I’m going to hang the laundry out real quick,
+so once you’ve taken the trash out, wait for me in the car!"
+0,プロデューサー,"うん。ゆっくりでいいぞ
+まだ時間あるから","Sure. No need to rush.
+We’ve still got time."
+2024005110080,にちか,"えーっ
+じゃこんな早く来ないでくださいよー！","Ehh?
+Then don’t show up this early!"
+0,プロデューサー,す、すまんな……！,S-sorry about that...!
+0,プロデューサー,────ええと、燃えるごみが……こっちか,"────Umm, the burnable trash... goes over here."
+0,プロデューサー,"もうひとつ、オーディションの話だ
+地方の特産物のイメージガールなんだけど────","I’ve got one more audition to tell you about.
+They want a spokesmodel to promote a regional specialty────"
+2024005110090,にちか,はい、やります,"Yes, I’ll do it."
+0,プロデューサー,"……おう。その……
+正直なとこ、こっちも実技の出来が試されるわけじゃない","...Okay. It’s just...
+Honestly, this one won’t come down to
+how well you perform, either."
+0,プロデューサー,"場数を踏んで、経験値を貯めてほしいっていう……
+そういう気持ちが強いんだ。だから────","I want you to get more auditions under your belt...
+That experience is why I’m suggesting it. So────"
+2024005110100,にちか,落ちる可能性高いよってことですよね？,"So you’re saying I probably won’t get it, right?"
+0,プロデューサー,────……,────……
+0,プロデューサー,"────練習やって、バイトやって、
+仕事の勉強して、学校の宿題やって…………","────You’ve been practicing, working your shifts,
+studying up on the industry, doing your homework......"
+0,プロデューサー,…………生活もして,"......And keeping up with everyday life, too."
+0,プロデューサー,────ムキムキだよ、にちか,"────You really are buff, Nichika."
+2024005110110,にちか,……大丈夫ですよ,...I’ll be okay.
+2024005110120,にちか,"いっっぱい落ちとけば、
+でっっかいとこで落ちても、ショック少なそうだし","If I get turned down a whole bunch now,
+maybe getting turned down for a really big one
+won’t hit me as hard."
+0,プロデューサー,……にちか,...Nichika.
+2024005110130,にちか,"お待たせしましたー
+お願いしまーす","Sorry for the wait!
+Thanks for the ride!"
+0,プロデューサー,"……お、早かったな
+戸締り大丈夫か？","...Oh, that was quick.
+Did you lock up?"
+2024005110140,にちか,"うわーっ
+お姉ちゃんみたいなこと言うのやめてくださいよー！","Ahhh!
+Could you stop sounding just like my big sister?!"
+0,プロデューサー,大事なことだぞ,"It’s important, you know."
+2024005110150,にちか,"私、閉め忘れとかぜっったいないので！
+──はい、行きましょー","I never, ever forget to lock up!
+──Okay, let’s go!"
+0,プロデューサー,そっか、よし,"All right, then."
+0,プロデューサー,"────うん
+いっぱい、受けような","────Yeah.
+Let’s go to a whole bunch of auditions, okay?"
+0,プロデューサー,緊張してるか,Nervous?
+2024005110160,にちか,"……当たり前じゃないですか
+めっちゃめちゃしてますよ","...Of course I am.
+Really, really nervous."
+2024005110170,にちか,"でもなんていうか……
+大丈夫です","But, how do I put it...
+I’ll be okay."
+2024005110180,にちか,ムッキムキなので……！,Because I’m sooo buff...!
+info,produce_events/202400511.json,,
+Translator,eDen,,

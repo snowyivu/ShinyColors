@@ -23,7 +23,7 @@ before...!"
 これだけは、ちゃんと味わって食べたいの……！","Wait a minute, just leave the sweetfish...!
 That's the only one I want to taste properly...!"
 0000000000000,テロップ,"食事中のミッションを決定します！
-サイコロを振ってください","Decide on the meal mission! Please roll the dice. "
+サイコロを振ってください",Decide on the meal mission! Please roll the dice. 
 4001012040091,甘奈＆千雪,あーん……！,Aahh...!
 0000000000000,テロップ,"ＮＧ食レポ！
 言わずに食べたら豪華デザート","NG Food Report! Win this gorgeous dessert if you
@@ -153,5 +153,5 @@ right......"
 4001012040670,甜花,なーちゃん、千雪さん……！？,Naa-chan... Chiyuki-san......!?
 4001012040680,甘奈,"──えっへへー！
 『潜入撮影』だよ、甜花ちゃん！","──Ehehe! It's an ""undercover filming"", Tenka-chan!"
-info,game_event_communications/400101204.json,
-Translator,Clover,
+info,game_event_communications/400101204.json,,
+Translator,Clover,,

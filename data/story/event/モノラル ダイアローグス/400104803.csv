@@ -175,8 +175,7 @@ fruits of your effort."
 0000000000000,プロデューサー,"協力してくれないか
 ……にちか自身が、笑えるように","Will you lend me your help?
 ...So that you yourself can smile, Nichika?"
-0000000000000,off,どうして逃げるんだ,"Why is it that you keep on running away?
-"
+0000000000000,off,どうして逃げるんだ,"Why is it that you keep on running away?"
 4001048030340,にちか,"──────っ……
 意味わかんない……また意味わかんないこと言ってる","──────hah...
 I don't get what you're trying to say... You're not
@@ -235,5 +234,5 @@ I'll come back later────"
 0000000000000,ルカ,『きえる』,"""i'm gonna disappear."""
 0000000000000,ルカ,『私』,"""bye."""
 4001048030540,社長,……,......
-info,game_event_communications/400104803.json,
-Translator,Ruru?,
+info,game_event_communications/400104803.json,,
+Translator,Ruru?,,

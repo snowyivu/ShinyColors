@@ -1,9 +1,9 @@
 id,name,text,trans
-1014005050010,甘奈,……,"...... "
+1014005050010,甘奈,……,...... 
 1014005050020,甘奈,"（……やっぱり……
 見つからないなぁ……）","(... I still can't 
 figure it out after all... )"
-1014005050030,甘奈,……,"...... "
+1014005050030,甘奈,……,...... 
 1014005050040,甘奈,"（ダメダメ！
 すぐレッスンなんだから！）","(No, snap out of it!
 I've got a lesson after this!)"
@@ -31,7 +31,7 @@ I can't be causing trouble for you, after all... !"
 0000000000000,トレーナー,"ふふ、若いのにしっかりしてるのね
 それじゃ、また次もよろしく！","Hehe, you're so responsible for someone so young.
 Well, I'll see you next time!"
-1014005050100,甘奈,……,"...... "
+1014005050100,甘奈,……,...... 
 1014005050110,甘奈,"（今はまだ……
 覚えることがたくさんだからいいけど……）","(Right now... 
 there's still a lot to learn, so I'm okay, but... )"
@@ -42,7 +42,7 @@ I have to compete with... )"
 1014005050140,甘奈,"（見つけなきゃ……！
 そうしないと、きっと……！）","(I've got to find it... !
 If I don't, I'll just be... !)"
-1014005050150,甘奈,……迷惑に……,"... trouble... "
+1014005050150,甘奈,……迷惑に……,... trouble... 
 0000000000000,プロデューサー,"？
 迷惑がどうかしたのか？","?
 What's trouble?"
@@ -74,7 +74,7 @@ any trouble for you too, Producer-san!"
 1014005050230,甘奈,"オーディションの時にも
 約束したんだし……！","I made that promise to you 
 during my audition, after all... !"
-1014005050240,甘奈,……,"...... "
+1014005050240,甘奈,……,...... 
 0000000000000,プロデューサー,……そっか……そうだな,... I see... That's right.
 1014005050250,甘奈,うん……！,Yeah... !
 0000000000000,プロデューサー,"ありがとな。約束、しっかり覚えててくれて
@@ -88,7 +88,7 @@ You've taken care of me so much already!"
 0000000000000,プロデューサー,"その気遣い、少しだけ無下に
 させてほしい","Please allow me to disregard 
 your kind sentiments."
-1014005050280,甘奈,……,"...... "
+1014005050280,甘奈,……,...... 
 select,,"迷惑は、
 かけてほしいんだ","I want you to
 cause trouble for me."
@@ -109,9 +109,9 @@ what to do, and encounter your own share of
 concerns and worries."
 1014005050300,甘奈,……うん,... Right.
 0000000000000,プロデューサー,だからもし、そんなことがあったら……,"And that's why, if that ever happens..."
-0000000000000,プロデューサー,俺にも話して……,"I'd like you to talk to me... "
+0000000000000,プロデューサー,俺にも話して……,I'd like you to talk to me... 
 0000000000000,プロデューサー,いや、迷惑をかけてくれたら嬉しい,"No, I'd be glad if you could impose on me."
-1014005050310,甘奈,……,"...... "
+1014005050310,甘奈,……,...... 
 1014005050320,甘奈,（……そっか……）,(... I see... )
 1014005050330,甘奈,"ママ、パパ、ごめんね……！
 アイドルになりたいなんて、わがまま言って","Mama, Papa, I'm sorry... !
@@ -146,5 +146,5 @@ selfish wishes."
 1014005050390,甘奈,"……プロデューサーさん……
 あのね──","... Producer-san...
 you see──"
-info,produce_events/101400505.json,
-Translator,Rinka,
+info,produce_events/101400505.json,,
+Translator,Rinka,,

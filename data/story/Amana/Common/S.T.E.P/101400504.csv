@@ -1,5 +1,5 @@
 id,name,text,trans
-1014005040010,甘奈,……,"...... "
+1014005040010,甘奈,……,...... 
 0000000000000,プロデューサー,大崎さん、オーディション合格だよ,You passed the audition.
 1014005040020,甘奈,……甘奈、合格できたんだ……,"... Amana, managed to pass... "
 1014005040030,甘奈,じゃあ、せーので結果言おう……！,"Then, let's say our results on three... !"
@@ -58,23 +58,23 @@ weapon, Osaki-san."
 1014005040170,甘奈,"（宿題なんだもんね！
 しっかり考えなくちゃ！）","(This is homework, after all!
 I've got to think this through!)"
-1014005040180,甘奈,………………,"...... "
+1014005040180,甘奈,………………,...... 
 1014005040190,甘奈,（わからないなぁ……）,(I have no idea... )
 1014005040200,甘奈,（だって甘奈）,"(I mean, I'm just... )"
 1014005040210,甘奈,"（甜花ちゃんがかわいーって思われて
 近くで見られればそれで……）","(I'm happy as long as people get to see how cute 
 Tenka-chan is, and I get to watch her from nearby... )"
-1014005040220,甘奈,甜花ちゃん……,"Tenka-chan... "
-1014005040230,甘奈,……,"...... "
+1014005040220,甘奈,甜花ちゃん……,Tenka-chan... 
+1014005040230,甘奈,……,...... 
 1014005040240,甘奈,（甜花ちゃんも同じ質問されたのかな……？）,(Did Tenka-chan get the same question... ?)
-1014005040250,甘奈,聞いてみようかな……,"Maybe I'll ask her... "
+1014005040250,甘奈,聞いてみようかな……,Maybe I'll ask her... 
 1014005040260,甘奈,……ううん,... No.
 1014005040270,甘奈,"（甜花ちゃんは甘奈のお願いを聞いて
 一緒にアイドルになってくれたんだよ……！）","(Tenka-chan already listened to my request 
 and agreed to become an idol with me... !)"
 1014005040280,甘奈,（それなのに甘奈がこんなんじゃ……！）,(So I can't just give up like this... !)
-1014005040290,甘奈,……,"...... "
-1014005040300,甘奈,甘奈だけの理由……,"My own reason for doing this... "
+1014005040290,甘奈,……,...... 
+1014005040300,甘奈,甘奈だけの理由……,My own reason for doing this... 
 1014005040310,甘奈,……絶対に見つけなきゃ……！,... I have to figure this out... !
-info,produce_events/101400504.json,
-Translator,Rinka,
+info,produce_events/101400504.json,,
+Translator,Rinka,,

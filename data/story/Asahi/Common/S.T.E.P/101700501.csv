@@ -1,5 +1,5 @@
 id,name,text,trans
-1017005010010,off,…………,"...... "
+1017005010010,off,…………,...... 
 0000000000000,先生,芹沢さん、芹沢さん,"Serizawa-san, Serizawa-san."
 1017005010020,あさひ,……わっ！？,... Whoa!?
 0000000000000,先生,"ごめん、呼んでも起きないから……
@@ -9,17 +9,17 @@ It's time for homeroom, so let's get going."
 今の席をもとに──……","Next, about the groups for the research project.
 We'll decide based on the current seating
 arrangement──..... "
-0000000000000,隣の生徒,…………,"...... "
+0000000000000,隣の生徒,…………,...... 
 1017005010030,あさひ,どこにあるの？　サバンナ,Where is it? The savannah.
 0000000000000,隣の生徒,……！,...... !
 1017005010040,あさひ,ヒョウとか、バッファロー！,"With the jaguars, and the buffalos!"
-0000000000000,隣の生徒,…………,"...... "
+0000000000000,隣の生徒,…………,...... 
 1017005010050,あさひ,"…………
 さっき先生と話してた、ビョーンってなるやつ……！","...... 
 The one that goes boing, like the teacher said... !"
 0000000000000,隣の生徒,……南口、出てすぐ、ビルの上,"... South Exit, just outside, on top of the building."
 1017005010060,あさひ,ありがと！,Thanks!
-0000000000000,先生,…………,"...... "
+0000000000000,先生,…………,...... 
 0000000000000,委員長,"？
 意見ですか？","?
 Do you have something to say?"
@@ -30,15 +30,15 @@ Do you have something to say?"
 Everyone, I look forward to your cooperation."
 1017005010090,あさひ,あははっ,Ahahah!
 1017005010100,あさひ,……ここのモニターだ,... It's this monitor.
-1017005010110,あさひ,全然、出てこない……,"It's not showing up... "
+1017005010110,あさひ,全然、出てこない……,It's not showing up... 
 1017005010120,あさひ,どのくらい待ったら出てくるかな,I wonder how long I'll hafta wait to see it?
-1017005010130,あさひ,…………,"...... "
+1017005010130,あさひ,…………,...... 
 1017005010140,あさひ,"わ……すごい、動いてる
 体……","Wow... Those movements are so cool.
 With their bodies... "
 1017005010150,あさひ,……ダンス……？,... A dance... ?
 1017005010160,あさひ,終わっちゃった,It's over.
-1017005010170,あさひ,────…………,"────...... "
+1017005010170,あさひ,────…………,────...... 
 1017005010180,あさひ,飛びながら、バッと手、伸ばして……,"While jumping, quickly, extend arm... "
 1017005010190,あさひ,"ちょっと、早いかも
 なんか、にゅるんってしてた","Guess that's too fast.
@@ -78,6 +78,6 @@ I still don't know how to contact you or anything!"
 app I can contact you through... ?"
 1017005010300,あさひ,チェインならある気がするっす,I think I might have CHAIN.
 1017005010310,あさひ,どうやってやるっすか？,How do I use it?
-0000000000000,プロデューサー,ええとだな……,"Let's see... "
-info,produce_events/101700501.json,
-Translator,Rinka,
+0000000000000,プロデューサー,ええとだな……,Let's see... 
+info,produce_events/101700501.json,,
+Translator,Rinka,,

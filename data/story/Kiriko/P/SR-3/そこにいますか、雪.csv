@@ -14,8 +14,7 @@ What's the matter? You seem focused looking at the skies."
 2008006110041,,……ふふ,Fufu.
 2008006110050,霧子,"今日は……
 雪が……降るみたいです……！","It seems that...
-snow is coming down... today.
-"
+snow is coming down... today."
 0000000000000,プロデューサー,"ああー、そういえば予報で言ってたな
 ……めちゃくちゃ冷え込んでるもんなぁ……！","Yes. Now that you mentioned it, the weather report did say something like this. Looks like it's going to be really cold!"
 2008006110060,霧子,"はい……
@@ -142,5 +141,5 @@ are by my side, Producer!"
 There's nothing for you to be afraid of, since I'm here for you."
 2008006110320,霧子,プロデューサーさん……,Producer...
 2008006110330,霧子,はい……！,Thank you.
-info,produce_events/200800611.json,
-Translator,,
+info,produce_events/200800611.json,,
+Translator,,,

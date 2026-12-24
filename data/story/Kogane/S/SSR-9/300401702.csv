@@ -14,14 +14,14 @@ members...... are going to show us their true abilities!"
 0000000000000,司会者,"えー、今から皆さんにはですね、
 そちらのネットの張られたコーナーに入っていただき……","Now, if you'll all go ahead and follow me 
 to the corner with the net spread over it......"
-0000000000000,司会者,子猫ちゃん達と戯れていただきます,"You may play with the kittens. "
+0000000000000,司会者,子猫ちゃん達と戯れていただきます,You may play with the kittens. 
 3004017020010,恋鐘,"ふぇ……
 ばり可愛か～～～！！","Fweh......
 They're so darn cute〜!!"
 0000000000000,司会者,"でしょう～？
 今日はなんと、こちらの猫と戯れ放題、もふり放題！","Aren't they just〜? Today, you can pet and 
 play with these cats to your heart's content!"
-3004017020020,結華,え～～っ最高じゃないですか！,"Huh〜 Isn't that just the best!? "
+3004017020020,結華,え～～っ最高じゃないですか！,Huh〜 Isn't that just the best!? 
 3004017020030,結華,"わっ、おもちゃもたくさん！
 あれも使っていいんですか？","Wow, there's so many toys!
 Can we use these, too?"
@@ -140,5 +140,5 @@ back in their cages!"
 うち、頑張るけん……！","Sakuya, Yuika......
 I'll do my best......!"
 3004017020330,恋鐘,ふたりも頑張って～～！！,"So y'all do your best, too〜!!"
-info,produce_events/300401702.json,
-Translator,laynie,
+info,produce_events/300401702.json,,
+Translator,laynie,,

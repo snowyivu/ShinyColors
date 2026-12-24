@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,お疲れ！　甘奈、優勝本当におめでとう！,"Hey, Amana! Big congrats on your win!"
 6014001090030,甘奈,……あのね、プロデューサーさん,"......Producer-san, you know..."
 0000000000000,プロデューサー,ん？　どうしたんだ？,Hm? What's the matter?
@@ -117,5 +117,5 @@ out for us all this time, haven't you?"
 ちょっと照れちゃうけど……","It's a little embarrassing to say this out loud, but..."
 6014001090220,甘奈,"これからも、甘奈たちのこと
 ……よろしくお願いします",Please continue to take good care of us.
-info,produce_events/601400109.json,
-Translator,Pluie,
+info,produce_events/601400109.json,,
+Translator,Pluie,,

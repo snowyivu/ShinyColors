@@ -19,7 +19,7 @@ Producer-san!"
 2017005110080,あさひ,"けど、まだスリルが足りないっすね！
 プロデューサーさん！","But, let's make this even more excitin'!
 Hey, Producer-san!"
-0000000000000,プロデューサー,おう、もっと急な角度にするか？,"Should I make my arm a steeper angle? "
+0000000000000,プロデューサー,おう、もっと急な角度にするか？,Should I make my arm a steeper angle? 
 2017005110090,あさひ,はいっす！,Yeah!
 2017005110100,あさひ,ひゅーーーー！　すごいスピードっす～～～！,Wheeeeee! I'm goin' sooo fast!
 2017005110110,あさひ,しゅたっ！,Back on the ground!
@@ -68,5 +68,5 @@ Producer-san! "
 2017005110280,あさひ,"プロデューサーさん！
 今日もたーっくさん、付き合ってもらうっすよ！","I'll make sure to hang out with ya looots today too,
 Producer-san!  "
-info,produce_events/201700511.json,
-Translator,,
+info,produce_events/201700511.json,,
+Translator,,,

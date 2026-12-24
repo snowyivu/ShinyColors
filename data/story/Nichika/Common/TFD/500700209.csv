@@ -80,7 +80,7 @@ results either."
 0000000000000,プロデューサー,"……は、はい
 それは…………その","...Y-Yes.
 I, um... well..."
-5007002090170,社長,成果とはなんだ,"And what do results mean in this context? "
+5007002090170,社長,成果とはなんだ,And what do results mean in this context? 
 0000000000000,プロデューサー,"──────
 なんなんだろうな、成果って","──────
 What is it that I meant, by results?"
@@ -111,5 +111,5 @@ I could even make it to the moon."
 5007002090250,ルカ,"──────
 パ、ダ、ダ──────────","──────
 Pa, da, da──────────"
-info,produce_events/500700209.json,
-Translator,Belvera,
+info,produce_events/500700209.json,,
+Translator,Belvera,,

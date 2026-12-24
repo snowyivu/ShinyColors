@@ -18,7 +18,7 @@ preparations."
 4001014030040,あさひ,"！
 もうひとり追加っすか！","Oh!
 Another member?"
-0000000000000,プロデューサー,そうだぞ,"Indeed. "
+0000000000000,プロデューサー,そうだぞ,Indeed. 
 0000000000000,プロデューサー,"あさひと、冬優子と、新しく入ってくる子の３人で、
 トップアイドルを目指してほしいんだ","Asahi, Fuyuko, I'd like you and the third member joining soon to aim to become top idols."
 4001014030050,冬優子,もうひとり……,One more person...
@@ -190,8 +190,8 @@ We now have all the members of this unit here."
 talk about your activities from now on."
 0000000000000,プロデューサー,実は、ミニライブをやることが決まっているんだ,"The truth is, a mini-live has been scheduled for you."
 4001014030711,一同,！,Oh!
-0000000000000,プロデューサー,"ショップと連携してのイベントでな
-みんなのCDもお店で推してもらえることになっている","It'll be in collaboration with a music shop.
+0000000000000,プロデューサー,"I'm sure... she receives a lot all the time. 
+Even if someone like me sends one, it's just...","It'll be in collaboration with a music shop.
 They'll be promoting your CDs in-store too."
 0000000000000,プロデューサー,"協力していいイベントにしような
 ──ストレイライトのみんな！","Let's cooperate and make it a great event,
@@ -211,5 +211,5 @@ That's our Producer...!"
 0000000000000,プロデューサー,ああ、期待してるぞ,"Yeah, I'm looking forward to it."
 4001014030770,愛依,──って、言ったのに……！,"──I said all that, but...!"
 4001014030780,愛依,お客さん、全然いないんですけど～～～～！？！？,"There's like, no one here!?!?!?"
-info,game_event_communications/400101403.json,
-Translator,,
+info,game_event_communications/400101403.json,,
+Translator,,,

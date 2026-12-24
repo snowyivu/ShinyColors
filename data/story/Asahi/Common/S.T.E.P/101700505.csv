@@ -18,15 +18,15 @@ done something like this... "
 0000000000000,先生,"でも、芹沢さんにとっては
 多分、いいことなんじゃないかと思います","I think this will likely be a 
 good opportunity for Serizawa-san."
-0000000000000,プロデューサー,…………,"...... "
+0000000000000,プロデューサー,…………,...... 
 0000000000000,先生,"……芹沢さんいないですね、すみません
 居残りするって言ってたんですが","... I'm sorry, but she isn't here.
 She told me she'd be staying back, but... "
 0000000000000,プロデューサー,"ああ、大丈夫です
 また連絡してみます","Ah, don't worry about it.
 I'll try contacting her again."
-0000000000000,プロデューサー,…………,"...... "
-1017005050010,あさひ,うーん……,"Hmmm... "
+0000000000000,プロデューサー,…………,...... 
+1017005050010,あさひ,うーん……,Hmmm... 
 0000000000000,プロデューサー,"……こんにちは
 やっぱりここだったんだな","... Hello there.
 I guessed you would be here."
@@ -94,7 +94,7 @@ here."
 But why did you even do something like that?"
 1017005050140,あさひ,……遠くの方、見たかったっすよ,... I wanted to see places further away.
 1017005050150,あさひ,でもフェンスが邪魔だったっす,But this fence was in the way.
-0000000000000,プロデューサー,そうか…………,"I see... "
+0000000000000,プロデューサー,そうか…………,I see... 
 0000000000000,プロデューサー,"…………
 見るのもいいけどさ、行った方が楽しいよ","...... 
 Looking from afar is nice, but it's even more fun to 
@@ -144,5 +144,5 @@ You remembered that."
 1017005050220,あさひ,一緒にやってみるっす,Let's do this together.
 0000000000000,プロデューサー,よろしくな、あさひ,"I'm counting on you, Asahi."
 1017005050230,あさひ,よろしくっす、プロデューサーさん,"Right back atcha, Producer-san."
-info,produce_events/101700505.json,
-Translator,Rinka,
+info,produce_events/101700505.json,,
+Translator,Rinka,,

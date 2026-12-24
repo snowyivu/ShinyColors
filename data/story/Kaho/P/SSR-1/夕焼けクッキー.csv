@@ -23,7 +23,7 @@ Is there something you wanted with me? "
 2009004040050,果穂,"はいっ……じゃーん！
 これを早く渡したかったんです！","Yep! Ta-da!
 I wanted to hand you this as fast as I could!"
-0000000000000,プロデューサー,ん？　その包みは……？,"Hm? A package? "
+0000000000000,プロデューサー,ん？　その包みは……？,Hm? A package? 
 2009004040060,果穂,学校で作ったクッキーですっ,It's cookies I made at school.
 2009004040070,果穂,"これ……
 プロデューサーさん、食べてくださいっ！","Here...
@@ -43,9 +43,9 @@ Open it up, please. "
 0000000000000,プロデューサー,"ああ……お、色んな形があるんだな
 いただきます","Ah, the cookies are all in different shapes. 
 Thank you for the meal. "
-2009004040100,果穂,はいっ！　めしあがれ、です！,"Yep! Bon appetite! "
+2009004040100,果穂,はいっ！　めしあがれ、です！,Yep! Bon appetite! 
 0000000000000,プロデューサー,ん……,Hm...
-2009004040110,果穂,どうですか……？,"How is it? "
+2009004040110,果穂,どうですか……？,How is it? 
 select,,美味いな！,It's delicious!
 select,,上手に焼けたな,"They were baked
 really well. "
@@ -76,7 +76,7 @@ someone."
 ──そう思ったんです！","So I thought the special someone I wanted to give 
 these cookies to would be you, Producer-san!"
 0000000000000,プロデューサー,"果穂……
-そんなこと考えてくれたのか","Kaho... You were really thinking about me? "
+そんなこと考えてくれたのか",Kaho... You were really thinking about me? 
 2009004040180,果穂,"はいっ。プロデューサーさんのおかげで
 あたしは色んなアイドルのお仕事ができて……","Yeah! It's thanks to you that I'm able to do 
 all these kinds of idol jobs!"
@@ -98,7 +98,7 @@ Hehe, I'm so relieved!"
 2009004040210,果穂,"はいっ……
 はむっ……あれ？","Sure!
 *munch* Huh...?"
-0000000000000,プロデューサー,どうかしたのか？,"What's the matter? "
+0000000000000,プロデューサー,どうかしたのか？,What's the matter? 
 2009004040220,果穂,"学校で焼きたてを味見したんですけど……
 なんだか……ちょっとちがう感じがします","At school, they tasted freshly made...
 But for some reason, they taste different now..."
@@ -110,7 +110,7 @@ when it was made fresh than it is now."
 甘さだけじゃなくて、歯応えもあってうまいぞ","Yeah. When the cookies cooled down, they got more 
 crisp, so not only are they sweet but also chewy."
 2009004040240,果穂,"はい！
-それなら良かったですっ！","Yeah! That's really good! "
+それなら良かったですっ！",Yeah! That's really good! 
 2009004040250,果穂,"でも、学校で食べた焼きたてでほくほくなクッキーも
 スゴく美味しかったんです！","Though the freshly baked cookies I ate at school 
 were really delicious!"
@@ -154,5 +154,5 @@ always use the office's kitchen."
 2009004040340,果穂,"わあっ……ありがとうございます！
 じゃあ事務所で一緒に作りましょう！　約束ですっ","Wah... Thank you so very much! Then let's make some 
 in the office kitchen! It's a promise!"
-info,produce_events/200900404.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900404.json,,
+Translator,W0ps (edited by meri),,

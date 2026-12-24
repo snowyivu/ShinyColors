@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,"A pumpkin pie scent, huh──"
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(I took the free sample without really thinking...
+Man, that’s an unusual scent... Maybe it’s seasonal...?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Well, since I’ve got it,
+I might as well give it a try...!"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"The next thing I knew, I was in an unfamiliar room."
+0000000000000,off,"目の前には異世界のにちか
+──どうやらまた迷い込んでしまったらしい","Right in front of me was Nichika from that other world.
+──It seemed I’d wandered back there again."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","I tried the only door, but it was locked.
+I’d need a code to get out."
+0000000000000,off,"『番号知りたかったら、私と勝負してください』と
+にちかは言った────","“If you want the code, you’ll have to take me on,”
+Nichika said────"
+4902200700010,にちか,"じゃあ、とっとと始めます？
+私もそんなに時間ないので","So, can we get on with it?
+I don’t have all day either."
+4902200700020,にちか,"──不安そうな顔してますけど……大丈夫ですよ
+要は私に勝てばいいんですから","──You look worried... It’ll be fine.
+All you have to do is beat me."
+0000000000000,プロデューサー,それは……そうだが──,"Well... that’s true, but──"
+4902200700030,にちか,"あー、もう……
+いい加減、始めていいです？","Ahh, come on...
+Can we start already?"
+4902200700040,にちか,"私今、めちゃくちゃ……
+お腹すいてるので","I’m really, really...
+hungry right now."
+info,special_communications/490220070.json,,
+Translator,eDen,,

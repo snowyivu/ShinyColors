@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,智代子、お疲れ様,"Chiyoko, good job."
 6010001090010,智代子,あ！　プロデューサーさん！,Ah! Producer-san!
 0000000000000,プロデューサー,はは、嬉しそうだな,"Haha, you seem happy."
@@ -111,5 +111,5 @@ and more!"
 6010001090220,智代子,"これからも、ずーっとよろしくお願いしますね
 プロデューサーさん！","I'm looking forward to working together with you for
 a looong time, Producer-san!"
-info,produce_events/601000109.json,
-Translator,,
+info,produce_events/601000109.json,,
+Translator,,,

@@ -60,7 +60,7 @@ Let's begin on warming up, then."
 0000000000000,プロデューサー,"そう！　ふたりの後ろについてくれるんだ
 次のフェスで！","That's right! They'll be dancing behind you at your
 music festival performance!"
-4001038030210,美琴,それじゃ、基礎のセットから,"How about we start with some foundation routines. "
+4001038030210,美琴,それじゃ、基礎のセットから,How about we start with some foundation routines. 
 4001038030220,美琴,１、２、３、４────,"1, 2, 3, 4────"
 0000000000000,ダンサーたち,１、２、３、４────,"1, 2, 3, 4────"
 4001038030230,にちか,……っ,......Nh.
@@ -238,14 +238,13 @@ too advanced."
 The only ones that are high level────"
 4001038030720,にちか,美琴さんと、ダンサーさんのレベル…………！,Are Mikoto-san and the dancers...!
 4001038030730,にちか,"……
-やばい……","...This is getting bad...
-"
+やばい……","...This is getting bad..."
 4001038030740,美琴,"……今日は歌もダンスもないし
 この時間に準備できるものがないから","...Since we won't be singing or dancing today, it's not
 like this time can be used to prepare for anything."
 4001038030750,にちか,"やばい……
-……","This is getting really bad... "
+……",This is getting really bad... 
 4001038030760,にちか,いいかげん終わるから……,It's going to be over before I know it...
 0000000000000,にちか,こんな……ラッキーな時間,This phase where I can still get by... with sheer luck.
-info,game_event_communications/400103803.json,
-Translator,Belvera,
+info,game_event_communications/400103803.json,,
+Translator,Belvera,,

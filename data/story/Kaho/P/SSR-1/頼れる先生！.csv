@@ -5,7 +5,7 @@ id,name,text,trans
 お疲れさまですっ！","Ah, Producer! Thank you for your hard work!"
 0000000000000,プロデューサー,"……ん？
 何してるんだ？",Hm? What are you doing?
-2009004010020,果穂,宿題、やってましたっ,"I'm doing my homework. "
+2009004010020,果穂,宿題、やってましたっ,I'm doing my homework. 
 0000000000000,プロデューサー,"宿題、か……
 なんだか懐かしい響きだな","Homework, huh? 
 That sounds so nostalgic..."
@@ -48,7 +48,7 @@ So that's what it's supposed to look like."
 2009004010120,果穂,解けましたー！,I solved it!
 0000000000000,プロデューサー,おお、やったな！,"Ah, you did it!"
 2009004010130,果穂,"ありがとうございます！
-プロデューサーさんのおかげですっ","Thank you! I did it thanks to your help! "
+プロデューサーさんのおかげですっ",Thank you! I did it thanks to your help! 
 2009004010140,果穂,"スゴくわかりやすくって……
 プロデューサーさん、なんだか先生みたいでしたっ","That was pretty easy and awesome to understand!
 Producer, you're almost like a teacher!"
@@ -101,7 +101,7 @@ A hero doesn't give up that fast!"
 テストの時は、ひとりで頑張らないといけないし","Solving a problem by thinking over it just by yourself
 is the first thing that you get used to, because
 during tests, you need to do your best alone."
-2009004010240,果穂,はいっ。まずは自分で、頑張ってみます！,"Yeah. The first thing I have to do is trying the best I can! "
+2009004010240,果穂,はいっ。まずは自分で、頑張ってみます！,Yeah. The first thing I have to do is trying the best I can! 
 0000000000000,プロデューサー,その意気だ！,That's the spirit!
 0000000000000,プロデューサー,"でも、本当にわからないことがあったら……
 すぐ声をかけてくれ。手助けするよ","But if you really don't understand a problem,
@@ -121,5 +121,5 @@ That's so cool! I will do my best to study even more
 now!"
 0000000000000,プロデューサー,ああ、一緒に頑張ろうな,"Ah, let's do our best together."
 2009004010290,果穂,はいっ……！,Yep...!
-info,produce_events/200900401.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900401.json,,
+Translator,W0ps (edited by meri),,

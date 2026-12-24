@@ -17,7 +17,7 @@ with no mercy!"
 4001018070100,真乃,"こ、『交渉チケット』を、
 使い……ますっ……","T-The ""Bargaining Chip""...
 I'm using it now...!"
-4001018070110,めぐる,っ、交渉チケット……って……？,"B-Bargaining chip...? What...? "
+4001018070110,めぐる,っ、交渉チケット……って……？,B-Bargaining chip...? What...? 
 4001018070120,真乃,……はぁ、はぁ……,"...Haa, haa..."
 4001018070130,真乃,ごめんね、めぐるちゃん……,"I'm so sorry, Meguru-chan..."
 4001018070140,真乃,"──『宝物』を渡すので、
@@ -129,5 +129,5 @@ someone, reach your hand out, okay?"
 心の中でいつもいつも……大声で！","I'm cheering for you all.
 Always, in my heart...as loud as I can!"
 4001018070650,めぐる,『We can go now!』,"""We can go now!"""
-info,game_event_communications/400101807.json,
-Translator,Rinka,
+info,game_event_communications/400101807.json,,
+Translator,Rinka,,

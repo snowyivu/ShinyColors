@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,──はい、来月の第４週ですね,"──Yes, the fourth week of next month is fine."
 0000000000000,プロデューサー,鈴木のスケジュール、押さえておきましたので,I've already taken care of her schedule.
 0000000000000,プロデューサー,"いえいえ、ありがとうございます
@@ -133,5 +133,5 @@ to an even bigger stage."
 6027001090200,羽那,うん,Yeah.
 6027001090210,羽那,……ふふっ、楽しみだね？,"....... Fufu, looking forward to it?"
 0000000000000,プロデューサー,……ああ,...... Yeah.
-info,produce_events/602700109.json,
-Translator,Burbur,
+info,produce_events/602700109.json,,
+Translator,Burbur,,

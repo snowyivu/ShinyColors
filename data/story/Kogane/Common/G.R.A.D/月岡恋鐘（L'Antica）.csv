@@ -33,7 +33,7 @@ that I'm able to keep workin' hard now."
 0000000000000,プロデューサー,"そうだな、色々な経験が
 恋鐘を成長させていくんだろう","That's right. Having all those experiences 
 is what allows you to grow. "
-0000000000000,プロデューサー,……今までも、これからも,"......Both then and now. "
+0000000000000,プロデューサー,……今までも、これからも,......Both then and now. 
 1004003090110,恋鐘,んふふ～、うん！,Mhehe〜 Yeah!
 1004003090120,恋鐘,"──ねぇ、プロデューサー
 うちにオーディションしてみてくれん？","──Hey, Producer. Could you give me an audition?"
@@ -62,7 +62,7 @@ But──"
 1004003090180,恋鐘,"うちは絶対、２８３プロダクションで
 アンティーカになりたか！","I absolutely wanna be a part of L'Antica 
 at 283 Production!"
-0000000000000,プロデューサー,……恋鐘,"......Kogane. "
+0000000000000,プロデューサー,……恋鐘,......Kogane. 
 1004003090190,恋鐘,"そいで、うちのプロデューサーは、
 絶対……、プロデューサーがよか",N' the only producer that I want...... is you.
 1004003090200,恋鐘,"……うち、ほんとにたくさん
@@ -78,5 +78,5 @@ Alright, I've made my decision!"
 0000000000000,プロデューサー,"これからも、ずっと
 よろしくな、恋鐘","Let's keep working together forever, Kogane. "
 1004003090230,恋鐘,──うん！,──Alright!
-info,produce_events/100400309.json,
-Translator,laynie,
+info,produce_events/100400309.json,,
+Translator,laynie,,

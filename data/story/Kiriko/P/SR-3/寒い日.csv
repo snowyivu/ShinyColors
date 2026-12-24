@@ -67,13 +67,12 @@ Warm room... Hmm? "
 2008006010140,霧子,ふふふふ……！,Fufufufu...!
 0000000000000,プロデューサー,"あったかーいへ…………
 ……ん？","Waaarm roo...
-...Hmm?
-"
+...Hmm?"
 2008006010150,霧子,……うふふふ…………,Ufufufu...
 2008006010160,霧子,"ふふふふ……！
 ……あははは…………","Fufufu...!
 Ahahaha..."
-2008006010170,霧子,…………すみません……！,"I am so sorry about that. "
+2008006010170,霧子,…………すみません……！,I am so sorry about that. 
 0000000000000,プロデューサー,"いや……ははっ
 なんか……正しいのがわからなくなってきた。ははは！","Nah. Hahaha,
 It feels like I don't know what's right anymore. Hahaha!"
@@ -161,5 +160,5 @@ no good... Producer."
 2008006010390,霧子,"『つめたくな～い』……
 ふふふ……ふふふふ…………！","""Not cooold""
 Fufufu... Fufufufu..."
-info,produce_events/200800601.json,
-Translator,,
+info,produce_events/200800601.json,,
+Translator,,,

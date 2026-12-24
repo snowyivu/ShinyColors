@@ -3,8 +3,7 @@ id,name,text,trans
 3020008030020,透,あー,Ahh...
 3020008030030,透,入ってるわ、チョコレート,There's chocolate in it.
 3020008030040,円香,なんで靴箱に入れるのか、本当に謎,"Why people choose to put them in shoe lockers 
-still remains a mystery to me.
-"
+still remains a mystery to me."
 3020008030050,透,んー,Mn.
 3020008030060,円香,……メッセージカード。落ちた,...You dropped the message card.
 3020008030070,透,"あー
@@ -140,5 +139,5 @@ I'll include my name too...!"
 3020008030620,透,ちゃんと、一網打尽にしないとだから,"I'd have to settle all of these,
 ichimoudajin, after all."
 3020008030630,透,名簿で,With this name list.
-info,produce_events/302000803.json,
-Translator,OrangeKabocha,
+info,produce_events/302000803.json,,
+Translator,OrangeKabocha,,

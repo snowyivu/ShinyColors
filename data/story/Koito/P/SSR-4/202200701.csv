@@ -125,7 +125,7 @@ Koito. "
 わ、わたしでいいんですか……？","...!
 Y-You're choosing me...?"
 0000000000000,プロデューサー,"ああ、予定がわかってから伝えようと思っていたんだけど
-……このスケジュールなら、大丈夫そうだ","That's right. I planned on telling you after I found out 
+……このスケジュールなら、大丈夫そうだ","That's right! I planned on telling you after finding out
 your schedule. Having seen it now, it'd work out just
 fine. "
 0000000000000,プロデューサー,"どうだ？
@@ -160,7 +160,7 @@ I'd like to try it...!"
 0000000000000,プロデューサー,"はは、うん
 わかった","Alright,
 understood."
-0000000000000,プロデューサー,資料、プリントしてくるよ,"I'll get to preparing the materials. "
+0000000000000,プロデューサー,資料、プリントしてくるよ,I'll get to preparing the materials. 
 2022007010360,小糸,はい……！,Okay...!
-info,produce_events/202200701.json,
-Translator,pyon,
+info,produce_events/202200701.json,,
+Translator,pyon,,

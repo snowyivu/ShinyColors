@@ -1,7 +1,7 @@
 id,name,text,trans
 2007008030010,結華,──臆病、ビビり、意気地なし,"Coward, weakling, pushover."
 2007008030020,結華,……普段はうるさいくらいしゃべるくせして,...Most of the time I never know when to shut up.
-2007008030030,結華,こんな時ばっかり、だんまりなんだから,"But at times I like these I can't bring myself to say anything at all. "
+2007008030030,結華,こんな時ばっかり、だんまりなんだから,But at times I like these I can't bring myself to say anything at all. 
 2007008030040,結華,お疲れ様でした──,I'm going.
 0000000000000,プロデューサー,"ゆい、──すまん
 ちょっといいか？","Yui── Sorry.
@@ -29,8 +29,7 @@ I thought I was filling that role."
 2007008030140,結華,はー…………,Haaah...
 2007008030150,結華,わかんないよ、勘弁して……,"I don't know any more, what do I do..."
 2007008030160,結華,…………,...
-0000000000000,プロデューサー,──……おーい……！,"...Heeeey...!
-"
+0000000000000,プロデューサー,──……おーい……！,"...Heeeey...!"
 2007008030170,結華,！,!
 2007008030180,結華,なんで──……,Why...
 0000000000000,プロデューサー,"──よかった、見つかった
@@ -64,8 +63,7 @@ Because I'm your producer."
 会って話を聞かなきゃだろ？","If an idol I'm looking after is worried about something, shouldn't I be there to hear them out?"
 0000000000000,プロデューサー,そのために必要なことはなんだってやるさ,I'll go to the ends of the earth to fulfill my duty.
 0000000000000,プロデューサー,"──……とまぁかっこつけて言ってみたけど、
-普通のことだな","...Well I was trying to talk myself up a little but what I mean is, this is just what I do.
-"
+普通のことだな","...Well I was trying to talk myself up a little but what I mean is, this is just what I do."
 2007008030260,結華,……──,...
 2007008030270,結華,"──あはっ、そっか
 プロデューサーなら、普通のことか","──Aha, you're right.
@@ -85,8 +83,7 @@ It's nothing, but!"
 2007008030310,結華,──そっか,So that's it.
 2007008030320,結華,"……ありがとう、お待たせ
 もう大丈夫",...Thanks for being patient. I'm fine now.
-2007008030330,結華,三峰結華、通常営業に戻ります！,"Yuika Mitsumine is back in business!
-"
+2007008030330,結華,三峰結華、通常営業に戻ります！,"Yuika Mitsumine is back in business!"
 0000000000000,プロデューサー,そ、そうか……！,You mean...!
 select,,それじゃあ……『結華』,"Well then...
 ""Yuika."""
@@ -126,5 +123,5 @@ It'd be a drag if something happened and I got sick."
 ...Well, I get how you could get that impression."
 2007008030470,結華,──何はともあれ、ご心配には及びませんよー,"Regardless, there's nothing to be concerned about."
 2007008030480,結華,さっきも言ったけど、もう大丈夫、だからさ,"Like I said before, everything's fine now."
-info,produce_events/200700803.json,
-Translator,"Enzo and Mondo, Minor edits by Belvera",
+info,produce_events/200700803.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,

@@ -2,7 +2,7 @@ id,name,text,trans
 2004018020010,恋鐘,"んふふ～
 こん海の匂い、久しぶりやね～……","Mhehe〜 
 It's been a long time since I've smelled this sea〜......"
-2004018020020,恋鐘,…………帰ってきたとね,"...............I'm back home. "
+2004018020020,恋鐘,…………帰ってきたとね,...............I'm back home. 
 0000000000000,プロデューサー,おーい、こが──,"Hey, Koga──"
 0000000000000,プロデューサー,"…………そうだよな
 久しぶりに帰ってきたんだもんな","............Oh, yeah. 
@@ -66,8 +66,8 @@ I just wanna try drinkin' with you. "
 2004018020130,恋鐘,…………お父ちゃん,"............Hey, Pa?"
 0000000000000,恋鐘の父,……なんね,......Hm?
 2004018020140,恋鐘,うちね……うち,Y'know...... I......
-2004018020150,恋鐘,ばりすごかアイドルになったと,"I've become an amazin' idol. "
-0000000000000,恋鐘の父,……知っとる,"......I know. "
+2004018020150,恋鐘,ばりすごかアイドルになったと,I've become an amazin' idol. 
+0000000000000,恋鐘の父,……知っとる,......I know. 
 0000000000000,恋鐘の父,ようやった、恋鐘,"You did good, Kogane. "
 2004018020160,恋鐘,…………うん,............Yeah!
 2004018020170,恋鐘,…………,............
@@ -94,7 +94,7 @@ to such an incredible dinner. "
 0000000000000,プロデューサー,では、私もこの辺りで失礼します,"Well then, I'll go ahead and excuse myself. "
 0000000000000,恋鐘の父,プロデューサーさん,Producer-san.
 0000000000000,恋鐘の父,恋鐘のこと、これからもよろしくお願いするばい,Please keep takin' care of Kogane from now on.
-0000000000000,プロデューサー,もちろんです,"Of course. "
+0000000000000,プロデューサー,もちろんです,Of course. 
 2004018020180,恋鐘,お、おはよう、プロデューサー,"G- G'mornin', Producer. "
 0000000000000,プロデューサー,"おはよう、恋鐘
 その様子だと、二日酔いとかはなさそうだな","Good morning, Kogane. 
@@ -112,5 +112,5 @@ And──"
 2004018020210,恋鐘,"今度また、帰ってくるって約束したばい！
 やけん、ばりばり仕事せんば～！","I promised to come back again soon! 
 So I've gotta work real hard〜!"
-info,produce_events/200401802.json,
-Translator,laynie,
+info,produce_events/200401802.json,,
+Translator,laynie,,

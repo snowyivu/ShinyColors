@@ -24,7 +24,7 @@ You really need to watch out."
 4001033050090,冬優子,"……これは『よく似た別人だろう』ってネタ扱いで
 終わってるけど。あんたでしょ？","... It was shrugged off as ""some lookalike stranger"", 
 so it didn't go anywhere, but that's you right?"
-4001033050100,愛依,うっわ……ごめん……,"Aargh... Sorry... "
+4001033050100,愛依,うっわ……ごめん……,Aargh... Sorry... 
 4001033050110,冬優子,ちゃんと上手いことやんなさいよねー,"Watch yourself properly, alright."
 4001033050120,冬優子,せっかくプロデューサーも許してくれたんだから,"Since Producer's already approved of the plan, too."
 4001033050130,愛依,…………うん,... Okay.
@@ -39,7 +39,7 @@ I just got the draft version for the game MV... "
 0000000000000,プロデューサー,"向こうが手配したダンサーで
 モーションキャプチャしてみたデモだそうで──","They say it's a demo using motion capture
 on the dancers they've hired..."
-4001033050170,愛依,はー……,"Hahhh... "
+4001033050170,愛依,はー……,Hahhh... 
 0000000000000,司会者,"なんと！　ストレイライトのみなさん、
 ご本人の登場でした～！　では、改めてご挨拶を……！","What a surprise! The real members of Straylight
 are here, in the flesh! Well then, please kindly
@@ -58,7 +58,7 @@ Another impostor maybe...?"
 But toooo bad～! This is the real me～!"
 0000000000000,司会者,えっ、え～～～～！？,"Eh, ehhhh～～～～!"
 4001033050220,愛依,……アハハ,... Ahaha.
-4001033050230,愛依,ヤバ……想像だけで緊張してきた……,"Whoa... I'm getting nervous just thinking about it... "
+4001033050230,愛依,ヤバ……想像だけで緊張してきた……,Whoa... I'm getting nervous just thinking about it... 
 4001033050240,あさひ,愛依ちゃん、水っす！,"Mei-chan, here's your water!"
 4001033050250,愛依,"お、サンキュ～
 ……どしたん？","Oh, thank you～
@@ -106,7 +106,7 @@ Maybe this cover might even beat the original...!?"
 they're aiming for laughs with their impersonations."
 4001033050380,冬優子,オリジナルを上回るクオリティで勝負するに決まってる,"They'll definitely bring out a high quality performance
 that goes above and beyond the original."
-4001033050390,冬優子,だったら……,"Then that means... "
+4001033050390,冬優子,だったら……,Then that means... 
 4001033050400,冬優子,ふゆたちはそれをさらに上回る──！,We just have to go above and beyond that──!
 4001033050410,あさひ,おお～,Oooh～
 4001033050420,冬優子,……何感心してんのよ,... What are you getting impressed for?
@@ -152,7 +152,7 @@ thought of such a thing as a mold to fit into."
 その結果、ストレイライトが後回しになることも覚悟してる","So I wouldn't be surprised if her interest was 
 suddenly drawn elsewhere. And I'm prepared for her 
 to put Straylight second because of that."
-0000000000000,プロデューサー,さすがにそこまでは……,"I don't think you need to go that far... "
+0000000000000,プロデューサー,さすがにそこまでは……,I don't think you need to go that far... 
 4001033050540,冬優子,今は言わないと思うけど,"I won't say it now, though."
 4001033050550,冬優子,"さっき話した愛依の件もあるし……
 いろいろ今まで通りってわけにはいかないのよ","And there's that thing with Mei I mentioned earlier...
@@ -204,7 +204,7 @@ so Mei's helping to wipe down her whole body."
 急がなくていいからな","I-I see... I'll wait here then.
 No need to rush, alright."
 4001033050610,冬優子,ん,Mhmm.
-0000000000000,プロデューサー,…………,"...... "
+0000000000000,プロデューサー,…………,...... 
 4001033050660,冬優子,それに、あのふたりがどう変わったって──,"Besides, no matter how those two change──"
 4001033050670,冬優子,"完璧なストレイライトを目指し続ける限り、
 このユニットはなくならない","As long as we keep aiming to be the perfect 
@@ -220,5 +220,5 @@ Fuyuko, are you still by the door?"
 プロデューサーにあるまじき発言じゃない？","... What're you saying?
 Not very proper for a producer, don't you think?"
 4001033050710,冬優子,いっけないんだー,... You little rascal.
-info,game_event_communications/400103305.json,
-Translator,Rinka,
+info,game_event_communications/400103305.json,,
+Translator,Rinka,,

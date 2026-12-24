@@ -30,24 +30,20 @@ id,name,text,trans
 0000000000000,プロデューサー,……それは確かに,...You've got a point.
 0000000000000,プロデューサー,……,...
 0000000000000,プロデューサー,……なんか、結華じゃないみたいだな,...It's almost like you're not Yuika.
-2007008010150,結華,え──,"Huh?
-"
+2007008010150,結華,え──,"Huh?"
 2007008010160,結華,きっと何気ない一言のはず,It wasn't anything more than a passing remark.
 2007008010170,結華,けれど、私の心臓は思いの外跳ねた,But out of nowhere my heart skipped a beat.
 0000000000000,プロデューサー,こうしてると、いつもと違って見えるよ,"When you're like that, I see you in a different light."
 2007008010180,結華,──……！,...!
-2007008010190,結華,……何気ない一言のはず、なのに,"...Even though it was just a passing remark.
-"
+2007008010190,結華,……何気ない一言のはず、なのに,"...Even though it was just a passing remark."
 2007008010200,結華,その時確かに……怖いと思った,In that moment... I really did feel scared.
 2007008010210,結華,──私が、私に見えないのなら,If you don't see me as me──
 0000000000000,プロデューサー,"──ほら、今日はメガネもかけてないし、
 髪も下ろしてるだろ？","You know, you aren't wearing glasses, you've got your hair down."
 0000000000000,プロデューサー,"そうやって、その日の格好で雰囲気が変わるのは
 結華の強みだよなぁ",The way you can change your whole vibe with the day's clothes is really your strong suit.
-2007008010220,結華,……,"...
-"
-0000000000000,プロデューサー,って……結華？,"Hey... Yuika?
-"
+2007008010220,結華,……,"..."
+0000000000000,プロデューサー,って……結華？,"Hey... Yuika?"
 2007008010230,結華,──えっ,──Eh?
 2007008010240,結華,"ご、ごめんＰたん
 景色！　見とれちゃってて！","S-sorry, P-tan. I got distracted! By the scenery!"
@@ -56,5 +52,5 @@ id,name,text,trans
 今、どんなふうに見えてるんだろう……？",──then how do you see the me standing next to you right now...?
 2007008010270,結華,──なんて,──Yeah right.
 2007008010280,結華,こんなこと、気付かなければよかったのに,I wish I'd never noticed anything.
-info,produce_events/200700801.json,
-Translator,"Enzo and Mondo, Minor edits by Belvera",
+info,produce_events/200700801.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,

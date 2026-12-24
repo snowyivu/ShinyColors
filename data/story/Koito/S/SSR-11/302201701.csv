@@ -50,7 +50,7 @@ almost like I'm floating...!"
 3022017010130,小糸,"で、でも
 すごく嬉しいです！","B-But, I'm so so happy!"
 3022017010140,小糸,ほんとの、本当に──……！,"Really, really happy──!"
-0000000000000,プロデューサー,……そっか、それならよかった,"...That's a relief. "
+0000000000000,プロデューサー,……そっか、それならよかった,...That's a relief. 
 0000000000000,プロデューサー,そうだ、実はケーキも用意したんだ,"Hold on, I also prepared a cake for you."
 0000000000000,プロデューサー,これなんだけど……,It's right here...
 3022017010150,小糸,"わ、大きいケーキ……！
@@ -93,5 +93,5 @@ I'd actually really like if we could share it."
 0000000000000,プロデューサー,"はは、なるほど
 それじゃあ、ご一緒させてもらおうかな","Ahaha, if you say so.
 I think I'll take you up on that offer then!"
-info,produce_events/302201701.json,
-Translator,pyon,
+info,produce_events/302201701.json,,
+Translator,pyon,,

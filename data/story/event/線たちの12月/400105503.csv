@@ -1,8 +1,8 @@
 id,name,text,trans
-4001055030010,透,……,"...... "
-4001055030020,咲耶,……,"...... "
-4001055030030,凛世,……,"...... "
-4001055030040,小糸,…………,"............ "
+4001055030010,透,……,...... 
+4001055030020,咲耶,……,...... 
+4001055030030,凛世,……,...... 
+4001055030040,小糸,…………,............ 
 4001055030050,透,────組……,────Teams...?
 0000000000000,プロデューサー,"そう
 組でもグループでも……相棒ってことでもいい","That's right.
@@ -10,9 +10,9 @@ You can call it teams or groups... or even partners."
 0000000000000,プロデューサー,"今後、火の用心の連絡は
 ふたりずつの組ごとで取ってもらいたいんだ","From now on, I'd like you to report on your
 activities for fire safety awareness in groups of two."
-4001055030051,一同,……,"...... "
+4001055030051,一同,……,...... 
 4001055030060,咲耶,私は問題ないけれど────,"I have no problem with that, but────"
-4001055030070,凛世,どのように……,"How will we... "
+4001055030070,凛世,どのように……,How will we... 
 4001055030080,透,……小糸ちゃんと？,... With Koito-chan?
 4001055030090,小糸,う、うん────,S-Sure────
 0000000000000,プロデューサー,"ああ、すまん
@@ -25,7 +25,7 @@ I've already decided on the teams."
 きちんと相手が出席できるようにしてほしい","I want you to confirm your schedules with each other, and make sure your partner will be able to attend."
 0000000000000,プロデューサー,"もちろん、事情で遅れたりとかもあると思う
 何かあった際は相方に連絡。相方は把握しててくれ","Of course, there are situations where you can't avoid being late. But if anything happens, let your partner know. Please keep an eye out for each other."
-4001055030111,一同,……,"...... "
+4001055030111,一同,……,...... 
 4001055030120,咲耶,────続きを引き受けようか,───Shall I take over from here?
 4001055030130,透,"……え？
 あー","... Eh?
@@ -62,7 +62,7 @@ convenience store. It was 143 yen. It was tough."""
 4001055030240,凛世,"はい……
 あの……領収書を……","Yes... 
 And... a receipt as well... "
-4001055030250,小糸,…………,"...... "
+4001055030250,小糸,…………,...... 
 4001055030260,透,"あー……
 『大変でした。』ってとこ？","Ahh...
 ""It was tough"", that part?"
@@ -95,18 +95,18 @@ This really is all we did today."
 Aye."
 4001055030370,咲耶,でも────,But────
 4001055030380,咲耶,──次は、もう少し書けることを増やすのはどうかな？,"──Next time, why don't we do a few more things that we can write about?"
-4001055030390,透,あー……,"Ahh... "
+4001055030390,透,あー……,Ahh... 
 4001055030400,透,うす,Aye.
-4001055030410,凛世,……,"...... "
-4001055030420,小糸,…………,"...... "
+4001055030410,凛世,……,...... 
+4001055030420,小糸,…………,...... 
 4001055030430,凛世,"あの……
 それでは……これで…………","Umm... 
 Well... I shall take my leave... "
 4001055030440,小糸,"……！
 あ、ひゃ……","......!
 Ah, yeh... "
-4001055030450,小糸,はい……,"Yes... "
-4001055030460,小糸,……,"...... "
+4001055030450,小糸,はい……,Yes... 
+4001055030460,小糸,……,...... 
 4001055030470,小糸,"────あ……！
 き、今日の分の日誌は……いいのかな…………","────Ahh...!
 T-The journal for today... did we have to write one...?"
@@ -139,7 +139,7 @@ Good to see you...!"
 4001055030540,ルカ,……,......
 0000000000000,ルカ,────どこだってかまわねぇよ空いてんだろ……！,────I don't care where so just get an empty room...!
 4001055030560,ルカ,お疲れ,Good work.
-4001055030570,灯織,……,"...... "
+4001055030570,灯織,……,...... 
 0000000000000,廊下で練習する練習生,────はぁ……！　ルカ様かっこいい……！！,────Haaa...! Luca-sama is so cool...!
 0000000000000,駆け出しダンサー,"こらー
 こっちももうちょっと尊敬して","Heeey.
@@ -172,11 +172,11 @@ What to do... Rinze's group did not────"
 4001055030610,小糸,"…………
 だ、出さなきゃ、だめかな…………","...... 
 I-Is it bad, if we didn't submit it...?"
-4001055030620,透,え？　あー……,"Eh? Ahh... "
+4001055030620,透,え？　あー……,Eh? Ahh... 
 4001055030630,小糸,"…………！
 も、杜野さんからチェインだ…………","......!
 M-Morino-san sent me a CHAIN...!"
-4001055030640,灯織,──────っ……,"─────Ugh... "
+4001055030640,灯織,──────っ……,─────Ugh... 
 4001055030650,灯織,"────……
 上半身……","────...... 
 My upper body... "
@@ -223,7 +223,7 @@ we shall write for it?"""
 4001055030770,透,"やべー
 大人？　この人","No waaay.
 She an adult? This girl."
-4001055030780,小糸,も、杜野さんは１年生……じゃないかな……,"M-Morino-san is a first year... I think... "
+4001055030780,小糸,も、杜野さんは１年生……じゃないかな……,M-Morino-san is a first year... I think... 
 4001055030790,小糸,……ど、どうしよう…………,... W-What should I do...?
 4001055030800,透,"んー……
 レスするとか？","Hmm...
@@ -242,5 +242,5 @@ No waaay."
 4001055030840,小糸,"…………！
 ど、どうしよう透ちゃん…………","......!
 W-What do I do, Toru-chan...?"
-info,game_event_communications/400105503.json,
-Translator,"Rinka, Ruru",
+info,game_event_communications/400105503.json,,
+Translator,"Rinka, Ruru",,

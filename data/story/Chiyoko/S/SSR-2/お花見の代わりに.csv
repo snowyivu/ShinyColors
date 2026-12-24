@@ -1,7 +1,7 @@
 id,name,text,trans
 3010004040010,智代子,……ふう……よし、到着！,...Huff... Finally made it!
 3010004040020,樹里,"ったく……重箱、アタシが持つって言ったのに
-大変だったろ？","I told you that I could have carried the box for you. Obviously it was going to be too heavy for you. "
+大変だったろ？",I told you that I could have carried the box for you. Obviously it was going to be too heavy for you. 
 3010004040030,智代子,"ううん、大丈夫！　みんなで作った桜餅だもん
 夏葉ちゃん風に言うなら……これも鍛錬？","No, I'm fine! After all, it's for the sakura mochi we made together. Natsuha-chan would say something like ""this is just part of training."""
 3010004040040,夏葉,"あら、いい心がけね
@@ -82,5 +82,5 @@ a sakura tree, right?"
 えっと、それでは改めまして、ご唱和ください！","T-Then let's wrap this up! Ummm, then without further ado, repeat after me!"
 3010004040510,智代子,──いただきます！,Let's dig in!
 3010004040511,一同,いただきます！,Let's dig in!
-info,produce_events/301000404.json,
-Translator,,
+info,produce_events/301000404.json,,
+Translator,,,

@@ -80,7 +80,7 @@ Wait, weren't you talking with someone earlier?"
 0000000000000,女子高生,そうそう、偶然ばったり会ったの,Yeah yeah! I happened to run into her.
 0000000000000,女子高生,昔の友達！,She's an old friend!
 0000000000000,女子高生,中学の時のクラスメイトで……,"She was my classmate back in junior high, and..."
-0000000000000,プロデューサー,………………,"......... "
+0000000000000,プロデューサー,………………,......... 
 0000000000000,プロデューサー,今の声、めぐるにも聞こえただろうか,I wonder if Meguru heard that conversation.
 0000000000000,プロデューサー,"いや、気にしすぎか
 別に……普通の会話だ","No, I was just overthinking it.
@@ -98,7 +98,7 @@ that."
 ""We're going to let you exit the venue in order, so for
 now──"""
 0000000000000,プロデューサー,灯織,Hiori.
-4001060060120,灯織,………………,"......... "
+4001060060120,灯織,………………,......... 
 0000000000000,プロデューサー,……灯織？,...Hiori?
 4001060060130,灯織,"あ……
 すみません、なんですか？","Ah...
@@ -134,7 +134,7 @@ I think they have been changing..."
 0000000000000,プロデューサー,きっと、いろいろなことが,"Little by little, in a lot of places, I'm sure."
 4001060060180,灯織,──お泊り会、今回で何回目だっけ,"──How many sleepovers have we done including 
 this one?"
-4001060060190,真乃,……,"......... "
+4001060060190,真乃,……,......... 
 4001060060200,真乃,"……特別回とか突発回とか、
 そういうのも含めたら……えっと……","...If we include the special and sudden occassions, it's
 going to be... um..."
@@ -216,5 +216,5 @@ right?"
 4001060060400,真乃,うん……,Yeah...
 4001060060410,真乃,ずっとずっと当たり前で……,"Forever and ever, like it's a given......"
 4001060060420,真乃,いられますように──……,I hope it stays that way──......
-info,game_event_communications/400106006.json,
-Translator,bike,
+info,game_event_communications/400106006.json,,
+Translator,bike,,

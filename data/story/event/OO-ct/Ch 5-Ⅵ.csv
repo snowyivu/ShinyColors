@@ -45,7 +45,7 @@ attend to it, is it not?"
 4001038060140,社長,"……いや、
 興味深いドキュメンタリーが始まってな","...No, not at all.
 There's a fascinating documentary on."
-4001038060150,はづき,コマの……大会ですか……？,"One about a spinning top... tournament...? "
+4001038060150,はづき,コマの……大会ですか……？,One about a spinning top... tournament...? 
 0000000000000,現場スタッフ１,"はーい、では休憩でーす！
 20分後再開しますー","Alright, break time!
 We'll be back to it in 20 minutes! "
@@ -185,7 +185,7 @@ For reaching out to me..."
 0000000000000,ダンサー,"とんでもないです～
 頑張ってくださいね～！","Oh it was nothing, really～
 Do your best out there, okay～!"
-4001038060540,はづき,────勝ったのは工学部チーム,"────The engineering club team wins. "
+4001038060540,はづき,────勝ったのは工学部チーム,────The engineering club team wins. 
 4001038060550,社長,そうだ,That's right.
 4001038060560,社長,"圧倒的な差で彼らが勝利する
 想いや友情など、コマの強度には関係がない","The engineering club takes an overwhelming victory.
@@ -283,7 +283,7 @@ I mean, if she tried to spin while that high up..."
 4001038060780,にちか,"……ぜ、絶対やる
 絶対やる、美琴さんは────","...S-She's definitely gonna do it.
 Definitely, I know Mikoto-san would────"
-4001038060790,にちか,ステージのためなら,"If it was for the sake of the performance. "
+4001038060790,にちか,ステージのためなら,If it was for the sake of the performance. 
 4001038060800,にちか,あの、すみません、誰か────,"Um, pardon me, could someone────"
 4001038060810,にちか,────うわっ……！,────Uwaaah...!
 0000000000000,現場スタッフ１,"何ー？　気を付けてー！
@@ -350,5 +350,5 @@ Mikoto, could you grab her other arm────"
 4001038060980,社長,答えが出たためしはない,I have never been able to answer either way.
 4001038060990,にちか,だ、大丈夫です……！,I-I'm absolutely fine...!
 4001038061000,にちか,続けられます……リハーサル…………！,We can continue... with the rehearsal...!
-info,game_event_communications/400103806.json,
-Translator,Belvera,
+info,game_event_communications/400103806.json,,
+Translator,Belvera,,

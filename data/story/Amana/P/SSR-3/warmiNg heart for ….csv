@@ -1,0 +1,96 @@
+id,name,text,trans
+2014008040010,甘奈,ふぅ……,Phew...
+2014008040020,甘奈,（最近少し疲れてるかも……？）,(Maybe I've been getting a little tired lately...?)
+0000000000000,クラスメイト,ねぇねぇ甘奈～、ちょっとちょっと～♪,"Hey, hey, Amana～
+Can you come here for a sec～?"
+0000000000000,クラスメイト,さっき一緒だった男の人って誰～？,Who was that guy you were with earlier～?
+2014008040030,甘奈,あ、あの人はね──,"Oh, him? That was—"
+2014008040040,甘奈,プロデューサーさん！　おはよっ！,Producer! Good morning!
+0000000000000,プロデューサー,おはよう甘奈、いつもより元気だな！,"Morning, Amana. You seem even more energetic than
+usual!"
+2014008040050,甘奈,えへへ～☆,Ehehe～☆
+0000000000000,プロデューサー,けど、その様子だと必要なかったかな,"Seeing you in such a good mood...
+Maybe I didn't need to make any changes after all...
+"
+2014008040060,甘奈,え？　どうしたの……？,Huh? Changes with what...?
+0000000000000,プロデューサー,"最近、スケジュールがハードだったから
+夕方のレッスンメニュー、軽くしといたんだけど……","I thought that maybe your schedule's been pretty
+tough lately, so I lightened up this evening's
+lesson plan..."
+2014008040070,甘奈,……！,……！
+0000000000000,プロデューサー,やっぱり余計だったか……？,"Guess it was unnecessary, huh...?"
+2014008040080,甘奈,"ううん！　そんなことないよ！
+実は、いつもより身体が重いかもって思ってたし……！","No! Not at all! Actually, I was thinking I'm feeling
+a little bit sluggish today...!"
+0000000000000,プロデューサー,それならよかったよ──,"Well, then I'm glad—"
+2014008040090,甘奈,"──プロデューサーさん……
+やっぱりすごいなぁ……","—Producer... 
+You really are amazing..."
+2014008040100,甘奈,甘奈のこと、お見通しなんだもん……,You can see right through me...
+2014008040110,甘奈,……,......
+2014008040120,甘奈,"プロデューサーさん、
+今日、午前のレッスンの後、学校まで送ってくれたでしょ","Producer, you dropped me off at school after
+the morning lessons today, right?"
+2014008040130,甘奈,あれ、友達が見てたみたいなの,It seems like my friend saw us.
+0000000000000,プロデューサー,そうだったのか！　すまん、そこまで気が回らなくて……,"Oh, she did? Sorry, I didn't even think about that..."
+2014008040140,甘奈,"あ……！　大丈夫！
+プロデューサーさんだって伝えたから……！","Oh...! It's fine, really!
+I told her that you were my Producer...!"
+2014008040150,甘奈,"それにね、甘奈が伝えたかったのは
+見られちゃったことじゃないんだ……！","Besides, what I wanted to tell you wasn't that
+she saw us together...!"
+2014008040160,甘奈,……,……
+2014008040170,甘奈,"友達がね、プロデューサーさんのこと
+褒めてくれたの",My friend actually complimented you.
+2014008040180,甘奈,"頼りになりそうだとか
+すごく気遣いができそうだ、とか……","She said you look really reliable, and super
+thoughtful..."
+2014008040190,甘奈,それがね、自分のことみたいに嬉しかったんだ……,"And hearing that made me feel as happy as if she
+were complimenting me..."
+0000000000000,プロデューサー,……,……
+select,,"その評価に恥じない
+ようにするよ","""I'll do my best to
+live up to that."""
+select,,"そんなに
+褒めてくれたのか","""She really praised
+me that much?"""
+select,,それは嬉しいな,"""That makes
+me happy."""
+2014008040200,甘奈,プロデューサーさん……！,Producer...!
+0000000000000,プロデューサー,そこまで褒めてもらったんだし、ますます頑張らないとな,"If she thinks that highly of me, I'll have to work even
+harder then."
+2014008040210,甘奈,その気持ちは嬉しい……,Hearing that makes me really happy...
+2014008040220,甘奈,"けど、もう十分頑張ってくれてるから
+無理はしないでね","...But you already work plenty hard, so don't push
+yourself too much, okay?"
+2014008040230,甘奈,……すぐ……頑張りすぎちゃうんだもん……,...You always try too hard without realizing it...
+2014008040240,甘奈,うん……！,Yeah...!
+2014008040250,甘奈,"他にもね、優しそうだとか、話してて楽しそうだとか
+甘奈が大切にされてそうとか、言ってくれたよ","She also said you looked kind, like you'd be fun to talk
+to, and like you really take good care of me."
+0000000000000,プロデューサー,そこまで褒められるとなんだか恥ずかしいな,"Getting praised that much is actually kind of
+embarrassing."
+0000000000000,プロデューサー,"けど、甘奈を大切にするっていうのは
+プロデューサーとして当然だから","Still, taking good care of you is just part of being
+your Producer..."
+0000000000000,プロデューサー,そこを評価してもらえて嬉しいな,So I'm glad she noticed.
+2014008040260,甘奈,プロデューサーさん……ありがと……,Producer... Thank you...
+2014008040270,甘奈,けど、大切に思ってるのは甘奈も一緒だよ……,"I care about you just as much, you know..."
+0000000000000,プロデューサー,教えてくれてありがとう,Thanks for telling me.
+2014008040280,甘奈,えへへ、どういたしまして,"Ehehe, you're welcome."
+0000000000000,プロデューサー,社会人になると褒められることって少なくなるからなぁ,"Once you're working full-time, people don't really
+compliment you as often, so it's nice to hear."
+2014008040290,甘奈,そうなんだ……,Is that how it is...?
+2014008040300,甘奈,……,……
+2014008040310,甘奈,"……じゃあ、プロデューサーさんのこと……
+甘奈が褒めてあげよっか……？","...Then, would you like me to compliment you,
+Producer...?"
+0000000000000,プロデューサー,！　すまん！　気を遣わせちゃったな……！,Sorry! I didn't mean to make you feel like you had to...!
+0000000000000,プロデューサー,"甘奈にはいつも頑張る姿に元気をもらってるから
+気持ちだけ受け取っておくよ、ありがとう！","Just seeing how hard you work every day already
+gives me plenty of energy, so I'll gladly accept the
+thought. Thank you!"
+2014008040320,甘奈,……そう……？,...Really...?
+2014008040330,甘奈,……そっか……,....Okay then...
+info,produce_events/201400804.json,,
+Translator,Yuzukicchi,,

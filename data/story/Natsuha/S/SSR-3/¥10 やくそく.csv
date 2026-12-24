@@ -72,7 +72,7 @@ id,name,text,trans
 3013007030410,果穂,"ねりあめは駄菓子屋さんの中だと強いほうなので
 いっぱいは買えないんです……！","In most sweet shops, the neri ame has is the item with the best and strongest flavor, so you can't buy a lot...!"
 3013007030420,夏葉,"ふふ、それじゃあ
-きっとすごく美味しいのね","Fufu. Then it must be very delicious. "
+きっとすごく美味しいのね",Fufu. Then it must be very delicious. 
 3013007030430,夏葉,"それじゃあ……全種類を
 ひとつずついただいてもいいかしら","I've decided... May I get one of each, please?"
 3013007030440,果穂,"はいっ！
@@ -118,5 +118,5 @@ id,name,text,trans
 3013007030680,果穂,"夏葉さん……！
 はい！　行きましょうっ！",Natsuha-san...! Alright! Let's go!
 3013007030690,果穂,約束ですっ！,It's a promise!
-info,produce_events/301300703.json,
-Translator,Mei W.,
+info,produce_events/301300703.json,,
+Translator,Mei W.,,

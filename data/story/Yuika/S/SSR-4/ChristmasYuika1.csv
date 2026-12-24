@@ -20,7 +20,7 @@ id,name,text,trans
 3007009010120,結華,はたまたこがたんが何かしらのミラクルを起こすか……,Or maybe Kogatan will bring about some kind of miracle...?
 3007009010130,結華,向こうチーム、予測できなくない？,"With those three together, it's impossible to predict, y'know?"
 3007009010140,咲耶,"そうだね
-交換前から胸が高鳴ってしまう","I see what you mean. My hearts already pounding even before we exchange our gifts. "
+交換前から胸が高鳴ってしまう",I see what you mean. My hearts already pounding even before we exchange our gifts. 
 3007009010150,結華,"……これもまたスパイス、と考えるなら……
 こがたんたちのプレゼントはもう始まっている……！","......In it's own way, this anticipation we're feeling, It's like they're already giving us their gift!"
 3007009010160,咲耶,それは大変だ、私たちも負けていられない,Oh my. We'll have to make sure we bring them just as much excitement too.
@@ -41,7 +41,7 @@ id,name,text,trans
 3007009010250,結華,……──,......
 3007009010260,結華,"……ふふ。さくやんはアレだね、
 プレゼントすることが自分へのプレゼントにもなるタイプ","...Heheh. Sakuyan, you're the type where giving someone else a gift becomes a gift to yourself too!"
-3007009010270,咲耶,確かにそうかもしれないな,"You might be right. "
+3007009010270,咲耶,確かにそうかもしれないな,You might be right. 
 3007009010280,咲耶,"……さて、そんな乗り気の私から、ひとつ提案があるんだ
 実は気になっているショップがあって──","...Anyway, I have a proposal. There's a favorite shop of mine here I'd like us to visit──"
 3007009010290,結華,"おっ、さすが！
@@ -86,5 +86,5 @@ id,name,text,trans
 3007009010550,結華,"──という、願いがこもっているのでした！
 ね、さくやん！",That was our hope when we picked them out. Right Sakuyan?
 3007009010560,咲耶,ああ,Yes!
-info,produce_events/300700901.json,
-Translator,,
+info,produce_events/300700901.json,,
+Translator,,,

@@ -1,0 +1,50 @@
+id,name,text,trans
+1024001001110010,にちか,"ぁぁぁぁぁぁーーーー！！
+続き……続きーー…………！","Aaaaaaah!!
+The next episode... I need the next episode......!"
+1024001001110020,にちか,"このグループの真ん中の子のドラマなんですよー！
+全話おまとめ購入でスペシャルエピが観れるんですけど──","The girl in the middle of this group stars in it!
+If you buy all the episodes as a bundle,
+you get to watch a special episode, but──"
+0000000000000,プロデューサー,"……っ
+そ、そうなのか……","...!
+I-is that so...?"
+1024001001110030,にちか,"あー……今月はちょっとお小遣いが………………
+プロデューサーさまにも、観てほしいなぁ──────！","Ahh... my allowance is a little tight this month.........
+I’d looove for you to watch it too, Producer-sama──────!"
+select,,"俺が……
+まとめ購入しようか","Want me to...
+buy the bundle?"
+select,,そんなに面白いのか？,Is it really that good?
+select,,"お小遣い……
+大変なんだな","Your allowance, huh...
+That must be rough."
+1024001001110040,にちか,……！,...!
+0000000000000,プロデューサー,"……大人買いってやつだ
+にちかの勉強のためなら、ビシッとな……！","...That’s what grown-up money is for.
+If it’ll help you learn, Nichika, I’ll buy the whole set...!"
+1024001001110050,にちか,"ふっ……Foooooooo！！！
+大人かっこいーーーーー！！　いつ買います！！？？","F... Foooooooo!!!
+Grown-ups are so cooool!! When are you buying it?!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001001110060,にちか,"もう……！　面白いのはもちろんですけど、
+トレンド押さえないとですよトレンド！！！！","Oh, come on...! Of course it’s good,
+but you have to keep up with the trends! The trends!!!!"
+1024001001110070,にちか,"とにかくめっちゃめちゃ可愛いのと、これまで封じてきたのに
+ラストで髪色変えるっていうガチの覚悟に震えてですね──","I mean, she’s super, super cute, and after holding off
+all this time, she actually dyes her hair in the finale!
+That kind of commitment gave me chills, and──"
+0000000000000,プロデューサー,"お、おう……！
+さすが……研究熱心だな、にちかは……！","O-oh...!
+I’m impressed... You really do your homework, Nichika...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001001110080,にちか,"……っ
+なんですか！？　ふわっとした同情ですか……！？","...!
+What was that?! Some vague attempt at sympathy...?!"
+0000000000000,プロデューサー,えっ、いや……,"Eh? No, I..."
+1024001001110090,にちか,"かわいそうって感じならまとめ買いしてほしいですし、
+励ましてくれる感じならまとめ買いしてほしいですね……！","If you feel sorry for me, you could buy me the bundle.
+If you want to cheer me up, you could buy me the bundle...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100111.json,,
+Translator,eDen,,

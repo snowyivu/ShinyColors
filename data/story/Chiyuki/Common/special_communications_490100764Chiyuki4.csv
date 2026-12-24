@@ -3,13 +3,11 @@ id,name,text,trans
 プロデューサーさん！",I-I'm so glad you didn't leave...! Producer-san!
 0000000000000,プロデューサー,……ん？　あれ、お疲れ様,"...Hm? Oh, good work."
 4901007640020,千雪,クリスマスプレゼントをお渡ししたくって──,I wanted to give you a Christmas present.
-4901007640030,千雪,ふふっ、どうぞです♪,"Heehee. Here you go. ♪
-"
+4901007640030,千雪,ふふっ、どうぞです♪,"Heehee. Here you go. ♪"
 0000000000000,プロデューサー,"えっ、いいのかこんな……ありがとう！
 ──開けてみていいか？","Huh? Are you sure? Thank you! Can I open it?
 "
-4901007640040,千雪,あ、はい……,"Ah, yes...
-"
+4901007640040,千雪,あ、はい……,"Ah, yes..."
 0000000000000,プロデューサー,嬉しいよ。じゃあ──,That makes me happy. Well then──
 4901007640050,千雪,──ああっ、えっと、待ってください……！,"──Aaah, um, please wait...!"
 4901007640060,千雪,"あの、なんとなく……
@@ -31,5 +29,5 @@ until we get home... Um...!"
 4901007640110,千雪,"一応、いろいろ考えたんですよ……？
 メリークリスマスです、プロデューサーさん……！","Well, I've been thinking about it for a while...?
 Merry Christmas, Producer-san...!"
-info,special_communications/490100764.json,
-Translator,Nonohara,
+info,special_communications/490100764.json,,
+Translator,Nonohara,,

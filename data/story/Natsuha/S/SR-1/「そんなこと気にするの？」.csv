@@ -79,7 +79,7 @@ Where's my phone...?"
 3013006020340,樹里,"夏葉……は、
 まだ寝てるのか……",Natsuha's still sleeping huh...
 3013006020350,夏葉,……んん,......
-3013006020360,樹里,夏葉ー？,"Natsuha? "
+3013006020360,樹里,夏葉ー？,Natsuha? 
 3013006020370,夏葉,うーん……,Unnn...
 3013006020380,樹里,床で寝てると体痛くなんぞー,"If you keep sleeping on the floor, your body will ache later."
 3013006020390,夏葉,んー……？,Hmmm?
@@ -92,7 +92,7 @@ Where's my phone...?"
 3013006020460,樹里,……はは、起きてねーじゃん,"Haha, you're totally not awake yet."
 3013006020470,樹里,"昨日、休憩って言ってそのまま寝ちまったみたいだな
 顔も洗わずに寝るなんて相当疲れが──",It seems we fell asleep in the middle of our break. We must've been pretty tired to fall asleep without even washing our faces.
-3013006020480,夏葉,……えっ,"Huh? "
+3013006020480,夏葉,……えっ,Huh? 
 3013006020490,樹里,ん？,Hm?
 3013006020500,夏葉,あ……ああっ！,Ah-ahhh!
 3013006020510,樹里,な、なんだ！？,Wh-what's wrong!?
@@ -148,5 +148,5 @@ And Juri, you can use the kitchen however you want!"
 3013006020730,樹里,"……はは
 それでこそ夏葉だな","Haha. 
 That's Natsuha for you."
-info,produce_events/301300602.json,
-Translator,,
+info,produce_events/301300602.json,,
+Translator,,,

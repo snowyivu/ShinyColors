@@ -1,23 +1,23 @@
 id,name,text,trans
-2015009020010,甜花,…………,"...... "
+2015009020010,甜花,…………,...... 
 0000000000000,プロデューサー,……甜花？　何を見てるんだ？,... Tenka? What are you looking at?
 2015009020020,甜花,あ、プロデューサーさん……,Ah... Producer-san.
 2015009020030,甜花,……これ、ファンレター……,"... Here, this fan letter... "
 0000000000000,プロデューサー,ああ、はづきさんから受け取ったのか,Oh... did you get it from Hazuki?
 2015009020040,甜花,あ、えと、これ……その……,"Ah, umm, this is... umm... "
 0000000000000,プロデューサー,……何か、あったのか？,... Did something happen?
-2015009020050,甜花,…………,"...... "
+2015009020050,甜花,…………,...... 
 2015009020060,甜花,"……これ……
 別のクラスの人に、もらった……甜花にって……","... Tenka...
 got this, from someone... in another class... "
-0000000000000,プロデューサー,そういうことか……,"So that's where it came from... "
+0000000000000,プロデューサー,そういうことか……,So that's where it came from... 
 2015009020070,甜花,あ、あの、えと……もらっちゃ、ダメ、だった……？,"Ah, uh, umm... Was it wrong, for Tenka to take it?"
-0000000000000,プロデューサー,そうだな……,"Let's see... "
+0000000000000,プロデューサー,そうだな……,Let's see... 
 0000000000000,プロデューサー,"いや、甜花が困ってないなら大丈夫だ
 ……さっきの顔なら、そんなこともなかっただろうしな","No, it's alright as long as you aren't bothered by it.
 ... And based on your expression just now, it doesn't
 seem like you're bothered at all."
-2015009020080,甜花,……う、うん……,"... Y-Yeah... "
+2015009020080,甜花,……う、うん……,... Y-Yeah... 
 2015009020090,甜花,"……いつも、甜花のこと応援してるよ、って……
 こないだの、雑誌も……良かったって……","... She said, that she's always supporting Tenka,
 and... that, our last magazine... was really good too... "
@@ -52,7 +52,7 @@ Naa-chan... !"
 2015009020190,甜花,"大崎さんでも……なーちゃんの、お姉ちゃんでもなくて……
 甜花のこと、甜花って……！","Not Osaki-san... and not, Naa-chan's big sister...
 Tenka, got called Tenka... !"
-0000000000000,プロデューサー,……そっか,"... I see... "
+0000000000000,プロデューサー,……そっか,... I see... 
 0000000000000,プロデューサー,"きっと、仕事を通してみんなが
 甜花のことを知ってくれたからだな","I'm sure it's because everyone got to know you
 through your work, Tenka."
@@ -71,8 +71,8 @@ then, deliver it to her... !"
 いますかって、言う……！","She's from a different class... but... !
 Tenka will go ask, if she's there... !"
 0000000000000,プロデューサー,ああ、きっと喜んでくれるよ,"Yeah, I'm sure she'll be happy to get it."
-2015009020240,甜花,にへへ……,"Nihehe... "
-2015009020250,甜花,…………お手紙セット……,"... A letter writing set... "
+2015009020240,甜花,にへへ……,Nihehe... 
+2015009020250,甜花,…………お手紙セット……,... A letter writing set... 
 2015009020260,甜花,"……ちっちゃいころ、パパとママが買ってくれたけど……
 甜花、お手紙書く友達、いないから……全然減らなくて……","...When we were little, Papa and Mama bought one for
 us... but Tenka had no friends, to write letters to...
@@ -99,7 +99,7 @@ come out... the people in class, say they saw it... "
 2015009020330,甜花,"良かったとか……言ってくれて……
 ……甜花に、声、かけてくれて……","... and they say... it was good...
 ... and they, call out to Tenka..."
-2015009020340,甜花,……すごいねって……,"... and they say that she's amazing... "
+2015009020340,甜花,……すごいねって……,... and they say that she's amazing... 
 2015009020350,甜花,"甜花……誰かに、そんなこと……
 初めてで……","That's the first time...
 someone's said that... to Tenka..."
@@ -109,7 +109,7 @@ Idols, are amazing... aren't they?"
 0000000000000,プロデューサー,友達が増えたな,Seems like you've made a friend.
 2015009020370,甜花,友達……？,A friend... ?
 2015009020380,甜花,……友達、なのかな……,"... Is she, Tenka's friend... ?"
-0000000000000,プロデューサー,今はまだ、ちょっと違うって思うかもしれないけど……,"Maybe it doesn't feel that way right now... but... "
+0000000000000,プロデューサー,今はまだ、ちょっと違うって思うかもしれないけど……,Maybe it doesn't feel that way right now... but... 
 0000000000000,プロデューサー,"きっときっかけなんて人それぞれだ
 これから友達にだってなれる可能性があると思うぞ","Friendships can start in all sorts of different ways.
 I'm sure that there's a chance you could even be
@@ -119,5 +119,5 @@ friends with her from here on out."
 にへへ、友達……","Friends... 
 Nihehe, friends... "
 2015009020410,甜花,……増えたらいいな、友達……,"... Having more friends, is nice... "
-info,produce_events/201500902.json,
-Translator,"@kotonekotoP, Rinka",
+info,produce_events/201500902.json,,
+Translator,"@kotonekotoP, Rinka",,

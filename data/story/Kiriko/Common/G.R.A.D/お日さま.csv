@@ -2,7 +2,7 @@ id,name,text,trans
 1008003050010,霧子,"──『光合成は、葉緑体内の（A）における光が
 直接関係する過程と──』……","""Photosynthesis is a light-dependent process
 occurring in the (A) of chloroplasts, and""... "
-1008003050020,霧子,──（A）は……チラコイド……,"──(A) is... thylakoids... "
+1008003050020,霧子,──（A）は……チラコイド……,──(A) is... thylakoids... 
 0000000000000,プロデューサー,医者に、なりたいのか──？,Do you want to become a doctor──?
 1008003050030,霧子,…………,......
 1008003050040,霧子,"わかりません……
@@ -135,5 +135,5 @@ I'm going... straight for intense lessons now... !"
 1008003050330,霧子,"急げ……
 急げ……！","Hurry... 
 Hurry... !"
-info,produce_events/100800305.json,
-Translator,Rinka,
+info,produce_events/100800305.json,,
+Translator,Rinka,,

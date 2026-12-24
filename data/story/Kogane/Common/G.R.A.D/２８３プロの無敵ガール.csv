@@ -37,7 +37,7 @@ Let's do our best together!"
 1004003010100,恋鐘,"んふふ～、ば～りばりに頑張って
 絶対に優勝するばい！","Mhehe〜 I'll work my behind off, 
 and win this thing for sure!"
-0000000000000,プロデューサー,……頼もしいな,"......That's the spirit. "
+0000000000000,プロデューサー,……頼もしいな,......That's the spirit. 
 1004003010110,恋鐘,…………,............
 1004003010120,恋鐘,──オーディション……,──An audition......
 0000000000000,プロデューサー,……？,......?
@@ -47,7 +47,7 @@ n' came up to Tokyo......"
 1004003010140,恋鐘,"数え切れんくらい、たくさん……
 もう片っ端からオーディションば受けてきたとよ","I did more auditions than I could count......
 I went to every last one I could find. "
-0000000000000,プロデューサー,……最初にそう言ってたもんな,"......You mentioned that before. "
+0000000000000,プロデューサー,……最初にそう言ってたもんな,......You mentioned that before. 
 1004003010150,恋鐘,うん～、そうやったね……,Yeah〜 I did......
 1004003010160,恋鐘,"うち、オーディションの経験やったら
 誰にも負けんってくらいあるし……","No one's got me beat when it comes to 
@@ -58,7 +58,7 @@ I've been trainin' hard at singin' and dancin' too!"
 1004003010180,恋鐘,"オーディションに向けてこれからもっと練習して、
 今よりもっとすごかアイドルになれることも間違いなし！","I'm sure if I practice even harder for this audition, 
 I'll become an even better idol than I am now! "
-0000000000000,プロデューサー,……うん,"......Yeah. "
+0000000000000,プロデューサー,……うん,......Yeah. 
 1004003010190,恋鐘,"そいで何より、うちは２８３プロのオーディションで
 プロデューサーに選ばれとるけん！","N' above all else, 
 I got chosen by you at 283Pro's audition! "
@@ -66,7 +66,7 @@ I got chosen by you at 283Pro's audition! "
 0000000000000,プロデューサー,あはは、そうだな,"Ahaha, I suppose you do. "
 1004003010210,恋鐘,──やけん、プロデューサー,"──Which is why, Producer......"
 1004003010220,恋鐘,"オーディションば受けさせたら
-うちの右に出るもんはおらんとよ","There ain't a soul that's better with auditions than me. "
+うちの右に出るもんはおらんとよ",There ain't a soul that's better with auditions than me. 
 1004003010230,恋鐘,ぜーんぶ、うちにまかせとって！,You can leave it all to me!
-info,produce_events/100400301.json,
-Translator,laynie,
+info,produce_events/100400301.json,,
+Translator,laynie,,

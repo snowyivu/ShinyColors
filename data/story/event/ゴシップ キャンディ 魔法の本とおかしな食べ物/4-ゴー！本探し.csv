@@ -35,10 +35,10 @@ Isn't this... kinda bad for us?"
 4001029050100,愛依,"えっと～……
 さっきのカラスさ","Well～
 About the crows from earlier,"
-4001029050110,愛依,あれ、森に住み着いてんの,"They actually live in that forest. "
+4001029050110,愛依,あれ、森に住み着いてんの,They actually live in that forest. 
 4001029050120,愛依,"だから、本泥棒の正体は
 ……多分、カラスなんじゃないかって",So the book thief is probably... a crow.
-0000000000000,プロデューサー,な、なるほど……！,"I-I see...! "
+0000000000000,プロデューサー,な、なるほど……！,I-I see...! 
 4001029050130,あさひ,…………,......
 4001029050140,あさひ,"……落ちてたんじゃなくて
 置いてあったのかもしれないっすよ",...So maybe it didn't fall but it was left there?
@@ -73,11 +73,11 @@ their prey?"
 4001029050250,冬優子,──狙いはあんたなのかも,Maybe you're the one they want.
 0000000000000,プロデューサー,え……！？,Ehhh...?!
 0000000000000,プロデューサー,お、俺！？,M-Me?!
-4001029050260,冬優子,あんのよ,"Of course you. "
+4001029050260,冬優子,あんのよ,Of course you. 
 4001029050270,冬優子,"ニンゲンの身体とか、魂とかを
 材料にする魔法が","They could be using magic that needs a human body 
 or soul."
-4001029050280,冬優子,真っ黒なやつだけどね,"One of those dark spells. "
+4001029050280,冬優子,真っ黒なやつだけどね,One of those dark spells. 
 0000000000000,プロデューサー,………………,......
 4001029050290,冬優子,"ま、大方あんたの身体を器としてもらって
 ヒト型になろうって魂胆じゃないの？","Well, maybe they're trying to use your body as 
@@ -155,5 +155,5 @@ Go go gooo!!!"
 4001029050570,冬優子,…………はぁ,...Ugh.
 4001029050580,冬優子,別に、ついてきても構わないけど,"Whatever, follow us if you want. "
 4001029050590,冬優子,──どうなっても知らないから,"But remember, I don't care what happens to you. "
-info,game_event_communications/400102905.json,
-Translator,pyon,
+info,game_event_communications/400102905.json,,
+Translator,pyon,,

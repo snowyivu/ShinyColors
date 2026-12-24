@@ -42,7 +42,7 @@ when exactly, though..."
 up there myself."""
 4001060030290,めぐる,わかる……！,I know that feeling...!
 4001060030300,真乃,『あっ』,"""Ah!"""
-4001060030301,真乃＆めぐる,灯織！！,"Hiori!! "
+4001060030301,真乃＆めぐる,灯織！！,Hiori!! 
 4001060030302,真乃＆めぐる,────……！,────......！
 4001060030310,めぐる,──わたしたち、よく話してるんだー！,"We talked about this a lot, you knoow!"
 4001060030320,めぐる,"おばあちゃんになっても、
@@ -160,5 +160,5 @@ the audience."
 0000000000000,プロデューサー,"その手で触れようとするかのように、
 大きく大きく──……","So they waved their hands strongly, as if trying 
 to touch the audience with their own hands."
-info,game_event_communications/400106003.json,
-Translator,bike,
+info,game_event_communications/400106003.json,,
+Translator,bike,,

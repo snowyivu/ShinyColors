@@ -105,8 +105,8 @@ I love them......"
 1008004030270,霧子,"────
 霧ちゃんも……そう……？","────
 Do you like L'Antica... Kiri-chan......?"
-0000000000000,ボイストレーナー,優しいことは主張しないこととは違うわ,"Being gentle is different from being unassertive. "
-0000000000000,プロデューサー,…………優しいことだけでも、十分すごいのにな,"............But gentleness alone is amazing enough. "
+0000000000000,ボイストレーナー,優しいことは主張しないこととは違うわ,Being gentle is different from being unassertive. 
+0000000000000,プロデューサー,…………優しいことだけでも、十分すごいのにな,............But gentleness alone is amazing enough. 
 0000000000000,プロデューサー,"『表面的に話し方を真似ただけという印象がある
 幽谷さんを簡単に分析しないでほしい』","""I get the impression she's only superficially 
 mimicking Yukoku-san's way of speaking. 
@@ -141,7 +141,7 @@ I'd love to hear it......"
 そうじゃないのか……","────What way is...... 
 and what way isn't......"
 0000000000000,プロデューサー,……うん,......Yeah.
-0000000000000,ボイストレーナー,霧子ちゃんだけの歌を見つけなきゃ,"You have to find a song that is uniquely your own. "
+0000000000000,ボイストレーナー,霧子ちゃんだけの歌を見つけなきゃ,You have to find a song that is uniquely your own. 
 0000000000000,プロデューサー,"────大丈夫だよ、霧子
 それは、これから霧ちゃんが計算していくんだ","────It's okay, Kiriko.
 From this point on, that's just 
@@ -153,5 +153,5 @@ No, Kiriko... I know what you mean."
 何が、霧子なのかって────","Which one......
 What makes Kiriko who she is────"
 0000000000000,プロデューサー,決められるのは、誰なんだろうか,Who gets to decide that?
-info,produce_events/100800403.json,
-Translator,laynie,
+info,produce_events/100800403.json,,
+Translator,laynie,,

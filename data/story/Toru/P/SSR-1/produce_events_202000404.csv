@@ -11,16 +11,14 @@ even just for a little, you know?"
 2020004040030,透,はーい、ごめん────,Riiight. Sorry────
 2020004040040,透,"──なんか来てて
 樋口から","──Got a message.
-From Higuchi.
-"
+From Higuchi."
 0000000000000,プロデューサー,"あぁ……同じ件かもしれない
 全体レッスンの日程も、合わせて調整するからさ","Ahh... It's probably about what we just discussed.
 Your group lessons are also being adjusted, 
 after all."
 2020004040050,透,"そっか
 うん、話はわかったよ","I see.
-Okay, I got it.
-"
+Okay, I got it."
 0000000000000,プロデューサー,"よし、じゃそれ飲んだら出よう
 ──会計してくる","Alright then, we'll leave once you're done with 
 that drink.
@@ -97,8 +95,7 @@ the lessons, then that's a job well done!
 So, let me pay the outstanding 1,373 yen for that."
 2020004040210,透,"そっか
 ────うん。わかった","I see.
-────Okay. Got it.
-"
+────Okay. Got it."
 2020004040220,透,じゃ、今度はワリカンね,"Then, let's split the bill next time."
 0000000000000,プロデューサー,……ん？,...Hm?
 2020004040230,透,ふふっ,Fufu.
@@ -110,8 +107,7 @@ But, I do."
 2020004040260,透,ていうか、奢れなくてすみません,"Oh and, sorry I couldn't make it a treat."
 0000000000000,プロデューサー,"……っ
 だから────","...
-Like I said────
-"
+Like I said────"
 0000000000000,プロデューサー,"──うん、それじゃ
 気にしてくれ","──Okay. 
 Then, worry about it."
@@ -126,8 +122,7 @@ and Fried Oysters"". Break a leg!!"
 2020004040280,透,──あー……,──Ahh...
 2020004040290,透,"ふふっ
 そっか、うん","Fufu.
-I see. Got it.
-"
+I see. Got it."
 2020004040300,透,……899キロカロリー,...899 kilocalories.
 2020004040310,透,結構、大変かも,This is... going to be tough.
 2020004040320,透,────え,────Eh.
@@ -161,5 +156,5 @@ Fufu, don't worry about it."
 2020004040360,透,"カキフライとハンバーグ以上のつながりだから
 私たち","Our bond is more than just
 fried oysters and hamburg, after all."
-info,produce_events/202000404.json,
-Translator,OrangeKabocha,
+info,produce_events/202000404.json,,
+Translator,OrangeKabocha,,

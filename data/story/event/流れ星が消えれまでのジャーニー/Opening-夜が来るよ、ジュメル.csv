@@ -29,7 +29,7 @@ B-But... umm... Tenka has......"
 Here, there's that Chewy Peach Cream donut you
 like～!"
 4001030010070,甜花,あ、あぅ……えと……えっと……,A-Auu...... uh... ummm......
-4001030010080,甜花,………はっ……は…………はぁ……,"......Hah... ha... haa...... "
+4001030010080,甜花,………はっ……は…………はぁ……,......Hah... ha... haa...... 
 4001030010090,甜花,……はぁっ………はふぅ……,......Haaah... huff......
 4001030010100,甜花,…………,............
 0,プロデューサー,──甜花！　こっちだ、乗って！,"──Tenka! Here, get on!"
@@ -46,7 +46,7 @@ Tenka... came out late too......"
 0,プロデューサー,"急いで向かうな
 甜花は少し休んでいてくれ","We'll head over right away.
 Tenka, you should rest a while."
-4001030010130,甜花,うん……,"Okay... "
+4001030010130,甜花,うん……,Okay... 
 4001030010140,甜花,な、何分くらいで着く……？,H-How many minutes will it take......?
 0,プロデューサー,"いつもなら１時間弱──だけど、
 今の時間は渋滞するから……うーん……","Normally it'd take a little less than an hour── but,
@@ -187,5 +187,5 @@ Chiyuki-san, Producer-san......"
 4001030010600,甜花,今日は……頑張った…………,Tenka... did her best today......
 4001030010610,甜花,けど……,But......
 4001030010620,甜花,全部、やってもらっちゃった…………,"Everything, was done for her......"
-info,game_event_communications/400103001.json,
-Translator,Rinka,
+info,game_event_communications/400103001.json,,
+Translator,Rinka,,

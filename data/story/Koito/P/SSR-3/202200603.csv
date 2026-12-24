@@ -71,7 +71,7 @@ it'd cause trouble for you too..."
 0000000000000,プロデューサー,ああ、それに────……,"Exactly, so─..."
 2022006030130,小糸,でも、わたし！,"But, I...!"
 0000000000000,プロデューサー,…………！,......!
-2022006030140,小糸,無理は、してないですよ,"I'm really not overdoing it. "
+2022006030140,小糸,無理は、してないですよ,I'm really not overdoing it. 
 0000000000000,プロデューサー,え…………,Huh?
 2022006030150,小糸,"今、すごく楽しいんです
 こうやって、勉強してるの","I'm having fun! 
@@ -111,5 +111,5 @@ understand yet..."
 プロデューサーさん","...Thank you so much, 
 Producer-san."
 2022006030260,小糸,素敵なお仕事を、提案してくれて,For choosing such a wonderful job for me.
-info,produce_events/202200603.json,
-Translator,pyon,
+info,produce_events/202200603.json,,
+Translator,pyon,,

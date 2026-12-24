@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6015001090010,甜花,"甜花……『W.I.N.G.』、優勝できたんだよね……
 嘘みたい……","Tenka...... was able to win ""W.I.N.G""......
 This feels like a dream......"
@@ -155,5 +155,5 @@ Nihehe... Of course it is..."
 6015001090310,甜花,"これからも、よろしくね……
 プロデューサーさん……","Please keep... taking care of Tenka......
 Producer-san......"
-info,produce_events/601500109.json,
-Translator,,
+info,produce_events/601500109.json,,
+Translator,,,

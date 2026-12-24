@@ -9,10 +9,10 @@ id,name,text,trans
 0000000000000,プロデューサー,それに、自分の仕事だってワクワクするもんな？,"Plus, you get really excited about your own work as an idol too."
 2007003110040,結華,うんうん、そう──って、えっ？,"Yup yup, I sure─ Wait, what?"
 2007003110050,結華,えっ！　えっ！？　なんで……,Eh! Eh!? Why do you say that...
-0000000000000,プロデューサー,見てればわかるさ、いつも楽しそうに仕事してるんだから,"Anyone who sees you would know. You always look like you're having such a good time when you're doing idol work. "
+0000000000000,プロデューサー,見てればわかるさ、いつも楽しそうに仕事してるんだから,Anyone who sees you would know. You always look like you're having such a good time when you're doing idol work. 
 0000000000000,プロデューサー,"あれは外から眺めて楽しんでるんじゃなくて、
 自分のこととして経験を積んでる人の顔だったよ、結華","It's not the enjoyment of an outside onlooker either. You always have the face of someone who's enjoying being part of something herself, Yuika."
-2007003110060,結華,な、なにそれ……！？　私そんな顔してた……！？,"W-What do you mean!? I do!? "
+2007003110060,結華,な、なにそれ……！？　私そんな顔してた……！？,W-What do you mean!? I do!? 
 0000000000000,プロデューサー,"ああ、してた
 プロデューサーの目、あまりナメない方がいいぞ","Yes, you do.
 Don't underestimate the eyes of a producer. "
@@ -73,5 +73,5 @@ That what I said earlier was how I actually feel?"
 2007003110310,結華,"次のお仕事が三峰たちを待ってるんだよ？
 ほら、早く早く！","Don't want to keep Mitsumine's next job waiting, do we? C'mon, hurry up!"
 2007003110320,結華,じゃないと、三峰が置いてっちゃうからね！,"If you don't, Mitsumine might leave you behind!"
-info,produce_events/200700311.json,
-Translator,,
+info,produce_events/200700311.json,,
+Translator,,,

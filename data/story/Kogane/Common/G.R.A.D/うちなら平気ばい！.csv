@@ -22,7 +22,7 @@ Those results sure are takin' their sweet time......"
 倉庫から商品取ってきてもらえるー？","──Tsukioka-san!
 Can you grab a few things from the back?"
 1004003020080,恋鐘,あ、は～い……！,"Ah, I'm on it〜!"
-0000000000000,アルバイト先の社員,それ終わったら休憩入っていいからね,"You can take a break after that. "
+0000000000000,アルバイト先の社員,それ終わったら休憩入っていいからね,You can take a break after that. 
 1004003020090,恋鐘,"えっと……はい！
 ありがとうございます！","Oh...... okay! 
 Thank you!"
@@ -107,5 +107,5 @@ What kind of dream was it?"
 I guess......"
 1004003020370,恋鐘,──懐かしくて……,──It was nostalgic......
 1004003020380,恋鐘,そいで、ちょっとだけ怖か夢,And a little bit scary.
-info,produce_events/100400302.json,
-Translator,laynie,
+info,produce_events/100400302.json,,
+Translator,laynie,,

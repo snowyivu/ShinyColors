@@ -72,20 +72,16 @@ alright?"
 3020009010300,透,はい,Got it.
 3020009010310,透,"殴り合う
 夜になると","The fighting begins
-when night falls.
-"
+when night falls."
 3020009010320,透,"どこかから集まってきた
 人たちが","People from all places gathered
-at that one spot.
-"
+at that one spot."
 3020009010330,透,"ガッ
 ドン、バシッ","Jab.
-Smash. Wham.
-"
+Smash. Wham."
 3020009010340,透,"歌うみたいに
 泣くみたいに","It was as if they were singing.
-Crying.
-"
+Crying."
 3020009010350,透,笑うみたいに,Laughing.
 3020009010360,透,夢から覚めるみたいに,Like waking up from a fever dream.
 3020009010370,透,────なんで,"────Why,"
@@ -156,5 +152,5 @@ Or be hit."
 もっと","Let me take more of it.
 Hit me."
 3020009010700,透,殴ろう,More.
-info,produce_events/302000901.json,
-Translator,OrangeKabocha,
+info,produce_events/302000901.json,,
+Translator,OrangeKabocha,,

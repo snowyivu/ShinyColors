@@ -10,7 +10,7 @@ one that don'tー"
 4001040080020,小糸,…………！,......!
 0000000000000,生物の教師,"誰だー
 スマホ切ってないやつ",Hey nowー Who's cellphone isn't switch off?
-0000000000000,生物の教師,ちゃんと切っておけよー,"Turn it off right nowー "
+0000000000000,生物の教師,ちゃんと切っておけよー,Turn it off right nowー 
 4001040080030,雛菜,"へ～
 何～？","Hee～
 What is it～?"
@@ -180,5 +180,5 @@ the childhood buddies-!"
 0000000000000,生物の教師,廊下は走るなよー！,Don't run in the hallway-!
 4001040080541,一同,はい,Yes sir!
 4001040080542,一同,あはは,Ahahaha
-info,game_event_communications/400104008.json,
-Translator,Mycstea,
+info,game_event_communications/400104008.json,,
+Translator,Mycstea,,

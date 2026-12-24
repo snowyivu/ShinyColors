@@ -19,7 +19,7 @@ starting out either."
 こんな子いたんだーって思ってたら、あっという間よね","Before I knew it, she was on her way to stardom.
 The rest is history."
 0000000000000,off,────────……,────────......
-0000000000000,off,ら　　　　　　　ら,"La                                 la "
+0000000000000,off,ら　　　　　　　ら,La                                 la 
 0000000000000,とあるステージスタッフ,"……急にスポットライトが当たったって感じ、ホント
 彼女自身を置き去りにして売れてっちゃうっていうか","...It's like the spotlight suddenly found her, y'know.
 Felt like she became famous because she was no
@@ -202,5 +202,5 @@ For Nami... Yakumo."
 (Shut up shut up shut up!)"
 4001058010320,美琴,────うん,────Mm.
 4001058010330,美琴,合ってる,The tune is just right.
-info,game_event_communications/400105801.json,
-Translator,Ruru,
+info,game_event_communications/400105801.json,,
+Translator,Ruru,,

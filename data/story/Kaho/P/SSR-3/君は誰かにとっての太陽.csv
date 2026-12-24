@@ -6,8 +6,8 @@ Have you decided what to order yet?"
 0000000000000,プロデューサー,……海ロケの打ち合わせは、ご飯を食べながらでもできる,"You can go ahead and order something to eat while we
 have our sea location meeting."
 0000000000000,プロデューサー,だから、遠慮せず食べたいものを頼んでいいんだぞ,"So don't be shy, you can order some food if you want to."
-2009007010020,果穂,……食べたいもの……,"Something to eat... "
-0000000000000,果穂,……プロデューサーさん！,"Producer-san! "
+2009007010020,果穂,……食べたいもの……,Something to eat... 
+0000000000000,果穂,……プロデューサーさん！,Producer-san! 
 0000000000000,プロデューサー,うん、果穂は何が気になってるんだ？,"Yes, is anything bothering you, Kaho?"
 2009007010030,果穂,あたし、お子様ランチにしたいです……！,I want to have the kid's meal!
 2009007010040,果穂,"でも……
@@ -26,7 +26,7 @@ I would be sad if no one believed me too."
 果穂は小学生ですって、俺がちゃんと伝えるから","But don't worry about it, you're an elementary
 school student. If anything happens, I'll let them know."
 0000000000000,プロデューサー,大丈夫だぞ,It's going to be alright.
-2009007010060,果穂,──はい！　ありがとうございますっ！,"Sure! Thank you so very much! "
+2009007010060,果穂,──はい！　ありがとうございますっ！,Sure! Thank you so very much! 
 0000000000000,店員,"お待たせいたしました
 ご注文を伺います",Sorry for the wait. What would you like to order?
 2009007010070,果穂,……！,...!
@@ -49,8 +49,8 @@ unlimited drink refills. Would that be all?"
 0000000000000,店員,"やっぱり……！
 私、放クラと果穂ちゃんの大ファンなんですっ！",I knew it! I'm a big fan of Hokago Climax's Kaho-chan!
 0000000000000,店員,あのっ、握手してもらってもいいですか！？,"Um, would it be fine if we could have a handshake!?"
-2009007010110,果穂,わぁ……！,"Wah! "
-0000000000000,果穂,はいっ！　どうぞ！,"Sure! Go ahead! "
+2009007010110,果穂,わぁ……！,Wah! 
+0000000000000,果穂,はいっ！　どうぞ！,Sure! Go ahead! 
 0000000000000,店員,"……わ……う、嬉しいっ
 ありがとうございます……！","Wow, I'm so happy! Thank you so much!"
 0000000000000,店員,"果穂ちゃんのこと、ずっと応援してます！
@@ -63,7 +63,7 @@ Please keep working hard on your job!"
 それじゃあ……あっ","S-Sure! Thank you!
 N-Now then..."
 0000000000000,店員,──それでは、失礼いたします！,"In that case, please excuse me! "
-2009007010130,果穂,びっくりしました……！,"I was so surprised! "
+2009007010130,果穂,びっくりしました……！,I was so surprised! 
 0000000000000,プロデューサー,"はは、俺も驚いた。こんなことあるんだなぁ……
 これはダブルで嬉しいやつだな？","Haha, I was pretty surprised also.
 I wonder if something like that exists...
@@ -87,7 +87,7 @@ actually just really hungry!"
 0000000000000,プロデューサー,"はは、腹が減ってはなんとやらだ
 腹ごしらえしつつ、張り切って打ち合わせしよう","Haha. If we want be in high spirits for our meeting,
 some food should help get rid of our hunger."
-2009007010180,果穂,はい！,"Yep! "
+2009007010180,果穂,はい！,Yep! 
 0000000000000,プロデューサー,……そういえば──,Speaking of which...
 select,,"お子様ランチの
 どこが好きなんだ？","Which kid's lunch
@@ -111,12 +111,12 @@ There are so many delicious ones to choose from!"
 確かに、すごい美味しそうな写真だった","Ah, I see now.
 I'm sure they looked really tasty on the pictures."
 2009007010230,果穂,"そうなんです！！
-なんだか美味しそうな匂いがして……！","They do!! Not to mention the delicious smell! "
+なんだか美味しそうな匂いがして……！",They do!! Not to mention the delicious smell! 
 2009007010240,果穂,"あっ、メニューだから匂いはしないんですけどっ！
 ……えへへっ、お子様ランチにしちゃいました！","Ah! The smell wasn't coming from the menu!
 ...Ehehe! It was coming from my kid's meal!"
-0000000000000,プロデューサー,おまけがほしかったからか……？,"Did you want something extra? "
-2009007010250,果穂,……！,"...! "
+0000000000000,プロデューサー,おまけがほしかったからか……？,Did you want something extra? 
+2009007010250,果穂,……！,...! 
 2009007010260,果穂,えへへ、ばれちゃいました！,Ehehe! I've been exposed!
 0000000000000,プロデューサー,おお、当たってたか,Oh really?
 2009007010270,果穂,はい！　これがほしかったんです,Yep! That's what I wanted!
@@ -125,7 +125,7 @@ I'm sure they looked really tasty on the pictures."
 2009007010290,果穂,"このお店じゃないと手に入らない、
 レアなやつなんです……！","You can only get your hands on it from this shop!
 It's super rare!"
-0000000000000,プロデューサー,それは……頼まざるをえないな,"So that's why you ordered it... "
+0000000000000,プロデューサー,それは……頼まざるをえないな,So that's why you ordered it... 
 2009007010300,果穂,"はい！　ジャスティスレッドのフィギュアだし、
 スッゴく嬉しいこともあったので……","Yeah! It would of made me really happy if I got the
 Justice Red figure."
@@ -158,5 +158,5 @@ enough to make me full!"
 2009007010380,果穂,"だから──
 もし足りなかったら、デザートが食べたいです！",So maybe eating dessert might be enough to do it!
 2009007010390,果穂,……えへへっ、いいですか！？,...Ehehe! Would that be ok!?
-info,produce_events/200900701.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900701.json,,
+Translator,W0ps (edited by meri),,

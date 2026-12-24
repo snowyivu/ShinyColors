@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6016001090010,千雪,"あっ、プロデューサーさん……
 お疲れさまです","Ah, Producer-san... Good work today!"
 0000000000000,プロデューサー,"お疲れさま、千雪
@@ -159,5 +159,5 @@ Chiyuki, I look forward to working with you more!"
 6016001090310,千雪,"……ふふ
 はい、プロデューサーさん……！","...Fufu.
 Same here, Producer-san..!"
-info,produce_events/601600109.json,
-Translator,Kosakyun,
+info,produce_events/601600109.json,,
+Translator,Kosakyun,,

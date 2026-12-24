@@ -14,8 +14,7 @@ id,name,text,trans
 2007008020080,結華,……プロデューサー……？,...Producer...?
 0000000000000,プロデューサー,"仕事のことでもあるが、
 プライベートなことにも関わるかもしれない",It's work related too but I guess it might also be a personal matter.
-2007008020090,結華,……,"...
-"
+2007008020090,結華,……,"..."
 0000000000000,プロデューサー,最近、どうしたんだ？,What's the matter lately?
 2007008020100,結華,や、どうもこうもなんでもな──,"Wha, nothing at all, I'm absolutely f──"
 0000000000000,プロデューサー,さすがになんでもないは通用しないぞ,It's clear that you're not absolutely fine.
@@ -47,8 +46,7 @@ id,name,text,trans
 ありがとう……","!
 Thanks..."
 2007008020230,結華,──……それから、もう一個わがままがあって,"...Also, I have one more request."
-0000000000000,プロデューサー,うん……？,"Okay...?
-"
+0000000000000,プロデューサー,うん……？,"Okay...?"
 2007008020240,結華,"みんながいる時とか、
 しょうがない時はそのままでもいいから","When people are around or there isn't any other way, you don't have to force it."
 2007008020250,結華,"……できれば
@@ -77,32 +75,28 @@ Yeah..."
 0000000000000,プロデューサー,"言いにくいことだったら
 俺じゃなくてもいいから",It doesn't have to be me if you have trouble saying it.
 0000000000000,プロデューサー,"溜め込んであふれさせる前に、必ず
-必ず誰かに声をかけてほしい","But if it keeps building up, please, please talk to someone before you get in over your head.
-"
+必ず誰かに声をかけてほしい","But if it keeps building up, please, please talk to someone before you get in over your head."
 2007008020290,結華,……そんなに危なっかしそうかな？,...I guess I must seem pretty dire?
 0000000000000,プロデューサー,というよりも、俺が心配なんだ,It's just that I'm worried.
 2007008020300,結華,……,...
 0000000000000,プロデューサー,"調子が悪いって申告もあったことだしな
 ──いつもより自分で気を付けてほしい",You even stated that you aren't doing well. I want you to take better care of yourself than usual.
-2007008020310,結華,……,"...
-"
+2007008020310,結華,……,"..."
 2007008020320,結華,……うん、おっけー……,"...Yeah, of course..."
 2007008020330,結華,……勝手なのに、怒らないんだね,...You aren't mad even when I lay this on you.
 0000000000000,プロデューサー,"怒るわけあるか
-何も悪いことしてないだろ","What's to be mad about? You didn't do anything wrong.
-"
+何も悪いことしてないだろ","What's to be mad about? You didn't do anything wrong."
 2007008020340,結華,……進行形で面倒かけてるじゃん,...I'm in the process of troubling you.
 0000000000000,プロデューサー,心配はしてるけど、面倒じゃない,I may be worried but you aren't any trouble.
 0000000000000,プロデューサー,"それに、仮に面倒だったとしたって、
 やっぱり悪いことじゃないよ","Besides, even if you were being a bother, there's nothing wrong with that."
 2007008020350,結華,……それはプロデューサーがお人よしだから,...Of course a softie like you would think that.
 0000000000000,プロデューサー,お褒めに与り光栄だ,I'll take that as a compliment.
-2007008020360,結華,……ふふ……,"...Fufu...
-"
+2007008020360,結華,……ふふ……,"...Fufu..."
 0000000000000,プロデューサー,……よかった,...That's a relief.
 2007008020370,結華,え……？,Huh...?
 0000000000000,プロデューサー,"──なんでもない
 それより、ゆっくりでいいから、頑張れよ？","──Don't worry about it. Anyway, take as long as you need and get through this, okay?"
 2007008020380,結華,……はい,...I will.
-info,produce_events/200700802.json,
-Translator,"Enzo and Mondo, Minor edits by Belvera",
+info,produce_events/200700802.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,

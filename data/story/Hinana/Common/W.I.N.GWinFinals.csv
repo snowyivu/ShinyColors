@@ -28,7 +28,7 @@ now if it weren't for her."
 6902001090050,社長,なら、私たちのことは気にせず\n早く行ってこい,"Well, don't mind us.
 Go and see her!"
 6901001090070,はづき,彼女のこと、いっぱい\n褒めてあげてくださいねー！,Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6023001090010,雛菜,やは～♡\nプロデューサー！　雛菜、優勝した～～～,"Yaha～♡
 Producer! Hinana won～!"
 0000000000000,プロデューサー,うん、見てたよ\n……おめでとう、雛菜,"Yeah, I saw it.
@@ -99,5 +99,5 @@ will become stronger like that～!"
 Hinana really likes ya."
 6023001090260,雛菜,だからね～……\nプロデューサーのこともしあわせにしてあげる！,"That's why～...
 I'll make sure you're happy!"
-info,produce_events/602300109.json,
-Translator,,
+info,produce_events/602300109.json,,
+Translator,,,

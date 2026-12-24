@@ -137,7 +137,7 @@ being gentle is different from being unassertive. "
 特に、霧子ちゃんは────","The stage is the place where you should 
 be letting your voice resound the loudest. 
 Especially because, Kiriko-chan────"
-0000000000000,ボイストレーナー,アイドルだから,"You're an idol. "
+0000000000000,ボイストレーナー,アイドルだから,You're an idol. 
 1008004020200,霧ちゃん,"わ……そうなんだね……
 大丈夫……？","Oh no... I see......
 Are you okay......?"
@@ -180,5 +180,5 @@ anything that's wrong... with Kiri-chan......"
 1008004020270,霧ちゃん,霧ちゃんは────,And────
 1008004020280,off,"もっと……
 お勉強……します……",I will... keep working harder......
-info,produce_events/100800402.json,
-Translator,laynie,
+info,produce_events/100800402.json,,
+Translator,laynie,,

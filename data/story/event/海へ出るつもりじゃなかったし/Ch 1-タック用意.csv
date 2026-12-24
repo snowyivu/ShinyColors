@@ -64,8 +64,7 @@ They're all on holiday mode, huh."
 0000000000000,プロデューサー,"……まぁ
 休暇中に仕事の打診っていうのも気が引けるけど……","...Well.
 Getting a work notification during your break 
-certainly is a bummer, but...
-"
+certainly is a bummer, but..."
 0000000000000,プロデューサー,"『みんなに少し相談したい
 通話できるようなら教えてくれるか』","""I have something to discuss with all of you.
 Please let me know if any of you are free to call."""
@@ -90,8 +89,7 @@ Yeah..."
 ...Is it really okay to have it, miss?"
 4001032020230,円香,"うん
 べつに見たかったわけじゃないから","Yeah.
-I didn't really want to read it anyway.
-"
+I didn't really want to read it anyway."
 4001032020240,円香,はい,Here you go.
 0000000000000,少年,"……
 うん……！","...
@@ -258,5 +256,5 @@ T-TV, huh..."
 後で相談するのでいいよね……","──Everyone's split up after the call...
 But, we can discuss this later, right...?"
 4001032020790,小糸,初詣の時で────,During our hatsumode────
-info,game_event_communications/400103202.json,
-Translator,OrangeKabocha,
+info,game_event_communications/400103202.json,,
+Translator,OrangeKabocha,,

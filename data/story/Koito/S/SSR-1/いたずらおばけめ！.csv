@@ -90,7 +90,7 @@ prepared after all..."
 3022004030490,雛菜,"ね、雛菜食べていい～？
 いただきます～～～！","Hey, can we start now?
 Let's eaaat～!"
-3022004030500,円香,雛菜、ステイ,"Hinana. Stay. "
+3022004030500,円香,雛菜、ステイ,Hinana. Stay. 
 3022004030510,透,じゃあ、サイコロ,"Oh, the dice."
 3022004030520,透,"振ってよ
 小糸ちゃんから","Let's roll them. 
@@ -134,5 +134,5 @@ can't try some too～?"
 みんな『いいな～』だって～！","Aha～ 
 Everyone's saying “I'm so jealous～”"
 3022004030700,透,いいでしょ,Cus they're so great.
-info,produce_events/302200403.json,
-Translator,pyon,
+info,produce_events/302200403.json,,
+Translator,pyon,,

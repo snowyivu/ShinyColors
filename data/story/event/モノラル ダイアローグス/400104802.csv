@@ -88,7 +88,7 @@ Remember to play nice, Nichika!"
 for you to stop trying to falsely paint me as someone
 who doesn't know there's a time and a place.]"
 0000000000000,ディレクター,あはっ、言うねー,"Ahah, she knows just the thing to say, doesn't she!"
-0000000000000,プロデューサー,……す、すみません,"...I-I do apologize. "
+0000000000000,プロデューサー,……す、すみません,...I-I do apologize. 
 0000000000000,ディレクター,"すみませんて、あはは。責めてなくて
 彼女わきまえてるよねぇ────","Oh, no need to be sorry. 
 That's not a criticism. 
@@ -317,5 +317,5 @@ black box was still nothing more than a black box."
 4001048020900,にちか,"綺麗な美琴さんでいてくれたら
 ────全然","If it allows Mikoto-san to remain beautiful... 
 ────I'll gladly sully myself."
-info,game_event_communications/400104802.json,
-Translator,Belvera,
+info,game_event_communications/400104802.json,,
+Translator,Belvera,,

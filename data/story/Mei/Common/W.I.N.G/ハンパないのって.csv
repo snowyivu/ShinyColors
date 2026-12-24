@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,愛依！　優勝本当に──,Mei! You really won──
 6019001090010,愛依,"──そうそう……っと、ゴメン！　ちょっと切るね～
 また後で、はいはーい！","──right, right... oh, sorry! I gotta cut you off～
@@ -92,5 +92,5 @@ and I'll really be able to compete on my own!"
 その夢、絶対に掴もうな！","Yeah, I'm looking forward to working with you, Mei.
 That dream, we'll definitely reach it!"
 6019001090170,愛依,うん、うちらふたりなら絶対にやれるっしょ！,"Mhm, if it's the two of us, we can definitely do it!"
-info,produce_events/601900109.json,
-Translator,,
+info,produce_events/601900109.json,,
+Translator,,,

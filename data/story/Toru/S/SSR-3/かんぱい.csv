@@ -1,8 +1,7 @@
 id,name,text,trans
 3020006020010,小糸,"きょ、今日映ってるかもって
 誰かに言った……？","D-Did you guys tell anyone that
-we might appear today?
-"
+we might appear today?"
 3020006020020,円香,一応、親だけ,"Well, I told my parents."
 3020006020030,雛菜,雛菜もママに言った～,Hinana told mama too～
 3020006020040,小糸,そ、そうだよね……,I-I thought so...
@@ -17,8 +16,7 @@ Not like we'll appear anyway."
 Ah～...Who was it again～?"
 3020006020100,透,"なんか、静かな人
 話すことなくって","Like, a quiet person.
-Never talked to them before.
-"
+Never talked to them before."
 3020006020110,小糸,"た、たぶん映ってるとしても
 あの瞬間だけじゃないかな……！","E-Even if we appear,
 it'd probably be just that moment...!"
@@ -39,8 +37,7 @@ we'll toast."
 we've set up a special outdoor arena!"
 0000000000000,騎馬戦実況者,"さぁ、その晴れ上がった新しい年の空に、
 栄光の扉をあける一本の鍵が隠されています","Now, beneath the clear skies of the new year 
-lies the key to the path of glory.
-"
+lies the key to the path of glory."
 3020006020190,小糸,え、栄光の扉……,T-The path of glory...
 3020006020200,円香,すごい実況,What a commentary.
 3020006020210,透,こけられないじゃん,You can't help it.
@@ -73,8 +70,7 @@ I'd always remind myself of who I'm running for."
 I'd stop running midway."
 0000000000000,白チームキャプテン,"自分は弱いから
 あの時……そうだったから","Because I was weak.
-And because of that...that happened.
-"
+And because of that...that happened."
 3020006020290,小糸,"こ、こんな真剣な人たちと
 戦ってたんだね……","W-We were playing against
 such serious people, huh..."
@@ -95,16 +91,14 @@ I want everyone to run for your 3 other members as well."
 3020006020321,一同,……,...
 3020006020330,透,"やば
 めっちゃ応援したい","Oh man.
-I feel like rooting for them now.
-"
+I feel like rooting for them now."
 3020006020340,小糸,そ、そうだね……,S-Same here...
 3020006020350,円香,んー,Hm.
 3020006020360,雛菜,"雛菜たちも
 バラバラになったけど～？",But Hinana fell apart with everyone too～?
 0000000000000,騎馬戦実況者,"さぁ、始まりました
 猛然と両岸を目指す10騎の武者たち……！","The games have begun!
-10 warriors are competing against one another for both banks...!
-"
+10 warriors are competing against one another for both banks...!"
 3020006020370,小糸,"わ、わたしたち、
 映ってないね……！",I-I don't see us...!
 3020006020380,円香,"まあ……
@@ -143,14 +137,12 @@ from the sweat on their hands."
 3020006020510,小糸,は、走れるよ……！　頑張って……！,K-Keep running...! You can do this...!
 0000000000000,騎馬戦実況者,"これは……！
 黄チームは白チーム側面への体当たりを開始……！","Oh my...!
-Yellow team is flanking the white team...!
-"
+Yellow team is flanking the white team...!"
 3020006020520,円香,…………,...
 3020006020530,透,キャプテン！,Captain!
 3020006020540,雛菜,"あ～……
 手、ほどけちゃうよ～","Ah～...
-Their hands are loosening～
-"
+Their hands are loosening～"
 3020006020550,小糸,…………！　神様……！,"...! God, please...!"
 3020006020551,一同,──────！,──────！
 0000000000000,騎馬戦実況者,"……獲ったぁ！
@@ -161,18 +153,15 @@ snatches yellow team's hat before falling over! "
 3020006020560,小糸,はぁー……！,Pheew...!
 3020006020570,小糸,"緊張した……
 よ、よかったね……！","That was nerve-wracking...
-G-Good for them, huh...!
-"
+G-Good for them, huh...!"
 3020006020580,透,"うん
 面白かった","Yeah.
-It was interesting.
-"
+It was interesting."
 3020006020590,透,やばい,Crazy interesting.
 3020006020600,円香,盛り上がった,It was exciting.
 3020006020610,小糸,"そ、そうだね、なんか
 つい気持ちが入っちゃった……","R-Right?
-Somehow, we felt like rooting for them...
-"
+Somehow, we felt like rooting for them..."
 3020006020620,雛菜,あは～,Aha～
 3020006020630,雛菜,"もうバラバラにならなくて、
 よかったね～","It's great that they won't be 
@@ -184,10 +173,9 @@ Did we appear at all...?"
 3020006020660,円香,見た覚えがない,I don't remember seeing ourselves.
 3020006020670,雛菜,"ん～
 どうだった～？","Hm～
-I wonder～?
-"
+I wonder～?"
 3020006020680,透,わからん,Don't know.
 3020006020690,透,けど、まぁ────,"But, well────"
 3020006020700,透,完敗,Toast to a complete failure.
-info,produce_events/302000602.json,
-Translator,OrangeKabocha,
+info,produce_events/302000602.json,,
+Translator,OrangeKabocha,,

@@ -2,17 +2,14 @@ id,name,text,trans
 0000000000000,プロデューサー,おーい……！,Heey...!
 1020002020010,透,"────
 …………あれ","────
-...oh.
-"
+...oh."
 0000000000000,プロデューサー,おーい、おはよう……！,Heey. Morning...!
 1020002020020,透,"何
 休み？","What,
-off-day today?
-"
+off-day today?"
 0000000000000,プロデューサー,"いやいや……
 まずおはよう、な？","No no...
-Greetings first, alright?
-"
+Greetings first, alright?"
 1020002020030,透,おはようございまーす,Good morning.
 0000000000000,プロデューサー,"はい、おはよう
 ──俺はこれから現場","Right, good morning.
@@ -20,8 +17,7 @@ Greetings first, alright?
 0000000000000,プロデューサー,こっちのバス停からが近くてさ,"It's around the corner from this bus stop, you see."
 1020002020040,透,"おー
 お疲れ様です","Ohh.
-Good work.
-"
+Good work."
 0000000000000,プロデューサー,"──って、あれ？
 遅刻しないのかこの時間って……！？","──Wait, hold on.
 Aren't you going to be late?!"
@@ -39,8 +35,7 @@ You still have about 10 minutes, don't you?"
 1020002020100,透,……なんで,...Why?
 0000000000000,プロデューサー,"なんでって、学校まで透を届けるよ
 遅れないように！","Why, you say? To make sure 
-Toru gets to school on time!
-"
+Toru gets to school on time!"
 1020002020110,透,え……,Eh...
 1020002020120,透,"やばいでしょ、それ
 現場","That's bad news for you, right?
@@ -51,10 +46,9 @@ Making it to the studio."
 1020002020130,透,……あー,...Ahh.
 0000000000000,プロデューサー,"おーい
 風、気持ちいいぞー","Heey.
-The wind feels reaally good.
-"
+The wind feels reaally good."
 1020002020140,透,……,...
 1020002020150,透,ふふっ,Fufu.
 1020002020160,透,間に合うかもじゃん,Maybe I'll make it on time.
-info,produce_events/102000202.json,
-Translator,OrangeKabocha,
+info,produce_events/102000202.json,,
+Translator,OrangeKabocha,,

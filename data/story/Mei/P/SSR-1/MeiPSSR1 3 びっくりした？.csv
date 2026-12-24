@@ -17,7 +17,7 @@ I didn't take a picture, what a mistake～"
 2019004030060,愛依,"今度文化祭があってさ～
 うちら、お化け屋敷やんだよね～","For the coming culture festival～
 Ours is gonna be a haunted house～"
-0,プロデューサー,なるほど……それでか,"I see... so that's it. "
+0,プロデューサー,なるほど……それでか,I see... so that's it. 
 2019004030070,愛依,"いや～……それにしても
 ふ……アハハ……！","Well... even so, heh.. ahaha..!"
 2019004030080,愛依,"さっきのプロデューサーの反応、よすぎたわ～
@@ -38,7 +38,7 @@ don't you think I wouldn't be surprised by that?"
 2019004030130,愛依,"うち、本番でもプロデューサーのこと
 絶対驚かしてみせるし！","Even if it's in the haunted house, I'll definitely spook
 you!"
-0,プロデューサー,よし！　いいだろう！　望むところだ,"Alright! Sounds good! I hope you do. "
+0,プロデューサー,よし！　いいだろう！　望むところだ,Alright! Sounds good! I hope you do. 
 2019004030140,愛依,"勝負勝負～♪
 んじゃ、文化祭来んの、約束ね！","You're on～♪ Then, you're coming to the festival, it's
 a promise!"
@@ -84,7 +84,7 @@ one more time?"
 俺も映画とかゲームでちょっと見た程度だけど","Hm... I've only seen them a little in games and
 movies, however..."
 0,プロデューサー,"ゾンビって今みたいに
-勢いのある感じじゃなかったと思うぞ","I think you had too much energy to seem like a zombie. "
+勢いのある感じじゃなかったと思うぞ",I think you had too much energy to seem like a zombie. 
 2019004030230,愛依,"え？　そうなん？
 そういやうち、ちゃんと見たことないや",Huh? Oh yeah? I haven't really seen much...
 2019004030240,愛依,"どういうのが正しいゾンビなの？ 
@@ -100,7 +100,7 @@ right away, huh? "
 2019004030260,愛依,"マジで！？　じゃあ今日一日
 ずっとそういうカンジで話すわ、覚えたいし！","Really!? Then all day today, I'm going to talk like that
 so I don't forget how!"
-0,プロデューサー,……仕事の後でやろうな,"...let's do that after work. "
+0,プロデューサー,……仕事の後でやろうな,...let's do that after work. 
 0,プロデューサー,道具とか衣装とか、作る物も多いだろうし,"You need props and costumes, there's a lot of stuff
 for you to make after all. "
 2019004030270,愛依,ワイワイやりながらだから、ぜーんぜん！,"Since we'll be chatting and partying the whole time,
@@ -120,5 +120,5 @@ that time to enjoy yourself."
 めっちゃくちゃ驚かせちゃうぞ♪","Alright! With that adjustment, you're going to be
 extremely spooked♪"
 0,プロデューサー,はは、お手柔らかに頼む,"Haha, please take it easy on me. "
-info,produce_events/201900403.json,
-Translator,Batsu,
+info,produce_events/201900403.json,,
+Translator,Batsu,,

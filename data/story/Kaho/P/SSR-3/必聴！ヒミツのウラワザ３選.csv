@@ -8,9 +8,9 @@ The doria? Or maybe the hamburger?"
 2009007040030,果穂,"あたし……
 今日は……大人のカレーとアイスティーをたのみます──！","I'll... be ordering... the grown-up curry and iced tea
 today!"
-0000000000000,プロデューサー,ええっ……！？,"Huh!? "
+0000000000000,プロデューサー,ええっ……！？,Huh!? 
 0000000000000,プロデューサー,……そうか、それで……,...Are you sure with going with that...?
-2009007040040,果穂,はいっ！,"Yes! "
+2009007040040,果穂,はいっ！,Yes! 
 2009007040050,果穂,"『小宮さんはいろんなお仕事に挑戦しててすごいね』って、
 スタッフさんにほめてもらいました！","""You're so amazing for challenging yourself with so
 many jobs, Komiya-san!"" The staff gave me praise!"
@@ -42,20 +42,20 @@ of yours."
 Please watch me, Producer-san...!"
 2009007040110,果穂,いただきます──……っ！,Time to eat──!
 2009007040120,果穂,お水っ、お水……！,Water! Water!
-2009007040130,果穂,──んくっ、んくっ……,"*Glup* *Glup* "
+2009007040130,果穂,──んくっ、んくっ……,*Glup* *Glup* 
 2009007040131,果穂,うぅっ……からい……！,It's... spicy...!
 2009007040140,果穂,"美味しいのに……！
 やっぱり、まだ……あたしには早かったんでしょうか……！","It's tasty! I knew it, I guess it really is still too
 early for me eat this!"
 2009007040150,果穂,でも……でも……！,But...! But...!
-2009007040151,果穂,──はむっ……！,"──*munch* "
+2009007040151,果穂,──はむっ……！,──*munch* 
 0000000000000,プロデューサー,"（３分の１……
 ……そろそろかなぁ）","(She's still one-third's way through it.
 It's only a matter of time now.)"
 0000000000000,プロデューサー,"……果穂
 一度戦い方を変えてみるのはどうだろう？","How about changing the way you fight this for
 this one time, Kaho?"
-2009007040160,果穂,え……？,"Huh? "
+2009007040160,果穂,え……？,Huh? 
 0000000000000,プロデューサー,"強い敵には、ヒーローだって
 いろんな必殺技で挑むだろう？","When heroes challenge strong enemies, they use
 different special moves against them, right?"
@@ -70,7 +70,7 @@ secret move! "
 select,,"メニュー
 貸してくれるか？","Can you lend
 me the menu? "
-select,,休憩しよう！,"Let's take a break! "
+select,,休憩しよう！,Let's take a break! 
 0000000000000,プロデューサー,──ここに、コーヒーフレッシュがある,──Here's some creamer.
 2009007040180,果穂,"？
 それって、コーヒーに入れるやつですよね？","?
@@ -105,7 +105,7 @@ secret move!"
 0000000000000,プロデューサー,"ああ、ちょっとな
 果穂、ヨーグルトは平気か？","Ah, that's right.
 Are you alright with yogurt, Kaho?"
-2009007040280,果穂,は、はい,"Y-Yes. "
+2009007040280,果穂,は、はい,Y-Yes. 
 0000000000000,プロデューサー,"じゃあ大丈夫だと思うんだけど──
 お、あった","Well then, if that's fine with you.
 Oh, right here."
@@ -136,11 +136,11 @@ You're right... It doesn't smell like milk at all."
 大丈夫そうだな？","──Thank goodness.
 Do you like it?"
 2009007040340,果穂,"はいっ！
-ラッシー、スッゴく美味しいです！","Yeah! This lassi is really delicious! "
+ラッシー、スッゴく美味しいです！",Yeah! This lassi is really delicious! 
 2009007040350,果穂,"『ちょうせん』してみてよかったです、
 プロデューサーさんっ！","I'm so happy I was able to do this ""challenge"",
 Producer-san!"
-0000000000000,プロデューサー,休憩しよう！,"Let's take a break! "
+0000000000000,プロデューサー,休憩しよう！,Let's take a break! 
 2009007040360,果穂,"え！？
 で、でも──……",Huh!? B-But...
 0000000000000,プロデューサー,"『挑戦』っていうのは挑むことだ
@@ -179,5 +179,5 @@ You really are amazing! "
 2009007040430,果穂,"それで、アイスティーに『ちょうせん』したら、
 その後もう一回カレーにいどむんです！","After I'm done with my iced tea ""challenge"", I want to
 give the curry challenge a try again too!"
-info,produce_events/200900704.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900704.json,,
+Translator,W0ps (edited by meri),,

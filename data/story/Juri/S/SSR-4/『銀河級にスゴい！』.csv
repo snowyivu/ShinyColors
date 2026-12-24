@@ -49,7 +49,7 @@ you when I get there!"
 着いたよ！　どこにいる？』",Yup! I just got here! Where are you right now?
 3011009030240,樹里,"改札出て左のとこ、
 チョコは？",I'm on the left past the ticket gate. You?
-3011009030250,智代子,『あれ、私も今そのあたりにいて──』,"That's weird. I'm there too. "
+3011009030250,智代子,『あれ、私も今そのあたりにいて──』,That's weird. I'm there too. 
 3011009030260,樹里,"んー……
 見当たらないな",Hmmm... I don't see you here.
 3011009030270,智代子,"『おかしいね……！？
@@ -90,5 +90,5 @@ Seriously ""galactically great!"""
 of an ad of ourselves."
 3011009030500,樹里,"ああ、うん
 ……だな","Oh, yeah. For sure!"
-info,produce_events/301100903.json,
-Translator,,
+info,produce_events/301100903.json,,
+Translator,,,

@@ -1,10 +1,10 @@
 id,name,text,trans
 1017005040010,あさひ,……ふうっ,... Phew!
 1017005040020,あさひ,完璧にできた気がする！,I think I did that perfectly!
-1017005040030,あさひ,…………,"...... "
-0000000000000,プロデューサー,いや……,"No... "
+1017005040030,あさひ,…………,...... 
+0000000000000,プロデューサー,いや……,No... 
 0000000000000,プロデューサー,聞こえたよ,I heard it.
-1017005040040,あさひ,…………,"...... "
+1017005040040,あさひ,…………,...... 
 1017005040050,あさひ,"じゃ、わたしはアイドルになって
 完璧に歌とダンス、やってみたいっす！","Then, I wanna become an idol,
 and sing and dance perfectly!"
@@ -31,11 +31,11 @@ there and keep looking for it... "
 でも、君なら見つけられるかもしれない","──I don't know.
 But I think you'll be able to find it."
 0000000000000,プロデューサー,一緒に、きらきらするものを探しに行こう,"Let's go look for things that sparkle, together."
-1017005040110,あさひ,……きらきら……,".... Sparkle... "
-1017005040120,あさひ,…………,"...... "
-1017005040130,あさひ,んー……,"Mmh... "
+1017005040110,あさひ,……きらきら……,.... Sparkle... 
+1017005040120,あさひ,…………,...... 
+1017005040130,あさひ,んー……,Mmh... 
 1017005040140,あさひ,……よっと,... Hup.
-1017005040150,あさひ,いた……,"Ow... "
+1017005040150,あさひ,いた……,Ow... 
 0000000000000,先生,"……！
 芹沢さん！","...... !
 Serizawa-san!"
@@ -49,11 +49,11 @@ Get away from there!!"
 you do something that stupid... !"
 1017005040180,あさひ,そんなことないっす,That's not what I was doing.
 0000000000000,先生,じゃあ何してたの！,Then what were you doing!?
-1017005040190,あさひ,……,"...... "
+1017005040190,あさひ,……,...... 
 1017005040200,あさひ,フェンスの向こう側に、行ってみたかったっす,I wanted to go to the other side of that fence.
 1017005040210,あさひ,空見てたら、フェンスが邪魔だなって,"When I looked at the sky, I just thought the fence
 was in the way."
-0000000000000,先生,はぁ……,"Haa... "
+0000000000000,先生,はぁ……,Haa... 
 0000000000000,先生,"行きたいのは、わかったわ
 でも、フェンスによじ登るのも越えるのも駄目","I know that you want to go there.
 But, you're not allowed to climb or go over that fence."
@@ -75,14 +75,14 @@ doing the same thing as well."
 0000000000000,先生,"約束して
 もう、フェンスに登らないって","Promise me, alright?
 That you won't ever climb that fence again."
-1017005040250,あさひ,………………,"....... "
+1017005040250,あさひ,………………,....... 
 1017005040260,あさひ,じゃあ、向こうに行くにはどうしたらいっすか？,"Then, how do I get to the other side?"
 1017005040270,あさひ,あっちに行ってみたいっす,I wanna go there.
-0000000000000,先生,────……,"────...... "
+0000000000000,先生,────……,────...... 
 0000000000000,先生,先生、行かないと,I need to go now.
 0000000000000,先生,"あなたも今日のところは屋上禁止です
 さあ、一緒に行きましょう","You're not allowed to go to the rooftop anymore
 for today. Now, let's go back inside together."
-1017005040280,あさひ,…………,"...... "
-info,produce_events/101700504.json,
-Translator,Rinka,
+1017005040280,あさひ,…………,...... 
+info,produce_events/101700504.json,,
+Translator,Rinka,,

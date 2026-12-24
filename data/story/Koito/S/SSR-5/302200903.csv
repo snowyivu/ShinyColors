@@ -22,7 +22,7 @@ They are displayed now."
 3022009030140,透,……おー,Ohー
 3022009030150,透,"やばいね
 これ",That's kinda cool.
-3022009030160,小糸,う、うん……,"Y-yeah. "
+3022009030160,小糸,う、うん……,Y-yeah. 
 3022009030170,小糸,"ひ、雛菜ちゃんが描いた透ちゃん
 すごい目立ってるよね……","T-The drawing Hinana made with you in it, Toru-chan
 It really stands out, doesn't it...?"
@@ -82,5 +82,5 @@ You really think so....?"
 3022009030530,小糸,"透ちゃんがそう言うなら
 そうなのかも……！","If you say so, Toru-chan
 then maybe it really is...!"
-info,produce_events/302200903.json,
-Translator,lei,
+info,produce_events/302200903.json,,
+Translator,lei,,

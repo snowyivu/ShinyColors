@@ -12,7 +12,7 @@ select,,頑張れ、ヒーロー！,"Do your best, hero!"
 4009001000220020,果穂,"はいっ！　燃えてこそヒーローです！
 みんなの笑顔のために……頑張ってきますっ！","Yeah! A hero has to get fired up!
 For the sake of everyone's smiles... I'll do my best!"
-0,プロデューサー,（燃えるようなやる気が見える……！）,"(I can really see her fiery determination!) "
+0,プロデューサー,（燃えるようなやる気が見える……！）,(I can really see her fiery determination!) 
 4009001000220030,果穂,"そうですねっ！失敗してたら、ヒーローにはなれません！
 みんなに、カッコいいところを見せてきますっ！","You're right! If I mess up, I won't be able to become a
 hero! I want to show everyone how cool I am!"
@@ -22,5 +22,5 @@ hero! I want to show everyone how cool I am!"
 I'll make sure to do my best so that everyone
 can smile!"
 0,プロデューサー,（順調にいけそうだな）,(Looks like that went pretty well.)
-info,produce_communication_cheers/400900100022.json,
-Translator,六しっくすP,
+info,produce_communication_cheers/400900100022.json,,
+Translator,六しっくすP,,

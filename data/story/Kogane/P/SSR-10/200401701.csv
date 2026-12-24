@@ -81,7 +81,7 @@ when I was little."
 宇宙一のアイドルば目指すとは変わらんばってん……","Of course, my goal of bein' real amazin'──
 Of bein' the best idol in the universe ain't 
 changed, but......"
-0000000000000,プロデューサー,なるほどな,"I understand. "
+0000000000000,プロデューサー,なるほどな,I understand. 
 0000000000000,プロデューサー,だったら恋鐘は、辿りついた側として……,"Then, as someone who's already reached her 
 destination......"
 0000000000000,プロデューサー,"この曲を、今まさに頑張って、もがいている人に向けて
@@ -95,7 +95,7 @@ and doing their best right now. "
 2004017010270,恋鐘,"あんまり考えすぎとったら、
 パスタの冷めてしまうばい～","If I think about it too hard, 
 my pasta'll get cold〜"
-2004017010280,恋鐘,うまかもんは、温っかうちに食べんばね～！,"Tasty food oughta be eaten while it's warm! "
+2004017010280,恋鐘,うまかもんは、温っかうちに食べんばね～！,Tasty food oughta be eaten while it's warm! 
 0000000000000,店員,"ありがとうございました～！
 お会計は──","Thank you very much!
 Here's your check──"
@@ -123,5 +123,5 @@ No, everyone that's lovingly chasin' their dreams──)"
 to do〜 Do your best〜 Give it your all〜'......)"
 2004017010390,恋鐘,…………,............
 2004017010400,恋鐘,（本当に、そいでよかやろか……？）,(Is that really good enough......?)
-info,produce_events/200401701.json,
-Translator,laynie,
+info,produce_events/200401701.json,,
+Translator,laynie,,

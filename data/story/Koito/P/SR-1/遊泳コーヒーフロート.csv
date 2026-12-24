@@ -65,16 +65,14 @@ I'll order a pancake set too and..."
 0,プロデューサー,……………………,...
 2022003110150,小糸,"…………？
 プロデューサーさん？","......?
-Producer-san?
-"
+Producer-san?"
 0,プロデューサー,"いや、やっぱり
 コーヒーフロートにしようかな","No, on second thought
 I'll go for the coffee float."
 2022003110160,小糸,……！,......!
 0,プロデューサー,"どうした、小糸
 そんなに驚いた顔して","What's the matter, Koito?
-You have a surprised look on your face.
-"
+You have a surprised look on your face."
 2022003110170,小糸,"い、いえ……！
 なんでもないです……！","N-no...!
 It's nothing...!"
@@ -105,5 +103,5 @@ T-That's right...!"
 2022003110260,小糸,"プロデューサーさんも
 いつも頑張ってますもんね……！","And for Producer-san
 who's always working hard, too...!"
-info,produce_events/202200311.json,
-Translator,pyon,
+info,produce_events/202200311.json,,
+Translator,pyon,,

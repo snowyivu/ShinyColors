@@ -4,8 +4,7 @@ id,name,text,trans
 Somewhere."
 0000000000000,プロデューサー,"……
 映画館に来てた人たちか？","...
-Those people you met at the cinema?
-"
+Those people you met at the cinema?"
 1020004060020,透,うん,Yep.
 0000000000000,プロデューサー,"はは、それは……
 架空の人たちじゃないんだろ？","Haha, are you sure...
@@ -22,8 +21,7 @@ out there────"
 If... a signboard with me on it gets constructed here."
 1020004060050,透,"ここ潰した看板
 私の看板","A signboard with me on it.
-To replace this tattered, old signboard.
-"
+To replace this tattered, old signboard."
 0000000000000,カメラマン,"そう……いい表情……
 そのまま少し横向こうか……そう────","That's it... That's a good expression...
 Would you look a little this way... That's it────"
@@ -85,8 +83,7 @@ She would have rejected it. Without a doubt."
 1020004060160,透,……,...
 1020004060170,透,"欲しい
 もっと","I want more
-of that.
-"
+of that."
 0000000000000,プロデューサー,"……でも、そういうことだよな
 未来って","...But that's how it is, right?
 Things like ""the future""."
@@ -105,5 +102,5 @@ I'm fine with that."
 1020004060210,透,"知りたくないから
 ラストのことは","I don't really wanna know.
 About what happens at the end."
-info,produce_events/102000406.json,
-Translator,OrangeKabocha,
+info,produce_events/102000406.json,,
+Translator,OrangeKabocha,,

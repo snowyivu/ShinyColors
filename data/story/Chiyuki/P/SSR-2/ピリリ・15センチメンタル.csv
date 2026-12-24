@@ -53,7 +53,7 @@ What's been going on with you recently?"
 余計なご心配をおかけしてしまって……",...I'm sorry for making you worry needlessly...
 2016007020170,千雪,……実は、歌のレッスンで,"...Actually, during the singing lesson, "
 2016007020180,千雪,"トレーナーさんから、もっと気持ちを込めるようにと
-ご指導をいただいたんです","The trainer instructed me to put more emotion into my singing. "
+ご指導をいただいたんです",The trainer instructed me to put more emotion into my singing. 
 2016007020190,千雪,"それで、詞の内容を自分なりに理解しようとして
 色々と試してたんですけど……","As such, I've been trying out various things to understand the contents of the lyrics, but..."
 0000000000000,プロデューサー,……そうか……,...I see.
@@ -83,7 +83,7 @@ select,,それこそ……,That's...
 私、やってみますね……！","Producer-san, thank you so much! I'll try it out...!"
 0000000000000,プロデューサー,無理に詞のことだけを考えなくてもさ,You don't have to think so hard about the lyrics.
 0000000000000,プロデューサー,"もっと自然に、千雪なりの気持ちを
-込めてみればいいんじゃないか？","Wouldn't it be more natural for it to be filled with your own feelings? "
+込めてみればいいんじゃないか？",Wouldn't it be more natural for it to be filled with your own feelings? 
 0000000000000,プロデューサー,"……なんて
 あんまり俺が偉そうに言えることじゃないけどな",...Or something like that. Though I'm not really in any position to say that.
 2016007020250,千雪,いえ……,No...
@@ -126,5 +126,5 @@ With those feelings, huh..."
 ならよかった。頑張ってくれよ、千雪！","Ohh...! That's good to hear.
 Do your best, Chiyuki!"
 2016007020370,千雪,……はいっ,...I will.
-info,produce_events/201600702.json,
-Translator,cloverbunz,
+info,produce_events/201600702.json,,
+Translator,cloverbunz,,

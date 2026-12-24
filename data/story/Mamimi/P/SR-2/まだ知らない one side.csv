@@ -15,8 +15,7 @@ touch in it, so I tried a lot of things."
 0000000000000,プロデューサー,…………,......
 2005005010050,摩美々,"プロデューサー？
 どうかしましたかぁ？","Producer?
-Is something bothering you?
-"
+Is something bothering you?"
 2005005010060,摩美々,"……あ、もしかしてー
 勝手に事務所にあったものをいじったこと、怒ってます？","Oh, wait. Could it be that you're angry that I messed 
 up things lying around in the office without asking 
@@ -101,5 +100,5 @@ What if you got swamped by your fans?"
 2005005010240,摩美々,"ふふー、そんなに心配なら
 プロデューサーもついてきたらどうですかぁ？","Fufu, if you're that worried,
 then why not tag along with me?"
-info,produce_events/200500501.json,
-Translator,,
+info,produce_events/200500501.json,,
+Translator,,,

@@ -9,7 +9,7 @@ Nichika, let go──"
 0000000000000,プロデューサー,"────ええ、ありがとうございます！
 それではまた……はい、失礼いたします……！","──Oh, thank you so much!
 That's all then, so see you... Yes, if you'll excuse me...!"
-7024001010020,にちか,────────！,"──! "
+7024001010020,にちか,────────！,──! 
 0000000000000,プロデューサー,"……ははっ、うん
 いけるぞ、次に……！","....Haha, yeah.
 We're gonna go on to the next...!"
@@ -33,5 +33,5 @@ as I can starting now──"
 甘いんじゃないですかね、全然…………","She's right, thinking going on ""just like this"" will
 be enough in the future, is far too naive..."
 7024001010090,にちか,優勝するんだから…………,"After all, we've still got to win..."
-info,produce_events/702400101.json,
-Translator,alice,
+info,produce_events/702400101.json,,
+Translator,alice,,

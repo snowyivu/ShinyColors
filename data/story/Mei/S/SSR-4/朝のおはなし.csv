@@ -2,21 +2,21 @@ id,name,text,trans
 3019008020010,愛依,"──あれっ
 鍵、開いてる……？","──Huh?
 The door's, unlocked... ?"
-3019008020020,愛依,おはようございまーす……,"Good morniiing... "
+3019008020020,愛依,おはようございまーす……,Good morniiing... 
 3019008020030,愛依,"……？
 誰もいない……","...... ?
 No one's here... "
 3019008020040,愛依,！,!
-3019008020050,あさひ,すー……すー……,"Zzz... Zzz... "
+3019008020050,あさひ,すー……すー……,Zzz... Zzz... 
 3019008020060,愛依,あさひちゃーん……？,Asahi-chaaan... ?
-3019008020070,愛依,あ……寝てる……,"Ah... she's asleep... "
+3019008020070,愛依,あ……寝てる……,Ah... she's asleep... 
 3019008020080,愛依,"こんな朝早くからどしたん
 ってか、いつからいたんだろ…………","What's she doing here so early?
 And anyway, how long has she been here... "
 3019008020090,愛依,"台本…………
 あ、ミュージカルのか～","A script... 
 Ah, for the musical～"
-3019008020100,あさひ,ん……ん～……,"Mmm... hmmm～.... "
+3019008020100,あさひ,ん……ん～……,Mmm... hmmm～.... 
 3019008020110,あさひ,"う、うーん……
 あれ、愛依ちゃん……？","Ngh, uuuuh... 
 Huh, Mei-chan... ?"
@@ -38,12 +38,12 @@ It's not tough."
 3019008020190,愛依,"お！？　さすが～
 楽しくやれてるんだ","Oh!? That's just like you～
 You're having fun with it."
-3019008020200,あさひ,楽しく……,"Fun... "
+3019008020200,あさひ,楽しく……,Fun... 
 3019008020210,あさひ,"そっすね
 バーレッスンは楽しいっす","Yeah.
 The barre lessons are fun."
 3019008020220,愛依,ん？　他のことは？,Hmm? What about the other stuff?
-3019008020230,あさひ,…………,"...... "
+3019008020230,あさひ,…………,...... 
 3019008020240,あさひ,……よくわかんないっす,... I don't really get it.
 3019008020250,愛依,"……そっか～
 先生からなんか言われた？","... I see～
@@ -90,7 +90,7 @@ Maybe... possibly.. it could work... sorta?"
 あさひちゃんにも別のスイッチがあるのかもしんない","Drinking water is my switch,
 but maybe you have a different switch, Asahi-chan."
 3019008020450,愛依,それ、見つけてみるのはどう！？,Why don't you try finding it!?
-3019008020460,あさひ,スイッチ……,"A switch... "
+3019008020460,あさひ,スイッチ……,A switch... 
 3019008020470,愛依,"いや、ごめんね！　なんか適当に言っちゃって……！
 マジ、気にしないでいいからね！","Never mind, sorry! I was just saying whatever came
 to mind... ! You can totally forget about it, okay!"
@@ -125,5 +125,5 @@ You didn't drink──"
 板についてください──！","Straylight,
 please get onstage──!"
 3019008020581,一同,はい──！,Yes──!
-info,produce_events/301900802.json,
-Translator,Rinka,
+info,produce_events/301900802.json,,
+Translator,Rinka,,

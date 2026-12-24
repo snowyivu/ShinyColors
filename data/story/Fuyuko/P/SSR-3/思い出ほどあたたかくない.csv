@@ -68,13 +68,13 @@ but I think it's important to come to say thanks too."
 0000000000000,プロデューサー,"──……年末詣、
 冬優子が知っててくれて俺は助かったよ","──... So I'm thankful that you
 knew about Nen-matsumode, Fuyuko."
-2018007040210,冬優子,──……,"──...... "
+2018007040210,冬優子,──……,──...... 
 2018007040220,冬優子,"……今知ったばっかりのくせに、
 言うじゃない","... For someone that just heard about it,
 that's pretty well said."
 0000000000000,プロデューサー,ははは……！,Hahaha... !
-2018007040230,冬優子,────……,"────...... "
-0000000000000,プロデューサー,────……,"────...... "
+2018007040230,冬優子,────……,────...... 
+0000000000000,プロデューサー,────……,────...... 
 0000000000000,プロデューサー,…………行くか？,... Shall we get going?
 2018007040240,冬優子,──ええ,──Yeah.
 0000000000000,プロデューサー,"──
@@ -113,7 +113,7 @@ I think you did a pretty good job this year."
 そんなふうには間違っても言えないけど","... By no means can I say it went as expected,
 or that it was fun, or easy, but... "
 2018007040350,冬優子,……濃かった、かしら,"... It was intense, I guess."
-0000000000000,プロデューサー,──……,"──...... "
+0000000000000,プロデューサー,──……,──...... 
 2018007040360,冬優子,"味わい切るのに時間と労力がかかって──
 ……だからお腹いっぱい。そんな感じ","It took a lot of time and work to savor it all──
 ... So I feel satiated. Kind of like that."
@@ -137,5 +137,5 @@ Producer-san♡"
 ... And, thanks."
 2018007040420,冬優子,よろしい,Very well.
 2018007040430,冬優子,……ふふ,... Hehe.
-info,produce_events/201800704.json,
-Translator,Rinka,
+info,produce_events/201800704.json,,
+Translator,Rinka,,

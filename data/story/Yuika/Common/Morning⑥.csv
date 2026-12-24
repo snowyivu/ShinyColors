@@ -1,6 +1,5 @@
 id,name,text,trans
-0000000000000,プロデューサー,どうした結華、なんか暗くないか？,"What's wrong, Yuika? You seem down.
-"
+0000000000000,プロデューサー,どうした結華、なんか暗くないか？,"What's wrong, Yuika? You seem down."
 1007001000610010,結華,グッズにゲームに、ちょっと色々買いすぎてね……,"Between merch and video games, I spent a bit more
 than I should've..."
 1007001000610020,結華,……金欠に、なっちゃったんだ……,"...For the time being, I'm totally broke."
@@ -9,8 +8,7 @@ select,,"使ってなくなるのは
 しょうがない","For now you can
 enjoy what you
 already bought."
-select,,それはつらいな,"That's rough.
-"
+select,,それはつらいな,"That's rough."
 select,,何買ったんだ？,"What did you
 buy?"
 1007001000610030,結華,"……その通りだね。大事なこと忘れてたよ
@@ -30,5 +28,5 @@ the fight against any material temptation..."
 It's not anything you need to be worrying about."
 1007001000610080,結華,流行りものを少々、みたいな感じかな,"Just some stuff that's been popular lately, I guess. "
 0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
-info,produce_communications/100700100061.json,
-Translator,Belvera,
+info,produce_communications/100700100061.json,,
+Translator,Belvera,,

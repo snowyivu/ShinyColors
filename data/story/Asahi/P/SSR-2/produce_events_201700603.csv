@@ -40,7 +40,7 @@ There's a plane comin'...!"
 身体、冷やさないように","--Guess I'll head back then.
 Don't catch a cold."
 2017006030120,あさひ,はいっすー,Okayー
-0000000000000,プロデューサー,──おっと！？,"--Whoa!? "
+0000000000000,プロデューサー,──おっと！？,--Whoa!? 
 0000000000000,プロデューサー,……はぁ……あさひか,...Huh... It's just Asahi.
 0000000000000,プロデューサー,"また領土が広がってるんじゃないか……？
 こんなに散らかしていいなんて言ってないぞ……","Has she spread out again...? I don't remember saying 
@@ -48,7 +48,7 @@ you could make such a mess..."
 0000000000000,プロデューサー,"──なんだこれ
 写真……こんなに吊るして……",What is this? Photos... hanging like this...
 0000000000000,プロデューサー,────あ……,Ah...
-0000000000000,プロデューサー,あの時のか,"Is this from that time? "
+0000000000000,プロデューサー,あの時のか,Is this from that time? 
 0000000000000,プロデューサー,じゃあこれって────,So then this means────
 2017006030130,あさひ,よ────,Y-yeah────
 0000000000000,プロデューサー,"──空をつくってたのか
@@ -56,7 +56,7 @@ you could make such a mess..."
 2017006030140,あさひ,"お疲れ様っす
 プロデューサーさん","Good work, Producer!"
 2017006030150,あさひ,空、またつかまえてきたっすよ！,I've captured the sky once more!
-0000000000000,プロデューサー,お、おう……！,"O-oh...! "
+0000000000000,プロデューサー,お、おう……！,O-oh...! 
 0000000000000,プロデューサー,いや、あの────,"No, um────"
 2017006030160,あさひ,……？,......？
 0000000000000,プロデューサー,"いや……
@@ -77,5 +77,5 @@ its way..."
 言いたいことは色々あるけど",Hehe...I want to say a lot but...
 0000000000000,プロデューサー,"この空を……
 狭めるわけには、いかないんだよな────","This sky... I can't bring myself to limit it, can I..."
-info,produce_events/201700603.json,
-Translator,Dee,
+info,produce_events/201700603.json,,
+Translator,Dee,,

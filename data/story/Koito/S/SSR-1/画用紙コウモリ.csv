@@ -71,7 +71,7 @@ snacks and eat them together while chatting..."
 なんだけど……","And we use the dice to decide what we chat about? 
 Or something like that..."
 3022004010360,透,あー、うん,Ahー Sure.
-3022004010370,透,いいね,"Sounds like fun. "
+3022004010370,透,いいね,Sounds like fun. 
 3022004010380,透,楽しみ,I'm in.
 3022004010390,小糸,…………！,...!
 3022004010400,小糸,"そ、そうだよね……！
@@ -103,5 +103,5 @@ I can see what you're up to, you know."
 Or here might be better...!"
 3022004010530,小糸,……ハロウィンパーティーかぁ……,"...A Halloween party, huh..."
 3022004010540,小糸,えへへ……,Ehehe...!
-info,produce_events/302200401.json,
-Translator,pyon,
+info,produce_events/302200401.json,,
+Translator,pyon,,

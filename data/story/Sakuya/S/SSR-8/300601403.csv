@@ -43,7 +43,7 @@ produce_events30060140336,摩美々,"ちょっとカメラマンさんー
 You're acting kinda pushy."
 produce_events30060140337,結華,だって需要は満たしていかなきゃじゃん……！,"But like, you gotta meet that fan demand, right...!"
 produce_events30060140338,摩美々,狙いすぎるのはちょっとー,I don't wanna pander.
-produce_events30060140339,結華,そこはいい具合にやるって！,"But this is such a great fan service opportunity! "
+produce_events30060140339,結華,そこはいい具合にやるって！,But this is such a great fan service opportunity! 
 produce_events30060140340,摩美々,どうだかねー,Dunno about that one...
 produce_events30060140343,進行管理,"──あ！
 みなさん、おはようございます！","──Oh! 
@@ -113,5 +113,5 @@ Please do take my arms, honeys. "
 produce_events300601403123,摩美々＆結華,……！,......!
 produce_events300601403125,摩美々＆結華,────,"Mamimi: Fufu.
 Yuika: Okay, my adorable darling!"
-info,produce_events/300601403.json,
-Translator,Belvera,
+info,produce_events/300601403.json,,
+Translator,Belvera,,

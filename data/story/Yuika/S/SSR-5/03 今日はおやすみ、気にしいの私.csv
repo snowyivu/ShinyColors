@@ -64,7 +64,7 @@ so don't worry!"""
 4001024080440,恋鐘,"はい……！　もう……このまま……
 こいば、くわえていくとよ～～～！！","Alright...! There ain't... much time... 
 Just get goin', and eat this on the way～!"
-4001024080450,霧子,い……いっへいあ…………,"Sh... Shee yuw... "
+4001024080450,霧子,い……いっへいあ…………,Sh... Shee yuw... 
 4001024080460,霧子,"……
 いってきます……！","...... 
 See you later...!"
@@ -101,5 +101,5 @@ but... """
 3007010030530,結華,"知ーらないっ
 ──おやすみ！","I don't care anymore!
 ──Good night!"
-info,produce_events/300701003.json,
-Translator,"Rinka, Lewdacriz",
+info,produce_events/300701003.json,,
+Translator,"Rinka, Lewdacriz",,

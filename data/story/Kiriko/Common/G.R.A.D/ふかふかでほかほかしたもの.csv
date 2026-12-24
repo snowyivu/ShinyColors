@@ -58,7 +58,7 @@ If I... couldn't even..."
 1008003090130,霧子,"なんにもつくれなかったりしたら…………って…………
 ほんとは……","If I couldn't even make anything of it... that's...
 The truth is... I..."
-1008003090140,霧子,ほんとは…………すごく…………────,"I'd be... really... "
+1008003090140,霧子,ほんとは…………すごく…………────,I'd be... really... 
 0000000000000,プロデューサー,"はは、霧子もパン、もらっていいんだ
 ──もし、なんにもつくれなかったとしても","Haha, you can receive bread too, Kiriko.
 ──Even if, you couldn't make anything."
@@ -103,5 +103,5 @@ those bandages, aren't you?"
 はい……プロデューサーさん…………","Yes...
 Yes... Producer-san..."
 1008003090210,霧子,はい…………,Yes...
-info,produce_events/100800309.json,
-Translator,Rinka,
+info,produce_events/100800309.json,,
+Translator,Rinka,,

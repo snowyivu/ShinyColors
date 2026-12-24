@@ -3,7 +3,7 @@ id,name,text,trans
 3025007030020,美琴,"ギモーヴか、クッキーか……
 フィナンシェ……","I could go with guimauve, or cookies...
 Or maybe financiers..."
-3025007030030,にちか,色々ありますね……！,"There's so much variety...!        "
+3025007030030,にちか,色々ありますね……！,There's so much variety...!        
 3025007030040,美琴,うん、そうだね,"Mm, there is."
 3025007030050,美琴,"バレンタインの時よりも、
 選択肢が多いかも","Compared to Valentine's Day, it feels like there's a
@@ -94,5 +94,5 @@ That's good to hear."
 今日の分は今日しっかりクリアしないと","Whether it's cake or practice, you need to make sure
 you finish the day's share before that day is over."
 3025007030510,美琴,ね？,Isn't that right?
-info,produce_events/302500703.json,
-Translator,Belvera,
+info,produce_events/302500703.json,,
+Translator,Belvera,,

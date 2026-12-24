@@ -51,5 +51,5 @@ id,name,text,trans
 4001011090180,透,"……ん？
 やってみなきゃでしょ？","...Hm? You just have to do it, right?"
 4001011090190,透,虹がかかるかどうか,If you want to make a rainbow?
-info,game_event_communications/400101109.json,
-Translator,,
+info,game_event_communications/400101109.json,,
+Translator,,,

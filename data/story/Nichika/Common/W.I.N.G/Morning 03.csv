@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お、にちか
+宿題終わったのか","Oh, Nichika.
+Finished your homework?"
+1024001000310010,にちか,"えっ、はい……
+終わりましたけど────","Huh? Yeah...
+I did, but────"
+1024001000310020,にちか,"なんかそういう感じ、
+おじさんぽくてやばいですよ！","You sound like such an old man
+when you say that, oh my god!"
+0000000000000,プロデューサー,────えっ,────Huh?
+select,,よ、容赦ないな！,Y-You don't hold back!
+select,,"いや、偉いな
+と言おうと思って","No, I was going to tell you,
+""Good job."""
+select,,やばいかな……,Is it that bad...?
+1024001000310030,にちか,"えっ？
+そうですかね","Huh?
+Do you think so?"
+0000000000000,プロデューサー,う、うん……,Y-Yeah...
+1024001000310040,にちか,"プロデューサーさん、たぶん
+可愛い寄りでセルフプロデュースしてった方がいいなって！","Producer-san, I was thinking
+you should probably self-produce with a cuter image!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001000310050,にちか,"うわー
+めちゃめちゃおじさんじゃないですかー！","Wowー!
+That's such an old-man thing to sayー!"
+0000000000000,プロデューサー,そ、そうか……,I-Is it...?
+1024001000310060,にちか,はい,Yep.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001000310070,にちか,知らないですけど……,"I dunno, though..."
+1024001000310080,にちか,"プロデューサーなんだし、
+そういうの敏感な方がいいと思います……！","You're a producer, aren't you?
+I think you should be more aware of that stuff...!"
+0000000000000,プロデューサー,お、おう……,Y-Yeah...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100031.json,,
+Translator,eDen,,

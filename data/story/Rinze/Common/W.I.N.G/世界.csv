@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,"ついに『W.I.N.G.』で優勝か……
 初めて会ったときの約束、果たすことができたな","We've finally won W.I.N.G... 
 I was able to fulfill the promise I made to you when we first met."
@@ -119,5 +119,5 @@ There's so much more... so much more for us to experience now."
 0000000000000,プロデューサー,こちらこそよろしくな。凛世,"It's been a joy to know you, Rinze."
 6012001090250,凛世,"はい……！　ふつつかものですが
 末永く、お頼み申し上げます。プロデューサーさま","Yes...! Despite my inexperience... I shall wish to work with you for years to come, Producer-sama."
-info,produce_events/601200109.json,
-Translator,alice,
+info,produce_events/601200109.json,,
+Translator,alice,,

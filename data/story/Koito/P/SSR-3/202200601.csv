@@ -42,7 +42,7 @@ Hey, Fukumaru-san!"
 2022006010110,小糸,え…………,Uh...
 0000000000000,クラスメイトB,福丸さんっていつも成績いいよね？,"You always get good grades don't you, Fukumaru-san?"
 2022006010120,小糸,…………────,......──
-2022006010130,小糸,……ってことがあって,"...It went something like that. "
+2022006010130,小糸,……ってことがあって,...It went something like that. 
 0000000000000,プロデューサー,なるほどな,I see.
 2022006010140,小糸,"みんな学校でも有名で……
 昔からそうなんですけど","Everyone's famous around school...
@@ -88,7 +88,7 @@ So what is it you want to do?"
 それを、まずは教えてくれ","It's okay if you can't put it into words yet, 
 but please let me know when you can."
 2022006010210,小糸,は、はい……！,O-Okay...!
-2022006010220,小糸,わたしは────……,"I─...! "
+2022006010220,小糸,わたしは────……,I─...! 
 0000000000000,プロデューサー,"レッスンも、勉強も
 一生懸命やってくれてるし……","In lessons and with your studies, 
 you're giving it your all!"
@@ -128,5 +128,5 @@ Ready to go?"
 2022006010320,小糸,"よろしくお願いします
 プロデューサーさん……！","I'll be in your care, 
 Producer-san...!"
-info,produce_events/202200601.json,
-Translator,pyon,
+info,produce_events/202200601.json,,
+Translator,pyon,,

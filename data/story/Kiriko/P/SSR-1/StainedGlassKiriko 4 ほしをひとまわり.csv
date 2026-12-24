@@ -17,7 +17,7 @@ As I thought, it's hard to see Lepus from the city..."
 0000000000000,プロデューサー,"俺は大丈夫だ
 …………はぁー！",I'm fine... Haa!
 0000000000000,プロデューサー,"霧子もどうだ？
-伸びをすると気持ちいいぞ","What about you Kiriko? It feels great to stretch. "
+伸びをすると気持ちいいぞ",What about you Kiriko? It feels great to stretch. 
 2008004040050,霧子,ふふっ……はい……,Heheh... Yes...
 2008004040051,霧子,──んっ……んーっ……！,──Hm... Hmm...!
 0000000000000,プロデューサー,──ふぅ……,──Phew...
@@ -144,5 +144,5 @@ Ah, but──"
 今日……２回目です……",Heheh... It's the second time... today...
 2008004040420,霧子,"またまた……おかえりなさい……
 プロデューサーさん……！","Once again... ""Welcome back""... Producer-san...!"
-info,produce_events/200800404.json,
-Translator,,
+info,produce_events/200800404.json,,
+Translator,,,

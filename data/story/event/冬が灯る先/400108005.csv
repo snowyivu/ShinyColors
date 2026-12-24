@@ -6,7 +6,7 @@ towels.)"
 4001080050040,灯織,（────でも……）,(────But...)
 4001080050050,ルカ,…………,......
 4001080050060,灯織,（もう、私の顔なんて見たくないかもしれない）,(She probably never wants to see my face again.)
-4001080050070,灯織,……っ…………,"...... "
+4001080050070,灯織,……っ…………,...... 
 4001080050080,灯織,"（あの時スタッフさんに、『落とし物です』って
 届けた方がよかった？　今からでも──）","(Was it better to have passed this to the staff 
 there, and told them someone had lost it. 
@@ -142,5 +142,5 @@ And we're in the same agency and stuff!"
 4001080050790,美琴,それなら──……よかった,Then──......I'm glad.
 4001080050800,美琴,（──『よかった』）,"(──""I'm glad."")"
 4001080050810,美琴,（……本当に？）,(......Really?)
-info,game_event_communications/400108005.json,
-Translator,,
+info,game_event_communications/400108005.json,,
+Translator,,,

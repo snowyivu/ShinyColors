@@ -5,7 +5,7 @@ forest who summoned me here."
 0000000000000,プロデューサー,"みんなに呼び出された
 わけじゃないのかもしれないって","So it seems none of you are the reason
 I'm here after all. "
-0000000000000,プロデューサー,図書館で教えてもらったよ,"That's what we figured out at the library. "
+0000000000000,プロデューサー,図書館で教えてもらったよ,That's what we figured out at the library. 
 4001029060010,雛菜,"へ～
 そうなんだ","Eh～
 So that's what happened."
@@ -63,7 +63,7 @@ Is it yummy～?"
 0000000000000,プロデューサー,"ああ、みんなの口に
 合うかはわからないけど","Ah, I don't know if it'll fit everyone's tastes,"
 0000000000000,プロデューサー,"結構甘いやつだから、
-みんなも好きじゃないかな","but they're pretty sweet. I think you might like it. "
+みんなも好きじゃないかな",but they're pretty sweet. I think you might like it. 
 0000000000000,プロデューサー,──はい、どうぞ,Here you go.
 4001029060200,小糸,"ぴぇ……！
 い、いいんですか……？","Pyah...!
@@ -101,9 +101,9 @@ world, right?"
 4001029060350,円香,"だったら、呼び出したのは
 このアメとかいうやつだったんじゃないの",So what we summoned was actually these candies?
 4001029060360,円香,"やたらかさばるおまけも
-付いてきたけど","...It just came with a bulky extra. "
+付いてきたけど",...It just came with a bulky extra. 
 0000000000000,プロデューサー,………………,......
-4001029060370,透,あー,"Ah. "
+4001029060370,透,あー,Ah. 
 4001029060380,透,"じゃ
 成功じゃん","So, it was a success. "
 4001029060390,円香,………………,......
@@ -152,14 +152,14 @@ I'll make sure to use it. "
 呼び出さしめる魔法』","""A spell that calls forth what you desire from the 
 nearest point in the material world”"
 4001029060530,透,なんだって,...is what it says.
-0000000000000,プロデューサー,……うん,"...Right. "
+0000000000000,プロデューサー,……うん,...Right. 
 4001029060540,透,"だから、えっと……
 ……あれ、わかんなくなってきた","So, uh... 
 ...I didn't get that before. "
 4001029060550,透,"あっちの世界？　じゃなくて
 こっちの世界にいたのかも","It's not from the other world, 
 it was from this world."
-4001029060560,透,最初から,"From the very start. "
+4001029060560,透,最初から,From the very start. 
 0000000000000,プロデューサー,…………,......
 0000000000000,プロデューサー,え────……,Ehhh...
 0000000000000,プロデューサー,"……そういえば
@@ -170,6 +170,6 @@ Earlier, before I woke up in the classroom,"
 ふふっ","...Ahー
 Fufu."
 4001029060580,透,それなら、グー,If that's the case then―
-4001029060590,透,大成功,"It was a huge success. "
-info,game_event_communications/400102906.json,
-Translator,pyon,
+4001029060590,透,大成功,It was a huge success. 
+info,game_event_communications/400102906.json,,
+Translator,pyon,,

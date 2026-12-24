@@ -41,12 +41,10 @@ Shut up...you bird...──────"
 と",Boom...
 4001032010120,透,"轟く
 砲弾の音","The sound of a cannon 
-roars through.
-"
+roars through."
 4001032010130,透,"波間にひしめく
 荒くれ者たちの声","Rambunctious voices rumbling amid 
-the overlapping waves.
-"
+the overlapping waves."
 4001032010140,透,"ひるがえる
 海賊旗",A pirate flag billows.
 4001032010150,透,"────
@@ -58,12 +56,10 @@ And suddenly, the sea fell into our hands."
 Toru has a parrot at home now...?"
 4001032010180,透,"うん
 え","Yep.
-Eh?
-"
+Eh?"
 4001032010190,透,"うん
 親戚が、旅行行ってる間","Yeah.
-Until my relatives return from their trip.
-"
+Until my relatives return from their trip."
 4001032010200,雛菜,"預かってるってこと～？
 オウムって真似するやつか～","Does that mean that they've entrusted it to you～?
 Parrots are the ones that mimic people, right～"
@@ -85,8 +81,7 @@ Couldn't get along with it."
 That's awful～!"
 4001032010270,円香,"そう？
 ほんとにのろのろしてるんじゃない","Really?
-I bet you were actually lazing around.
-"
+I bet you were actually lazing around."
 4001032010280,透,あー……,Ahh...
 4001032010290,透,"え
 休みだし","Eh.
@@ -283,5 +278,5 @@ What does that even mean."
 0000000000000,オウム,オキロ！,WAKE UP!
 4001032010800,透,…………,......
 4001032010810,透,黙れ、鳥────,"Shut up, bird────"
-info,game_event_communications/400103201.json,
-Translator,OrangeKabocha,
+info,game_event_communications/400103201.json,,
+Translator,OrangeKabocha,,

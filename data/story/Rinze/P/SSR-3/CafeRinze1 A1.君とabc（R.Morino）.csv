@@ -121,7 +121,7 @@ It would appear so..."
 0000000000000,プロデューサー,もうそんな時期なんだなぁ,"It's already that time of the year, huh."
 0000000000000,プロデューサー,"子どもの頃さ、このセミが鳴くと
 『全然宿題終わってない！』って焦ってさ","When I was a kid, whenever I hear those cicidas singing, I'd panic and think: ""I haven't finished my homework!"""
-0000000000000,プロデューサー,その感じ、思い出すよ,"I still remember that feeling. "
+0000000000000,プロデューサー,その感じ、思い出すよ,I still remember that feeling. 
 2012009010410,凛世,"ふふ……
 小さい頃の……プロデューサーさま……","Fufu...
 A young... Producer-sama..."
@@ -162,5 +162,5 @@ I don't know what will happen──","......
 2012009010530,凛世,"未来が……どうなるかは……
 誰にも……──","No one knows...
 what the future will hold..."
-info,produce_events/201200901.json,
-Translator,,
+info,produce_events/201200901.json,,
+Translator,,,

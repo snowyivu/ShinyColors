@@ -12,7 +12,7 @@ id,name,text,trans
 特に用事はないんだけど、姿が見えたから","Oh, my bad. I didn't realize you were listening to music. Sorry to interrupt. There's nothing in particular going on, I just wanted to greet you."
 2007003020040,結華,なら良かった,"Oh, thank goodness."
 2007003020050,結華,"サボってないかって、
-抜き打ちチェックでもしに来たのかと思っちゃったよ","I was worried you'd come by for a surprise inspection to try and catch me slacking off. "
+抜き打ちチェックでもしに来たのかと思っちゃったよ",I was worried you'd come by for a surprise inspection to try and catch me slacking off. 
 0000000000000,プロデューサー,はは、そんなんじゃないよ,"Hahah, not at all."
 0000000000000,プロデューサー,"……お。そこにあるの、今聴いてたCDか？
 そのアイドル、好きだって言ってたもんな","...Oh, is that CD over there what you were listening to? I remember you saying you liked that idol."
@@ -31,7 +31,7 @@ select,,"他のアイドルのことも
 知っておかないと","I need to learn
 more about idols."
 0000000000000,プロデューサー,"誰かが一生懸命になってるものや、
-好きなものの話を聞いて、面白くないとは思わない","I don't think there's anything boring about hearing someone talk about what they're passionate about or their favorite things. "
+好きなものの話を聞いて、面白くないとは思わない",I don't think there's anything boring about hearing someone talk about what they're passionate about or their favorite things. 
 2007003020100,結華,"直球だなぁ
 そんな真正面から来られたら逆に話しづらいってば","Whew, you don't beat around the bush. When you act that sincere it actually makes talking about them even harder. "
 0000000000000,プロデューサー,そうか、すまん……,It does? Oops...
@@ -86,5 +86,5 @@ So much you like, entirely misread the signals there?"
 2007003020320,結華,"お詫びって言ったらなんだけど、
 三峰が好きなアイドルのこと、教えるからさ","How about this. As an apology, Mitsumine will tell you all about her favorite idols."
 2007003020330,結華,それでトントンってことにしてよ。ね？,With that we'll call it even. Sound good?
-info,produce_events/200700302.json,
-Translator,,
+info,produce_events/200700302.json,,
+Translator,,,

@@ -45,7 +45,7 @@ Production......?"
 あっという間に、アイドルの１番に……！","N' then......
 I'll be the number one idol in no time......!"
 1004003050230,恋鐘,…………,............
-1004003050240,恋鐘,……本当に、なれるんかな,"......I wonder if I can really do it. "
+1004003050240,恋鐘,……本当に、なれるんかな,......I wonder if I can really do it. 
 0000000000000,スタッフ,"──月岡さん、本日の撮影、終了です！
 お疲れ様でしたー！","──That's all for today's shoot, Tsukioka-san! 
 Good work!"
@@ -86,7 +86,7 @@ where I first learned about ""283Pro""......"
 1004003050340,恋鐘,──ううん、なんでもなかよ,"──Oh, it's nothin'."
 1004003050350,恋鐘,そがんことより、早くレッスン室いかんば！,"More importantly, we oughta hurry to my lesson! "
 1004003050360,恋鐘,"今日はプロデューサーに
-うちの成長したダンスば見てもらわんとね！","I wanna show you how much my dancin' has improved! "
+うちの成長したダンスば見てもらわんとね！",I wanna show you how much my dancin' has improved! 
 0000000000000,プロデューサー,"あ、ああ！
 そうだったな！　すまん！","Y- Yeah! 
 Good point! Sorry!"
@@ -94,5 +94,5 @@ Good point! Sorry!"
 公園の入り口のところで待っててくれ！","I'll hurry and get the car, 
 so wait for me by the park entrance!"
 1004003050370,恋鐘,は～い！,Okay〜!
-info,produce_events/100400305.json,
-Translator,laynie,
+info,produce_events/100400305.json,,
+Translator,laynie,,

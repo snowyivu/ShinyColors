@@ -113,8 +113,7 @@ But you're the one that put this on me."
 3020011010610,透,"……なんか、ここっていうか
 んー……","...Rather than ""here"", it's more like...
 Mn..."
-3020011010620,透,なんだっけ、この曲,"What was it again? This song.
-"
+3020011010620,透,なんだっけ、この曲,"What was it again? This song."
 3020011010630,透,────まぁ、行こ,"────Well whatever, let's go."
 3020011010640,あさひ,帰るっすか,Are you going back?
 3020011010650,透,え、ううん,"Eh, nahh."
@@ -122,5 +121,5 @@ Mn..."
 3020011010670,透,"どこ行きたいか……
 思い出すまで","Until I remember...
 where it was I wanted to go."
-info,produce_events/302001101.json,
-Translator,OrangeKabocha,
+info,produce_events/302001101.json,,
+Translator,OrangeKabocha,,

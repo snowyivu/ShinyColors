@@ -84,7 +84,7 @@ Your body is already getting cold. Just stay still for a bit..."
 3013006010420,樹里,"……えっと
 拭くにしても、自分でやるから","...Ah, fine. 
 At least let me wipe it myself. "
-3013006010430,夏葉,それだとちゃんと拭けないでしょう？,"Do you really think you can wipe it properly yourself? "
+3013006010430,夏葉,それだとちゃんと拭けないでしょう？,Do you really think you can wipe it properly yourself? 
 3013006010440,樹里,"や、そうかもしれねーけど……
 って、おいそこ……","I mean, that's probably true but... 
 Hey! What are you?"
@@ -150,5 +150,5 @@ The sky's already clearing up in front of us."
 3013006010700,夏葉,"ふふ……きっと、
 もうすぐここも晴れるわね","Fufu... 
 Very soon, the sky will clear up."
-info,produce_events/301300601.json,
-Translator,,
+info,produce_events/301300601.json,,
+Translator,,,

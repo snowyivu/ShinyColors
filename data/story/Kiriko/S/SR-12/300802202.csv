@@ -1,6 +1,6 @@
 id,name,text,trans
-3008022020010,咲耶,──いい天気だ,"──What nice weather. "
-3008022020020,咲耶,風も……暖かくて気持ちがいい,"And with that breeze... it feels so warm and pleasant. "
+3008022020010,咲耶,──いい天気だ,──What nice weather. 
+3008022020020,咲耶,風も……暖かくて気持ちがいい,And with that breeze... it feels so warm and pleasant. 
 3008022020030,霧子,うん……とっても……,Yes... it's very nice......
 3008022020040,霧子,あ……ハルジオンさん……,Ah... Philadelphia fleabanes......
 3008022020050,咲耶,やあ、可憐だね,"Wow, how lovely. "
@@ -91,14 +91,14 @@ It's always... waiting for us────"
 3008022020440,咲耶,"それは────きっと私を
 今とは少し違う場所に……輝ける場所に連れていってくれる","I'm sure────that will bring me to a place a little 
 different from this one... one where I can shine."
-3008022020450,咲耶,そう……思えるようになったんだ,"That... is what I believe now. "
-3008022020460,咲耶,霧子と……みんなに出会ってから,"Because I met you... and all the others. "
+3008022020450,咲耶,そう……思えるようになったんだ,That... is what I believe now. 
+3008022020460,咲耶,霧子と……みんなに出会ってから,Because I met you... and all the others. 
 3008022020470,霧子,わたしも……,Me too...
 3008022020480,霧子,考えたこともなかった……,I'd never thought about it before......
 3008022020490,霧子,"こんなふうに……咲耶さんと……
 階段を……何度も上ったりすること……","Climbing these stairs with you... 
 countless times... just like this......"
-3008022020500,咲耶,ああ,"Yeah. "
+3008022020500,咲耶,ああ,Yeah. 
 3008022020510,咲耶,"ほんの数年前には
 想像もしていなかった","Just a few years ago, 
 this was unimaginable to me. "
@@ -112,9 +112,9 @@ in the next few years alone. "
 この瞬間を……",No matter what... you can always......
 3008022020570,霧子,ポケットから……取り出せる……,Just take this moment... out of your pocket......
 3008022020580,咲耶,"フフッ……
-そうだね","Fufu... I suppose you're right. "
+そうだね",Fufu... I suppose you're right. 
 3008022020590,咲耶,"私たちは
-あの陶酔を忘れることなんてできない","We can never forget that euphoria. "
+あの陶酔を忘れることなんてできない",We can never forget that euphoria. 
 3008022020600,咲耶,それはとても残酷なほどに──,It's almost cruel──
 3008022020610,咲耶,"──いや
 きっと幸福なんだろう","──No, I'm sure that's its own kind of happiness."
@@ -140,5 +140,5 @@ For the day when the wind just blows again. "
 3008022020690,咲耶,"今はこの風に押されるまま……
 行こうか、霧子","But for now, with it pushing us forward... 
 Let's go, Kiriko. "
-info,produce_events/300802202.json,
-Translator,laynie,
+info,produce_events/300802202.json,,
+Translator,laynie,,

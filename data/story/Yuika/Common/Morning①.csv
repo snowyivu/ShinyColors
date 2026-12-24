@@ -1,11 +1,9 @@
 id,name,text,trans
-0000000000000,プロデューサー,結華、なにしてるんだ？,"What are you working on, Yuika?
-"
+0000000000000,プロデューサー,結華、なにしてるんだ？,"What are you working on, Yuika?"
 1007001000110010,結華,"お、プロデューサー
 今はねー、大学の課題やってるんだよー","Oh, hey Producer. I'm doing some homework for my
 university classes right now."
-1007001000110020,結華,そろそろ終わるからちょっと待っててね,"I'll be finished soon, if you don't mind waiting. 
-"
+1007001000110020,結華,そろそろ終わるからちょっと待っててね,"I'll be finished soon, if you don't mind waiting. "
 0000000000000,プロデューサー,課題か……,"Homework, huh..."
 select,,勉強好きなんだな,"You enjoy
 studying, I see."
@@ -19,8 +17,7 @@ interesting things to learn about."
 嫌いだったりしちゃったタイプ？","Uh-oh Producer, could it be that you were the sort
 of student that hated to study?"
 0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
-1007001000110050,結華,あははっ、はっきり言うね、プロデューサー,"Ahahah. You don't hold back, Producer.
-"
+1007001000110050,結華,あははっ、はっきり言うね、プロデューサー,"Ahahah. You don't hold back, Producer."
 1007001000110060,結華,"でもそういう人の方が多いと思うし、
 別にいいんじゃないかなぁ","I think most people hate studying, though.
 There's nothing wrong with that."
@@ -30,5 +27,5 @@ There's nothing wrong with that."
 こんなに溜めたりしないんだよね","Someone who was actually diligent wouldn't let
 this much homework pile up, would they? "
 0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
-info,produce_communications/100700100011.json,
-Translator,Belvera,
+info,produce_communications/100700100011.json,,
+Translator,Belvera,,

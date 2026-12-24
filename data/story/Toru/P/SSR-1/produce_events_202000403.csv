@@ -33,8 +33,7 @@ There's still a while till your lesson, after all."
 Ahh, a movie huh."
 2020004030060,透,"うん
 観る？","Yeah.
-Wanna watch?
-"
+Wanna watch?"
 0000000000000,プロデューサー,"え、いや……映画だって思ってなくて
 邪魔しちゃったな","Eh, nah... I didn't even know it was a movie.
 I'd just be interrupting."
@@ -102,8 +101,7 @@ Nothing."
 2020004030210,透,……,...
 0000000000000,プロデューサー,"……
 ──おう","...
-──Okay.
-"
+──Okay."
 2020004030220,透,"…………ふふっ
 ふふふっ……────","...Fufu.
 Fufufu...────"
@@ -146,5 +144,5 @@ Sorry, gotta pick up this call."
 2020004030340,透,"マナーモードにするか
 電源をお切りください──","or switch them to silent mode
 during the movie──"
-info,produce_events/202000403.json,
-Translator,OrangeKabocha,
+info,produce_events/202000403.json,,
+Translator,OrangeKabocha,,

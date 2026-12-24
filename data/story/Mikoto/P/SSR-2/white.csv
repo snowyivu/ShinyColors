@@ -6,7 +6,7 @@ Mikoto is probably still at it..."
 2025005040010,美琴,──あれ、プロデューサー？,"──Huh, Producer?"
 0,プロデューサー,あ……美琴？,Ah... Mikoto?
 2025005040020,美琴,"…………もしかして
-差し入れでもしに来てくれた？","...Did you come to give me refreshment? "
+差し入れでもしに来てくれた？",...Did you come to give me refreshment? 
 0,プロデューサー,"え……ああ
 そうなんだ",Eh... Yeah.
 0,プロデューサー,でも今日は、もう終わりか？,Are you done for the day already?
@@ -94,5 +94,5 @@ Which means, the air isn't clear in reality."
 Must be Antarctica or something."
 2025005040250,美琴,息をした跡も、残らないみたい,There should be no trace of breathing there.
 2025005040260,美琴,はー……,hah......
-info,produce_events/202500504.json,
-Translator,Ruru,
+info,produce_events/202500504.json,,
+Translator,Ruru,,

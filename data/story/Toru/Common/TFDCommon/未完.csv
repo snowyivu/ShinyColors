@@ -97,8 +97,7 @@ That'll be a little tricky."
 drop confetti-shaped-like candies."
 5006002050280,透,"やばい
 文明","Damn.
-Innovation.
-"
+Innovation."
 5006002050290,小糸,"こ、これ、わたしたちも
 拾って帰れるかな……！","I-I wonder if we're able to pick them up 
 and bring them home ourselves...!"
@@ -199,5 +198,5 @@ the whole time, you know～?"
 T-Then, I'll be reading it."
 5006002050610,小糸,──『こんにちは』,"── ""Good afternoon."""
 5006002050620,小糸,『ノクチルの、福丸小糸です』,"""It's Fukumaru Koito from noctchill."""
-info,produce_events/500600205.json,
-Translator,OrangeKabocha,
+info,produce_events/500600205.json,,
+Translator,OrangeKabocha,,

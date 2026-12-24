@@ -51,7 +51,7 @@ id,name,text,trans
 3007008020330,恋鐘,"結華～！
 そがんこと言ったらダメやろ！",Yuika! Don' go sayin' stuff like that～!
 3007008020340,結華,あはは、ごめんごめん,"Ahahah, sooorry."
-3007008020350,恋鐘,オバケとかは茶化さん方がよか……！,"When yer dealin' with ghosts the best thing to do is try an' fool 'em! "
+3007008020350,恋鐘,オバケとかは茶化さん方がよか……！,When yer dealin' with ghosts the best thing to do is try an' fool 'em! 
 0000000000000,恋鐘,それより、早くトリック・オア・トリートばせんば！,"Or even better, hit 'em with the ol' ""Trick-or-Treat""!"
 3007008020360,霧子,うん……！,Yes...!
 3007008020370,結華,"え？
@@ -82,8 +82,8 @@ id,name,text,trans
 3007008020510,恋鐘,"んふふ～！
 さすが結華ば～い！",Eheheh～! That's our Yuika～!
 3007008020520,霧子,"ふふふ……
-とっておきの……お菓子……♪","Eheheheh... secret candy...♪ "
+とっておきの……お菓子……♪",Eheheheh... secret candy...♪ 
 3007008020530,結華,"ふふーん！
 ハッピー・ハロウィンだよ！　こがたん、きりりん！","Eheheh! Happy Halloween... Kogatan, Kiririn!"
-info,produce_events/300700802.json,
-Translator,,
+info,produce_events/300700802.json,,
+Translator,,,

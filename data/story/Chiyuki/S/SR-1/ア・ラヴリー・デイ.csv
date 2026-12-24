@@ -25,7 +25,7 @@ Chiyuki-san, your clothes!"
 And I thought that, now is the opportunity to wear it today."
 3016003020110,甘奈,えへへっ、やっぱりめっちゃ似合ってるよ～！,"Ehehe, it seriously looks good on you～!"
 3016003020120,千雪,"ありがとう
-甘奈ちゃんと甜花ちゃんが一生懸命選んでくれたおかげよ","Thanks to you and Tenka-chan for choosing this for me. "
+甘奈ちゃんと甜花ちゃんが一生懸命選んでくれたおかげよ",Thanks to you and Tenka-chan for choosing this for me. 
 3016003020130,千雪,"……あ、そうだ
 甘奈ちゃん、このあと時間ある？","Ah, right!
 Amana-chan, do you still have time after this?"
@@ -123,5 +123,5 @@ It made me really happy to hear that..."
 3016003020560,千雪,"ふふっ、そっか……
 そう思ってもらえたら、すごく素敵ね","Fufu, right...
 If I get such admiration, that would be wonderful. "
-info,produce_events/301600302.json,
-Translator,,
+info,produce_events/301600302.json,,
+Translator,,,

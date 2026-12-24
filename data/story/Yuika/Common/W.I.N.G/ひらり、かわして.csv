@@ -1,8 +1,6 @@
 id,name,text,trans
-1007001030010,結華,はぁ、はぁ、はぁ……！　……ひー……やっと休憩だ……,"Hah, hah, hah...! ...Weeeh... Finally time for a break...
-"
-0000000000000,プロデューサー,大丈夫か？,"Are you alright?
-"
+1007001030010,結華,はぁ、はぁ、はぁ……！　……ひー……やっと休憩だ……,"Hah, hah, hah...! ...Weeeh... Finally time for a break..."
+0000000000000,プロデューサー,大丈夫か？,"Are you alright?"
 1007001030020,結華,"……ああ、プロデューサー……三峰はもうダメだよ……
 全然力が湧いてこなくって……","...Oh, Producer... Mitsumine's done for...
 There's no more strength left in her poor weak body..."
@@ -16,21 +14,17 @@ I must have some cake... From that cafe.."
 1007001030040,結華,"……この前の、ラジオの収録の帰りに見かけた
 美味しそうなお店……","...That tasty looking cafe we saw on the way back
 from doing recording earlier..."
-1007001030050,結華,……あの店のケーキさえあれば、きっと……！,"...If I had some cake from there, I bet I could keep at it...!
-"
-0000000000000,プロデューサー,……本当に疲れてるんだよな？,"...Are you sure you're actually worn out?
-"
+1007001030050,結華,……あの店のケーキさえあれば、きっと……！,"...If I had some cake from there, I bet I could keep at it...!"
+0000000000000,プロデューサー,……本当に疲れてるんだよな？,"...Are you sure you're actually worn out?"
 1007001030060,結華,もしかしてプロデューサー、三峰のことを疑ってるの……？,"Producer, could it be that you... Doubt Mitsumine's words...?"
 1007001030070,結華,"純粋無垢で……真面目な性格でおなじみの三峰の
 ささやかなお願いを、嘘だって言うの……！？","Are you implying that the pure and innocent, always
 diligent, ever faithful Mitsumine's request... is a lie?"
-0000000000000,プロデューサー,……あんまり覚えがない属性ばっかり出てるけど,"...None of those descriptors match the Yuika I know at all.
-"
+0000000000000,プロデューサー,……あんまり覚えがない属性ばっかり出てるけど,"...None of those descriptors match the Yuika I know at all."
 0000000000000,プロデューサー,"でも、わかったよ
 今日のレッスンが終わったら連れていく。約束だ","But, sure. After you finish your lessons for today,
 I'll take you there. It's a promise."
-1007001030080,結華,ほんと？　やったー！,"For real? Yesss!
-"
+1007001030080,結華,ほんと？　やったー！,"For real? Yesss!"
 0000000000000,プロデューサー,現金だなぁ……,"You're motivated by getting stuff for free, huh..."
 0000000000000,プロデューサー,"でも、落ち込んでなさそうで良かったよ
 今日来てくれてるトレーナーさん、厳しいことで有名だから","I'm glad you don't seem discouraged, though.
@@ -60,8 +54,7 @@ the lim──... Crap, I lost track of the time!"
 0000000000000,プロデューサー,"（明るく振舞ってはいるけど、
 やっぱり少し疲れてるよな……）","(She's putting up a cheerful front,
 but I can tell she's actually worn out...)"
-0000000000000,プロデューサー,……なあ、結華,"...You know, Yuika.
-"
+0000000000000,プロデューサー,……なあ、結華,"...You know, Yuika."
 select,,"もう少し、休憩時間を
 延ばしてもらおうか？","Why don't you
 rest a little
@@ -74,8 +67,7 @@ select,,"今頑張れば、ケーキに
 コーヒーもつけよう","If you work hard
 I'll get you a
 coffee too."
-1007001030140,結華,？　大丈夫だよ？,"Huh? I'm fine, though?
-"
+1007001030140,結華,？　大丈夫だよ？,"Huh? I'm fine, though?"
 0000000000000,プロデューサー,"でも、まだ疲れは取れきってないだろ？
 休憩を延長できないか掛け合うくらいなら、俺から……","But, it seems like you're still pretty tired.
 I can go negotiate with the trainer about
@@ -86,10 +78,8 @@ Usually I'm pretty casual about stuff, so putting in
 lots of effort sometimes is good for me."
 1007001030160,結華,それに、ペーペーがそんな生意気なこと言えないでしょ？,"Plus, newbies like me shouldn't be making demands
 like that."
-0000000000000,プロデューサー,それはそうだけど──,"I guess so, but──
-"
-1007001030170,結華,まだ心配？　でもさ、,"You're still worried? Well, see──
-"
+0000000000000,プロデューサー,それはそうだけど──,"I guess so, but──"
+1007001030170,結華,まだ心配？　でもさ、,"You're still worried? Well, see──"
 1007001030180,結華,"三峰、やればできるじゃないか！
 さすがだ！　俺は絶対できると思っていたぞ！","""Mitsumine, you really do have what it takes!
 Of course you do! I was always confident you'd
@@ -101,28 +91,23 @@ That's kinda what I'm aiming for."
 痛快だろうな","...It would be pretty exciting if you could get him
 to say that to you, I must admit."
 1007001030200,結華,"でしょ？
-だからＰたん、今は止めなくて大丈夫だよ","Right? So P-tan, you don't need to stop me.
-"
+だからＰたん、今は止めなくて大丈夫だよ","Right? So P-tan, you don't need to stop me."
 1007001030210,結華,"いざとなったらすぐ甘えるから、そしたら守って？
 じゃ、いってきます！","If you let me slack off, I'll get soft quickly.
 So let me keep this up? Anyway, off I go!"
 1007001030220,結華,"やだ、三峰の株爆上がりしてる？
 これは大暴落する前にレッスンに戻らなきゃですね～","Uh-oh, are Mitsumine's stock prices on the rise?
 Better get back to my lessons before they crash～"
-1007001030230,結華,プロデューサーは人をやる気にさせるのが上手いなぁ,"You're so good at getting people motivated, Producer～
-"
+1007001030230,結華,プロデューサーは人をやる気にさせるのが上手いなぁ,"You're so good at getting people motivated, Producer～"
 0000000000000,プロデューサー,"そんなんじゃないよ
 俺は本当に結華の可能性を信じてるんだ","Not at all. I just really do believe in your potential, Yuika. "
-0000000000000,プロデューサー,しっかり開花させてきてくれ,"I want you to go out there and show me some results.
-"
-1007001030240,結華,はいはーい,"Sure, sure.
-"
+0000000000000,プロデューサー,しっかり開花させてきてくれ,"I want you to go out there and show me some results."
+1007001030240,結華,はいはーい,"Sure, sure."
 1007001030250,結華,"……あ、でも、眠れる獅子のままの方が
 二つ名的にはかっこいいか？","...Oh. Though, wouldn't keeping my hidden potential
 hidden be kinda cool, nickname-wise? Like, call me
 ""The Hidden Potential"". "
-0000000000000,プロデューサー,いいわけないだろ、眠ったままじゃ困る,"Of course not. There's no point in keeping it hidden.
-"
+0000000000000,プロデューサー,いいわけないだろ、眠ったままじゃ困る,"Of course not. There's no point in keeping it hidden."
 1007001030260,結華,"うそうそ。ちゃんと頑張ってくるよ
 Ｐたん、応援ありがとねー","I'm just messing with you! I'll keep on doing my best.
 Thanks for cheering me on, P-tan."
@@ -149,5 +134,5 @@ plan to get free cake and coffee comes to fruition!"
 1007001030320,結華,"先に言っとくね、ごちそうさま、プロデューサー！
 張りきっていってきまーす！","Off I go! Thanks for treating me in advance,
 Producer! I'll give it all I've got!"
-info,produce_events/100700103.json,
-Translator,Belvera,
+info,produce_events/100700103.json,,
+Translator,Belvera,,

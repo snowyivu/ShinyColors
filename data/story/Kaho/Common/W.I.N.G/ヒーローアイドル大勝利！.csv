@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,"果穂……はいないのか？
 どこに行ったんだ……？","Kaho... isn't here?
 Where did she go...?"
@@ -125,5 +125,5 @@ cool idol!"
 6009001090230,果穂,"だから、これからもよろしくお願いしますっ
 プロデューサーさん！","So, I'm looking forward to keeping on working with
 you, Producer-san!"
-info,produce_events/600900109.json,
-Translator,,
+info,produce_events/600900109.json,,
+Translator,,,

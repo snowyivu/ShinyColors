@@ -3,10 +3,10 @@ id,name,text,trans
 4001009080020,真乃,"あ、灯織ちゃんっ
 お疲れさま","Ah, Hiori-chan!
 Good morning."
-4001009080030,真乃,んしょ……,"Hup... "
+4001009080030,真乃,んしょ……,Hup... 
 4001009080040,灯織,私も買おうかな,I should get one too.
 4001009080050,真乃,……灯織ちゃんも、ミルクティーだ,"... Hiori-chan, you're getting milk tea too."
-4001009080060,灯織,うん……,"Yeah... "
+4001009080060,灯織,うん……,Yeah... 
 4001009080070,灯織,真乃、それ、ちゃんとあったかいやつ？,"Mano, you sure that one's the warm kind?"
 4001009080080,真乃,えへへ、ありがとう,"Ehehe, thanks for asking."
 4001009080090,真乃,今日は大丈夫っ,I got the right one this time!
@@ -18,7 +18,7 @@ Good morning."
 4001009080150,めぐる,"ずるいんだー！
 わたしも欲しいよー","That's no fair!
 I want one too!"
-4001009080160,めぐる,えっとー……,"Let's see... "
+4001009080160,めぐる,えっとー……,Let's see... 
 4001009080170,灯織,……めぐるも、ミルクティー？,"... Meguru, milk tea for you too?"
 4001009080180,めぐる,えへへっ、だってふたりとも持ってるんだもん！,"Eheheh, 'cause I want to match you two!"
 4001009080190,めぐる,──わ、あっつい！,"──Wah, it's hot!"
@@ -41,7 +41,7 @@ Those birds flying in a flock... "
 4001009080300,めぐる,"わーっ！　いっぱいいる！
 コガモっていうんだ","Wooow! There are lots of them!
 So they're called green-winged teals."
-4001009080310,真乃,うんっ……,"Yeah... "
+4001009080310,真乃,うんっ……,Yeah... 
 4001009080320,真乃,"コガモさんたち、
 きっと北の方へ帰る練習をしてるの","Those teals, they must be practicing
 for their flight back to the north."
@@ -71,17 +71,17 @@ looks like it's falling behind...!"
 頑張って……！",".... Yeah
 Hang in there...!"
 4001009080440,めぐる,頑張れっ、頑張れーっ！,"Keep going, keep going!"
-4001009080450,真乃,……ほわぁ,"... Howaaa... "
+4001009080450,真乃,……ほわぁ,... Howaaa... 
 4001009080460,めぐる,わぁっ！　やった！,Wow! It did it!
 4001009080470,灯織,よかった……持ち直したみたい！,That's great... looks like it managed to recover!
 4001009080480,めぐる,"うんっ！　ちゃんと飛んでるよ！
 みんなと一緒に！","Yeah! It's flying steady now!
 All together with the rest of them!"
-4001009080490,灯織,うん……,"Yeah... "
+4001009080490,灯織,うん……,Yeah... 
 4001009080500,真乃,……うん！,... Yeah!
 4001009080510,めぐる,コガモさーん！　頑張ってーっ！,"Hey, little teals! Do your beeest!"
 4001009080520,めぐる,きっと、もっと飛べるようになるよーっ！,"You'll definitely, fly even further, from now oooon!"
-4001009080530,真乃,…………,"...... "
+4001009080530,真乃,…………,...... 
 4001009080540,真乃,……春が来るんだね,"... Spring is coming, isn't it."
 4001009080550,灯織,……真乃？,... Mano?
 4001009080560,灯織,……うん、春が来る,"... Yeah, spring is coming."
@@ -99,5 +99,5 @@ Thank you, for being by my side."
 4001009080640,真乃,私も、ふたりの隣で、頑張るね,"I'll do my best, beside you two, too."
 4001009080650,真乃,昨日が、今日の……,"So that yesterday, can be for today... "
 4001009080660,真乃,この日のためだったって、思えるように,"So we'll believe, that yesterday is for this day's sake."
-info,game_event_communications/400100908.json,
-Translator,Rinka,
+info,game_event_communications/400100908.json,,
+Translator,Rinka,,

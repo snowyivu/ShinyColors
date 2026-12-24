@@ -1,6 +1,5 @@
 id,name,text,trans
-0000000000000,プロデューサー,──おっ……と,"──Uh... Woah.
-"
+0000000000000,プロデューサー,──おっ……と,"──Uh... Woah."
 0000000000000,プロデューサー,"……なんだこれ
 配置が変わってる……？",What's this? The layout's changed...?
 0000000000000,プロデューサー,"おわっ……！
@@ -26,8 +25,7 @@ Aha... I think I know what's going on here."
 下の倉庫の中、なんか触ったりしたか？","I wanted to ask, did you mess with anything in 
 the storage room downstairs?"
 2017006010010,あさひ,"あ、はいっす
-色々触ったっす！","Oh, sure have! I've been doin' lotsa messin'.
-"
+色々触ったっす！","Oh, sure have! I've been doin' lotsa messin'."
 0000000000000,プロデューサー,"ああ……えっと
 整理してくれたとか？","Ah... Um, did you organize things or...?"
 2017006010020,あさひ,"整理じゃないっすけど
@@ -37,8 +35,7 @@ the storage room downstairs?"
 2017006010040,あさひ,"大事なものも結構あるから、
 あんまり触らないでほしいっす","Summa it's very precious, so don't go touchin' 
 anything."
-0000000000000,プロデューサー,いやいや、あさひ──,"Wait a second, Asahi──
-"
+0000000000000,プロデューサー,いやいや、あさひ──,"Wait a second, Asahi──"
 2017006010050,あさひ,"あっ、でもわたしのいる時だったら案内するっすよ！
 これから改造して基地にするっすから！","Oh, but I can show ya 'round when I'm there!
 I'm gonna turn it into a secret base!"
@@ -67,8 +64,7 @@ more spa──"
 助手っす助手っす～！",Ahahah! Yay! Assistant～!  Assistant～!
 2017006010100,あさひ,"じゃあ案内するっすよ！
 早く早く！　行くっす！","I gotta show ya around then! Hurry, let's go!"
-0000000000000,プロデューサー,──あ、ちょっと待ってくれ……！,"──Hey, slow down...!
-"
+0000000000000,プロデューサー,──あ、ちょっと待ってくれ……！,"──Hey, slow down...!"
 0000000000000,プロデューサー,"（はは……色々ツッコみたいけど
 しばらく様子見かな────）","(Haha... I'll need to stop her eventually. But for now, 
 I think I'll just wait and see.) "
@@ -161,5 +157,5 @@ a little more while trying to do it."
 ちょっと、様子見てみるか……",──...Phew. I guess I'll just observe the situation for a bit...
 0000000000000,プロデューサー,"でも、さすがに……
 ここはもうちょっと、片付けるからな────！","But, come on... I'll need to clean this place up a bit more────!"
-info,produce_events/201700601.json,
-Translator,"Dee (Half, not sure who was TLing this before me)",
+info,produce_events/201700601.json,,
+Translator,"Dee (Half, not sure who was TLing this before me)",,

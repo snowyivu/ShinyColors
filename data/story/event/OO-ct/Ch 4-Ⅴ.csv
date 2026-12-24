@@ -42,7 +42,7 @@ very best to work with it."
 0000000000000,プロデューサー,"もちろん、よくできるところは
 可能な限り磨いていこう","That's the spirit. With lots of practice and polish,
 I'm positive you'll achieve a great result."
-4001038050080,美琴,私、やれることは全部やりたいの,"I want to do everything that's within my capabilities. "
+4001038050080,美琴,私、やれることは全部やりたいの,I want to do everything that's within my capabilities. 
 0000000000000,プロデューサー,"うん……俺もそれをサポートしたい
 他に気になることは？","Yeah... and I'd like to support you in that.
 Is there anything else bothering you?"
@@ -341,5 +341,5 @@ I need to go back home, and get right to it."
 4001038051140,にちか,"……っ
 ──────","...Guh.
 ──────"
-info,game_event_communications/400103805.json,
-Translator,Belvera,
+info,game_event_communications/400103805.json,,
+Translator,Belvera,,

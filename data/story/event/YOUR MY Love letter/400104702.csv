@@ -153,7 +153,7 @@ game_event_communications400104702205,テレビ局部長,"ええ、こちらこ�
 Please send my regards to Alstroemeria as well."
 game_event_communications400104702207,テレビ局部長,エレベーターまでお見送りしますよ,I'll see you to the elevator.
 game_event_communications400104702214,テレビ局部長,"……電車
-もう動いているといいですね","...I hope the train is back to operation. "
+もう動いているといいですね",...I hope the train is back to operation. 
 game_event_communications400104702215,プロデューサー,"ええ……しかし、すみませんでした
 次は遅れないようにいたします","Yes... On that note, I apologize.
 I will try not to be late next time."
@@ -207,5 +207,5 @@ game_event_communications400104702248,プロデューサー,それでは──�
 game_event_communications400104702250,テレビ局部長,これだけは覚えておいてください,Just remember this one thing.
 game_event_communications400104702252,テレビ局部長,あなたも、脚光を浴びていい,"You, too, can step into the limelight."
 game_event_communications400104702254,テレビ局部長,主役になれるんだ,You can become the star.
-info,game_event_communications/400104702.json,
-Translator,Ruru,
+info,game_event_communications/400104702.json,,
+Translator,Ruru,,

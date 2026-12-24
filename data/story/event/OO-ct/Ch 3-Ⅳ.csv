@@ -56,7 +56,7 @@ Oh, wait... You don't drink, do you Mikoto?"
 4001038040090,美琴,"うん
 私はいいや","Mm.
 None for me, please."
-0000000000000,知人男性１,相変わらず真面目だなー！,"You're as disciplined as ever! "
+0000000000000,知人男性１,相変わらず真面目だなー！,You're as disciplined as ever! 
 0000000000000,一同,──あははっ……！,──Ahaha...!
 0000000000000,知人ダンサー,"もう、すーごいの、現場でも！　変わらない
 これだけ踊れるアイドルってそうそういないでしょ","It's just, incredible! Mikoto's like that when it comes
@@ -231,7 +231,7 @@ No waaay!"
 0000000000000,バイト先の先輩,"もっと言ってあげてくださいよー
 ほんと、いい子だからこの子ー！","Y'all keep on tellin' her that for me.
 She's really a good girl, this one!"
-4001038040430,美琴,……最高の場所にしたい,"...I want to create something unforgettable there. "
+4001038040430,美琴,……最高の場所にしたい,...I want to create something unforgettable there. 
 4001038040440,美琴,"奈落から見える、
 あの光の中を","Within that patch of light you can see, looking
 up from abyss of the basement below the stage."
@@ -289,5 +289,5 @@ I can only wonder..."
 どう思ったんだろう","...What, Mikoto-san must have thought of me."
 4001038040560,にちか,"この最悪な
 メンバーのこと",When she saw just what an awful partner I am.
-info,game_event_communications/400103804.json,
-Translator,Belvera,
+info,game_event_communications/400103804.json,,
+Translator,Belvera,,

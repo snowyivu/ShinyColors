@@ -24,7 +24,7 @@ Don't you guys do the exact same thing?"
 0000000000000,女子生徒１,"っ！　あんたほどひどくない！
 ちょっと可愛いからって、調子に乗らないで！","Urgh! It's not as bad as you!
 Don't get cocky just because you're a little cute!"
-2018007030070,冬優子,いっ……,"Ow... "
+2018007030070,冬優子,いっ……,Ow... 
 2018007030080,冬優子,──！,──!
 2018007030090,冬優子,──……先に叩かれました,──... She hit me first.
 0000000000000,女子生徒１,"だ、だって……！　うぅ……ぐすっ……
@@ -96,7 +96,7 @@ a perk of my job."
 0000000000000,プロデューサー,"いつだって完璧にふゆを届ける冬優子は
 本当にすごいな、ってさ","I think it's amazing how you always
 deliver Fuyu perfectly, Fuyuko."
-2018007030190,冬優子,…………,"...... "
+2018007030190,冬優子,…………,...... 
 2018007030200,冬優子,"……別に
 今さら当たり前のことだしね","... No duh.
 That's just completely normal by now."
@@ -105,12 +105,12 @@ That's just completely normal by now."
 2018007030230,冬優子,"いい感じよ？
 おかわり頼みたいぐらい","That felt really good.
 I could even ask for seconds."
-0000000000000,プロデューサー,おかわり……,"Seconds... "
+0000000000000,プロデューサー,おかわり……,Seconds... 
 0000000000000,プロデューサー,"──……いつでも貪欲で、妥協をしないところ
 かっこよくて、綺麗だ","──... I think it's awesome and beautiful
 how you're always so ambitious and
 unwilling to compromise."
-2018007030240,冬優子,んー……,"Hmmm... "
+2018007030240,冬優子,んー……,Hmmm... 
 2018007030250,冬優子,"ま、言葉のチョイスがいまいちではあるけど……
 追加の方も及第点ってことにしてあげる","Well, your choice of words was underwhelming, but... 
 I'll give you a passing grade for those extra 
@@ -129,5 +129,5 @@ I don't think I can reaaally agree to that."
 2018007030300,冬優子,"駅前の店のケーキセットで許してやらないでもないわ、
 今日はね","I might consider forgiving you today, for the price
 of a cake set from that shop by the station."
-info,produce_events/201800703.json,
-Translator,Rinka,
+info,produce_events/201800703.json,,
+Translator,Rinka,,

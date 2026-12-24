@@ -1,5 +1,5 @@
 id,name,text,trans
-2009007020010,果穂,わぁ～～～～っ！,"Woooooow! "
+2009007020010,果穂,わぁ～～～～っ！,Woooooow! 
 2009007020020,果穂,"プロデューサーさん！
 海です！　気持ちいいです！","Producer-san!
 It's the sea! It feels so nice! "
@@ -14,7 +14,7 @@ play around it?"
 0000000000000,プロデューサー,"ならオーケーだ
 好きにしておいで","In that case, ok then.
 I hope you like it. "
-2009007020040,果穂,わーいっ！,"Yaaaaay! "
+2009007020040,果穂,わーいっ！,Yaaaaay! 
 0000000000000,プロデューサー,"（今年は海に来るの初めてだって言ってたもんな
 ──はは、楽しそうだ）","(She said this is her first time coming to the sea this
 year. Haha, she's having so much fun.)"
@@ -36,9 +36,9 @@ But, doesn't it kind of look like a gummy snack...!?"
 波に揉まれるうちに、角が取れて石みたいになるんだよ","Originally, the glass is just like a bottle.
 But as its corners begin to come off from the waves,
 it starts to look more like a rock."
-0000000000000,プロデューサー,これは、海が作ったものなんだ,"So it's something made by the sea. "
-2009007020100,果穂,海が……！,"By the sea! "
-2009007020110,果穂,──……！,"...! "
+0000000000000,プロデューサー,これは、海が作ったものなんだ,So it's something made by the sea. 
+2009007020100,果穂,海が……！,By the sea! 
+2009007020110,果穂,──……！,...! 
 2009007020120,果穂,"──プロデューサーさん！
 ビーチグラスって、持って帰っても大丈夫ですか？","Producer-san! Would it alright if I took this beach
 glass back with me?"
@@ -47,14 +47,14 @@ glass back with me?"
 What are you going to do with it? "
 2009007020130,果穂,夏休みの宿題と──,I'll use it for my summer vacation homework and...
 2009007020140,果穂,"えへへっ
-今はまだ秘密です！","Ehehe! That's a secret for now! "
+今はまだ秘密です！",Ehehe! That's a secret for now! 
 0000000000000,プロデューサー,"そうか
 ……なら、いつか教えてもらえるのかな？","I see. If that's the case, will you tell me someday?"
-2009007020150,果穂,はいっ！,"Sure! "
+2009007020150,果穂,はいっ！,Sure! 
 0000000000000,プロデューサー,"はは、それは嬉しいな
 楽しみにしてる","Haha, I'm glad to hear that.
 I'll be looking forward to it."
-2009007020160,果穂,こうご期待、です！,"The feeling is mutual! "
+2009007020160,果穂,こうご期待、です！,The feeling is mutual! 
 0000000000000,プロデューサー,"──よし、じゃあ俺も探すの手伝うよ
 どのくらいほしい？","Alright then, I'll help you look for more.
 How many do you want?"
@@ -73,7 +73,7 @@ There are blue, white, green, and some red ones.)"
 こっちに赤いビーチグラスが──","──Hey Kaho! Look over here!
 I found a red beach glass──"
 0000000000000,プロデューサー,！,!
-0000000000000,プロデューサー,（……果穂）,"(Kaho...) "
+0000000000000,プロデューサー,（……果穂）,(Kaho...) 
 2009007020180,果穂,"──あっ！　プロデューサーさん！
 見てくださいっ、大きい巻貝があったんです！","──Ah! Producer-san!
 Look at what I found, a really big snail! "
@@ -82,11 +82,11 @@ Look at what I found, a really big snail! "
 That's so awesome!"
 0000000000000,プロデューサー,そうか、それはすごいな……！,"It does, isn't that amazing?"
 2009007020200,果穂,……？,...?
-2009007020210,果穂,プロデューサーさん？　どうかしましたか？,"Producer-san? What's the matter? "
+2009007020210,果穂,プロデューサーさん？　どうかしましたか？,Producer-san? What's the matter? 
 0000000000000,プロデューサー,"なんでもないんだ
 ただ……",It's nothing. But...
 0000000000000,プロデューサー,"果穂はあっと言う間に
-成長していくんだなと思ってさ──","I just think you're growing up in no time. "
+成長していくんだなと思ってさ──",I just think you're growing up in no time. 
 2009007020220,果穂,？？,??
 0000000000000,プロデューサー,"いや、本当になんでもない
 ──それより、貝殻も拾っていくか？","Never mind, it's really nothing.
@@ -94,5 +94,5 @@ Do you want to find more seashells like that?"
 2009007020230,果穂,！,!
 2009007020240,果穂,"はいっ！
 お願いしますっ",Yeah! Please!
-info,produce_events/200900702.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900702.json,,
+Translator,W0ps (edited by meri),,

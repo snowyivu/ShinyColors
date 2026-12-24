@@ -72,7 +72,7 @@ Bring these croquettes with you!"
 行く途中で食べな、凛世ちゃんも","Here, I've wrapped each one for you.
 You too Rinze-chan, eat them on your way there."
 4001021020160,凛世,すきやき……ころっけ……──,Sukiyaki... croquettes... ──
-4001021020170,凛世,ありがとうございます……,"Thank you very much... "
+4001021020170,凛世,ありがとうございます……,Thank you very much... 
 4001021020180,樹里,"うわ、いいのか！？
 なんか悪いな……","Whoa, are you sure!?
 I kinda feel bad... "
@@ -105,7 +105,7 @@ Sorry for making you worry about me too... "
 4001021020250,果穂,"えへへっ
 コロッケパワーです！","Eheheh!
 It's the power of croquettes!"
-4001021020260,凛世,はい……,"Yes... "
+4001021020260,凛世,はい……,Yes... 
 4001021020270,樹里,"だな！
 ……次は、そこの階段で撮るのか？","Right!
 ... So we'll be taking photos at those stairs next?"
@@ -118,7 +118,7 @@ while you line up along the stairs──..."
 0000000000000,写真館の主人,……うん、やっぱりここにして正解だったね,"... Yup, this spot really is the right choice."
 4001021020280,樹里,確かにこの街、坂と階段ばっかだもんなー,"This town sure is filled with slopes and stairs, huh."
 4001021020290,夏葉,ええ、いいトレーニングスポットだわ,"Yes, it's a fine training spot!"
-4001021020300,智代子,あはは……,"Ahahah... "
+4001021020300,智代子,あはは……,Ahahah... 
 4001021020310,智代子,"階段あがるのはちょっと大変かもだけど、
 その分！　見晴らしがすごいもんね！","Going up these stairs is a little tough,
 but that scenery! It makes it worth all that effort!"
@@ -156,7 +156,7 @@ whether to move on or keep going."
 0000000000000,商店街の会長,"きっと大きな決断だったでしょう
 ……人生を変えるような","I'm sure it was a big decision they had to make.
 ... One that could change their lives."
-0000000000000,プロデューサー,…………,"...... "
+0000000000000,プロデューサー,…………,...... 
 0000000000000,商店街の会長,"だから、幸せになってほしいと思ってるんですよ
 ここの商店街の人らは、みんな","That's why we want them to be happy no matter what. 
 All of us in this shopping district wish that for them."
@@ -178,7 +178,7 @@ Thank you for your cooperation!"
 0000000000000,商店街の会長,"みんな、今日はありがとう
 ──飲み物、好きなの持っていって","Everyone, thanks for today.
 ──Here, take any drinks you like."
-4001021020360,凛世,会長さま……,"Mr. Chairman... "
+4001021020360,凛世,会長さま……,Mr. Chairman... 
 4001021020370,樹里,なんか今日、もらいっぱなしだな……,It's like we just keep receiving stuff today...
 4001021020380,夏葉,"せっかくのご厚意だもの
 甘えさせてもらいましょう","Since he's extended such a kind favor,
@@ -192,7 +192,7 @@ Kaho, which one do you want?"
 4001021020410,果穂,"わぁ……！
 どれにしようかな──……","Waaa...!
 Which one should I take─... "
-4001021020420,樹里,………………,"...... "
+4001021020420,樹里,………………,...... 
 4001021020430,樹里,……なぁ、プロデューサー,"... Hey, Producer."
 0000000000000,プロデューサー,ん？　樹里、どうかしたか？,"Hm? What is it, Juri?"
 4001021020440,樹里,"今日撮影したポスターってさ、
@@ -216,5 +216,5 @@ Thanks a lot, Producer!"
 Your drink!"
 4001021020490,智代子,せっかくあったかいの、温くなっちゃうよー！,"Get it while it's nice and warm, or it'll cool off!"
 4001021020500,樹里,おー！　今行く！,Okay! I'm coming!
-info,game_event_communications/400102102.json,
-Translator,Rinka,
+info,game_event_communications/400102102.json,,
+Translator,Rinka,,

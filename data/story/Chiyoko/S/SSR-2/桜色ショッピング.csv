@@ -69,7 +69,7 @@ post them on Twesta together! "
 3010004020400,凛世,はい……参ります……,Yes... Let us go forth...
 3010004020410,智代子,"よし、じゃあみんな行こっか！
 ──夏葉ちゃーん、今行くから待っててー！","Then, let's go everyone! Natsuha-chan, we're coming now so slow down for a bit!"
-3010004020420,樹里,……買い忘れ、ないよな？,"...Did we forget to buy anything? "
+3010004020420,樹里,……買い忘れ、ないよな？,...Did we forget to buy anything? 
 3010004020430,智代子,えっと、あずきでしょ、お砂糖でしょ、食紅でしょ,"Let me check. We have azuki, sugar, and our red food coloring."
 3010004020440,凛世,こちらに、白玉粉も……,And the sweet rice flour is here...
 3010004020450,夏葉,"桜の葉の塩漬けもあるし、これで完璧ね
@@ -105,5 +105,5 @@ post them on Twesta together! "
 3010004020660,智代子,"大丈夫だってば！
 事務所に戻ったら、今度の予定、立てようね？","We've already said it's going to be alright! When we return to the office, you want to set up our plans for next meetup?"
 3010004020670,果穂,──はいっ、ありがとうございます！,"──Yes, thank you very much!"
-info,produce_events/301000402.json,
-Translator,,
+info,produce_events/301000402.json,,
+Translator,,,

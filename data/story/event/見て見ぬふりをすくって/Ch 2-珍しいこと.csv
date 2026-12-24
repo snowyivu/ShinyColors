@@ -5,7 +5,7 @@ The truth is... I'm a bit shocked."
 4001034030020,咲耶,"……私は、みんなをよく知っているつもりでいたけれど
 まだまだ、全然だったんだって──","...I thought that I knew each of you well enough,
 but it seems I'm not there yet──"
-4001034030030,咲耶,そう言われた気がして……,"I feel like that's been made clear to me today... "
+4001034030030,咲耶,そう言われた気がして……,I feel like that's been made clear to me today... 
 4001034030040,咲耶,"──なんて
 すまない、単なるぼやきだよ","──It's nothing.
 Sorry, I was merely talking to myself."
@@ -23,7 +23,7 @@ Good wooork."
 4001034030120,摩美々,……,......
 4001034030130,結華,……,......
 4001034030140,結華,まみみんさぁ、どうかした……？,"Hey Mamimin, is something up...?"
-4001034030150,摩美々,や……,"Nah... "
+4001034030150,摩美々,や……,Nah... 
 4001034030160,摩美々,……はぁ……,...Haaah...
 4001034030170,結華,"──ご、ごめん！
 言いたくなかったら全然いいんだけど……！","──S-Sorry! You don't have to talk about it
@@ -47,7 +47,7 @@ and you want to help..."
 4001034030250,摩美々,"勝手に別の友達を
 巻き込んでいいかどうか、ってー……","...I'm not sure if it's fine to have
 other friends know about it, so..."
-4001034030260,摩美々,あー……,"Ahh... "
+4001034030260,摩美々,あー……,Ahh... 
 4001034030270,摩美々,……三峰ならどうするー？,"...What would you do, Mitsumine?"
 4001034030280,結華,最後投げたね,So you're passing me the ball.
 4001034030290,結華,"──……でも、そうだなぁ……
@@ -86,7 +86,7 @@ other friends or whoever else if necessary."
 is worried about? I wouldn't mention it
 to the other friends or anyone else for sure."
 4001034030440,結華,それで解決できるように頑張る,And I'd do my best to help solve it anyway.
-4001034030450,摩美々,あー……,"Ahh... "
+4001034030450,摩美々,あー……,Ahh... 
 4001034030460,摩美々,……らしい,...That's so like you.
 4001034030470,結華,でしょ,Right.
 4001034030480,結華,……でも、正解かはわかんない,"...But, I don't know what the right answer is."
@@ -96,7 +96,7 @@ or they might not want people to know about it."
 4001034030500,結華,"もっと言えば、解決なんて求めてないかもしれない
 ──そういう気持ちになることもあるのはわかるし……","Or maybe, they're not asking for help at all.
 ──I understand that's how we feel sometimes... "
-4001034030510,摩美々,……,"...... "
+4001034030510,摩美々,……,...... 
 4001034030520,結華,"でも、『それでもどうしたらいいんだろう』って
 考えてるってことは","Even so, the fact that you're asking
 yourself what to do in this situation... "
@@ -127,8 +127,8 @@ hot cocoa once she got to the office."
 4001034030640,結華,"言われずとも！
 合点承知の助～","That goes without saying!
 Just leave it to me～"
-4001034030650,摩美々,…………,"...... "
-4001034030660,結華,…………,"...... "
+4001034030650,摩美々,…………,...... 
+4001034030660,結華,…………,...... 
 0000000000000,プロデューサー,"ただいま戻りました──
 お、摩美々と結華か！　ちょうどよかった","I'm back──
 Oh, Mamimi and Yuika! Good timing."
@@ -150,7 +150,7 @@ What is it, what is it? It's for a variety show, right?"
 いろいろな場所に行くゲームをやるらしい","Seems like you'll be doing a game where you visit
 different places, with the rule ""No going back until
 all five are together""."
-4001034030700,摩美々,…………,"...... "
+4001034030700,摩美々,…………,...... 
 4001034030710,結華,なるほど……？,I see...?
 0000000000000,プロデューサー,"５人バラバラの場所でスタートして、
 出てくるお題に一番合っていると思う場所に行く","The five of you will start at different locations,
@@ -160,7 +160,7 @@ given the best."
 誰かひとりでも揃わなかったら失敗、続行って感じだな","You pass if all members gather in the same place,
 but you fail if even one person is missing, and the 
 game goes on."
-4001034030720,摩美々,…………はぁ……,"...Haaah... "
+4001034030720,摩美々,…………はぁ……,...Haaah... 
 0000000000000,プロデューサー,"一応、なかなか揃わない時のための
 救済措置もあって","Just in case, you'll also get a lifeline
 if you aren't able to gather together."
@@ -171,6 +171,6 @@ for yourselves, or..."
 0000000000000,プロデューサー,"相談する時間がもらえるとか──……って、摩美々？
 ちゃんと聞いてるか？","...get time to discuss among yourselves, or──
 ...Hello, Mamimi? Are you paying attention?"
-4001034030730,摩美々,……タイミング、わるー……,"...Bad timing... "
-info,game_event_communications/400103403.json,
-Translator,"Lewdacriz, Rinka",
+4001034030730,摩美々,……タイミング、わるー……,...Bad timing... 
+info,game_event_communications/400103403.json,,
+Translator,"Lewdacriz, Rinka",,

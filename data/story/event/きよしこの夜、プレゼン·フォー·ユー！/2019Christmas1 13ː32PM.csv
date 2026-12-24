@@ -72,7 +72,7 @@ Is running... together..."
 4001019020330,甜花,"……！
 う、うん……！","......!
 T-that's right...!"
-4001019020340,甜花,アドバイスの……とおり……,"Just like... she said... "
+4001019020340,甜花,アドバイスの……とおり……,Just like... she said... 
 4001019020350,真乃,"すっすっ……
 はっはっ……","Suu, suu...
 Hah, hah..."
@@ -198,5 +198,5 @@ Hey, what──...!"
 ブイあけたらなんか映像繋いどいて────","Hey there,
 when I give the sign, switch it to some recording──"
 4001019020940,あさひ,トナカイ……！,A sleigh...!
-info,game_event_communications/400101902.json,
-Translator,Rinka,
+info,game_event_communications/400101902.json,,
+Translator,Rinka,,

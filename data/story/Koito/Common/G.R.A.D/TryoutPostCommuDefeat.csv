@@ -1,6 +1,6 @@
 id,name,text,trans
 0000000000000,プロデューサー,"小糸……お疲れ様
-残念だったな","Koito...you worked hard.
+残念だったな","Koito... you worked hard.
 It was so close."
 6022003030010,小糸,"あ……
 ごめんなさい、プロデューサーさん","Ah...
@@ -27,5 +27,5 @@ I'd like to discuss with you."
 ……はい…………","...!
 ...Of course..."
 6022003030050,小糸,……よろしくお願いします、プロデューサーさん,"...Let's give it our all, Producer-san."
-info,produce_events/602200303.json,
-Translator,pyon,
+info,produce_events/602200303.json,,
+Translator,pyon,,

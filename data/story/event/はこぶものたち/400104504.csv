@@ -29,7 +29,7 @@ They're looking for someone to host it"
 0000000000000,プロデューサー,"急だし、短期間だけだけど
 いい仕事だと思う","It's quite sudden, and it's only for a short time,
 but I think it's a good offer."
-4001045040060,灯織,ナビゲーター……,"Hosting a segment... "
+4001045040060,灯織,ナビゲーター……,Hosting a segment... 
 4001045040070,灯織,"……でも私
 ルールもよくわかっていなくて……","... But I don't 
 really know the rules... "
@@ -47,7 +47,7 @@ to be more familiar with the game."
 0000000000000,プロデューサー,"視聴者と一緒に
 学んでいこうってスタンスの方が重視されると思う","I think what they'd value more is an approach like 
 you'll be learning together with the viewers."
-4001045040100,灯織,……,"...... "
+4001045040100,灯織,……,...... 
 0000000000000,プロデューサー,"……いや
 ごめんごめん、いきなり","... Nah.
 Sorry, I got ahead of myself."
@@ -97,7 +97,7 @@ We'll be back next week to find yet another heart-pounding scene!"
 0000000000000,アナウンサー,"さぁ風野さん、初のナビゲート
 いかがでした？","Now, Kazano-san, how did you find
 your first time hosting the show?"
-4001045040170,灯織,……,"...... "
+4001045040170,灯織,……,...... 
 0000000000000,プロデューサー,"……あんまり時間はないけど、考えてみてくれ
 あくまで────","... There's not much time, but do think about it.
 Remember, at the end of the day────"
@@ -112,18 +112,18 @@ together with the viewers of our show."
 来週もお楽しみに。バイバイ』","""────Hiori Kazano's VAR!
 See you next week. Bye-bye."""
 4001045040211,真乃＆めぐる,わ……っ,Waahh...!
-4001045040220,真乃,すごいね、灯織ちゃん……っ,"Hiori-chan's so cool... "
+4001045040220,真乃,すごいね、灯織ちゃん……っ,Hiori-chan's so cool... 
 4001045040230,めぐる,"すごいすごーい！
 難しい話、いっぱいしてた！","That's so, so cool!
 She talked about a lot of complicated stuff there!"
-4001045040240,真乃,うん……っ,"Yeah... "
+4001045040240,真乃,うん……っ,Yeah... 
 0000000000000,プロデューサー,────お疲れ様、灯織,"───Good work, Hiori."
 0000000000000,プロデューサー,よく頑張った,You did your best.
 4001045040250,灯織,"────
 プロデューサー……","────
 Producer... "
 4001045040260,めぐる,ユニフォームも似合ってたね！,That uniform looked great on her too!
-4001045040270,真乃,うん……っ,"Yeah... "
+4001045040270,真乃,うん……っ,Yeah... 
 4001045040280,灯織,"……なんというか
 大丈夫……だったでしょうか","... How do I say this.
 Do you think... it went alright?"
@@ -156,7 +156,7 @@ But... "
 You have a team here."
 0000000000000,真乃,────やれるよ……っ,────You can do it...!
 0000000000000,AD,────あっ、風野さーん……！,"───Ah, Kazano-saaan...!"
-4001045040360,灯織,……っ,"...... "
+4001045040360,灯織,……っ,...... 
 0000000000000,プロデューサー,"……おっ、呼んでくれてる
 お礼のご挨拶だ","... Oh, they're calling for you.
 Go show them your appreciation."
@@ -164,11 +164,11 @@ Go show them your appreciation."
 0000000000000,プロデューサー,"遠慮しなくていい。最初からあれもこれもできないよ
 でも、次も出たいって思えるなら……","There's no need to feel ashamed. It's natural not to be able to do everything well in the beginning. But, if you do feel that you'd like to show up again... "
 0000000000000,プロデューサー,灯織も、チームにならなきゃ,"You have to become part of the team too, Hiori."
-4001045040380,灯織,……,"...... "
+4001045040380,灯織,……,...... 
 4001045040390,めぐる,『バイバイ』,"""Bye-bye"""
 4001045040400,真乃,『バイバイ』……っ,"""Bye-bye""... "
 4001045040410,灯織,……はい！,... Yes!
-0000000000000,プロデューサー,────はぁ……,"────Haaah... "
+0000000000000,プロデューサー,────はぁ……,────Haaah... 
 0000000000000,プロデューサー,"はは、まさかの急展開だ
 焦るよな","Haha, that was a sudden turn of events.
 I'd be nervous, too."
@@ -189,7 +189,7 @@ In that case───"
 4001045040450,灯織,"────あ……
 ふふ","────Ah... 
 Fufu."
-4001045040460,灯織,報告会、遅れられない……,"I can't be late for our debrief... "
+4001045040460,灯織,報告会、遅れられない……,I can't be late for our debrief... 
 4001045040470,灯織,"『ありがとう
 ふたりのおかげ』","""Thank you so much.
 It's all thanks to you two."""
@@ -218,5 +218,5 @@ hope for those who deliver."""
 4001045040530,真乃,"『わたしたちが、
 フードデリバリーの明日を応援します』","""We're supporting a better tomorrow
 for food delivery."""
-info,game_event_communications/400104504.json,
-Translator,Rinka,
+info,game_event_communications/400104504.json,,
+Translator,Rinka,,

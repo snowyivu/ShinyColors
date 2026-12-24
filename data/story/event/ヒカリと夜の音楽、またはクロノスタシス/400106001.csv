@@ -76,7 +76,7 @@ and your radiance, will reach the audience."
 Let's all do our best together!"
 4001060010060,真乃,……灯織ちゃん、めぐるちゃん,"Hiori-chan, Meguru-chan..."
 4001060010070,真乃,行こう、一緒に……っ,"Let's go, together..."
-4001060010071,灯織＆めぐる,うん,"Yeah. "
+4001060010071,灯織＆めぐる,うん,Yeah. 
 4001060010080,めぐる,"ねぇ……
 真乃、灯織……","Hey...
 Mano, Hiori..."
@@ -141,5 +141,5 @@ Being together like this feels like it's a given..."
 4001060010280,灯織,……ずっと、当たり前にするんでしょ？,"...We're going to make it so it always feels like this, right?"
 4001060010290,真乃,うん……,Yeah...
 4001060010300,真乃,ずっとずっと──……,"Forever, and ever──......"
-info,game_event_communications/400106001.json,
-Translator,bike,
+info,game_event_communications/400106001.json,,
+Translator,bike,,

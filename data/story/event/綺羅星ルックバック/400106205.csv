@@ -129,7 +129,7 @@ Enjoy the Premium Chocolate Daifuku!"
 0000000000000,芸人（ツッコミ）,"バッチリ食リポできれば、
 ここでのミッションはクリアとなるので──────","If you can review the food perfectly,
 The mission will be cleared──────"
-4001062050620,果穂,…………,"............ "
+4001062050620,果穂,…………,............ 
 4001062050630,果穂,（…………あたしのせい、かな）,(............Was it my fault?)
 4001062050640,智代子,"よーし、果穂！
 いざ尋常に、勝負だよ！","Alright, Kaho!
@@ -179,5 +179,5 @@ arrive to the hotel."
 0000000000000,プロデューサー,どうぞ？　果穂,Here you go? Kaho.
 4001062050800,果穂,……っ,......
 4001062050810,果穂,あ、ありがとうございます……っ,T-Thank you...
-info,game_event_communications/400106205.json,
-Translator,,
+info,game_event_communications/400106205.json,,
+Translator,,,

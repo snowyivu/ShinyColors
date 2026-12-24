@@ -4,7 +4,7 @@ id,name,text,trans
 0000000000000,冬優子の母,"ふふっ……！　プロデューサーさん、
 今日も素敵なお話をありがとうございました……！","Heehee... ! Producer-san, thank you so much
 for sharing such wonderful stories today... !"
-0000000000000,冬優子の母,うちの子、頑張ってるんですねぇ……,"My little girl's doing her best... "
+0000000000000,冬優子の母,うちの子、頑張ってるんですねぇ……,My little girl's doing her best... 
 2018007010010,冬優子,ちょっ、お母さん……！,"Hey, Mom... !"
 0000000000000,プロデューサー,"はい
 冬優子さんは、とても頼りになるアイドルで──","Yes.
@@ -24,7 +24,7 @@ so I don't need to talk about it!"
 We're done for today!"
 0000000000000,冬優子の母,え～,Ehh～
 2018007010050,冬優子,いいわよねっ、プロデューサー！,"Right, Producer!?"
-0000000000000,プロデューサー,ははは……,"Hahaha... "
+0000000000000,プロデューサー,ははは……,Hahaha... 
 0000000000000,プロデューサー,"──……ええと、それではお母さん
 本日はご報告とあわせて、一点ご相談がありまして","──... Umm, in addition to our activity report, 
 I have something to discuss with you today."
@@ -65,7 +65,7 @@ I'll get in a bad mood right now."
 0000000000000,プロデューサー,"そんなつもりじゃないよ
 ただ、本当のことだ","That's not my intention at all.
 It's just the truth."
-2018007010100,冬優子,…………,"...... "
+2018007010100,冬優子,…………,...... 
 2018007010110,冬優子,"……うっさい
 言われなくてもわかってんのよ","... Shut up.
 I get that without you saying it."
@@ -97,9 +97,9 @@ So both of you, go back to the living room!"
 2018007010200,冬優子,ふゆはここ片付けたら行くから,I'll head over after I tidy this up.
 0000000000000,プロデューサー,何か手伝ったりとか──,Is there anything I can help──
 2018007010210,冬優子,いい,I'm good.
-2018007010220,冬優子,……そんなことより,"... Rather than that... "
+2018007010220,冬優子,……そんなことより,... Rather than that... 
 2018007010230,冬優子,"ふゆがグッズの山崩してたー、なんて
 誰かに漏らさないようにしてよね","You'd better not let it slip that
 I broke down a huge pile of anime goods."
-info,produce_events/201800701.json,
-Translator,Rinka,
+info,produce_events/201800701.json,,
+Translator,Rinka,,

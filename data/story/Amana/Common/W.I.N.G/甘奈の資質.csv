@@ -102,7 +102,7 @@ far, so don't worry too much about it."
 1014001020190,甘奈,"プロデューサーさん、そんなふうに思ってくれてたんだ
 でもね、甘奈は……","Producer-san, even if you think like that, the truth
 is, I..."
-0000000000000,プロデューサー,大丈夫だ,"It'll be alright. "
+0000000000000,プロデューサー,大丈夫だ,It'll be alright. 
 1014001020200,甘奈,え？,Eh?
 0000000000000,プロデューサー,甘奈には、甜花がいるじゃないか,"After all, you have Tenka. "
 1014001020210,甘奈,"あ、そっか
@@ -119,7 +119,7 @@ be alright!"
 これから頑張っていこうな、甘奈！","Yeah, that's right!
 Let's do our best from now on, Amana!"
 0000000000000,プロデューサー,"さっきのステージ、
-立派にこなせていたじゃないか","It seems you handled the live just now pretty well. "
+立派にこなせていたじゃないか",It seems you handled the live just now pretty well. 
 1014001020240,甘奈,不安っていうほどじゃないんだけどねー,"It's not like I'm really anxious, but..."
 1014001020250,甘奈,"周りのアイドルたちのすっごいやる気を見てたら……
 甘奈、それについていけるのかなって","When I looked around at all the idols who are so
@@ -141,5 +141,5 @@ You're really thoughtful about me."
 俺は甘奈のプロデューサーなんだからな","Of course I am. I'm your producer, after all."
 1014001020280,甘奈,プロデューサーさん、ありがとっ！,"Producer-san, thank you!"
 1014001020290,甘奈,じゃあ、とことん話聞いてもらうねっ,"Well then, you better listen closely later, okay?"
-info,produce_events/101400102.json,
-Translator,,
+info,produce_events/101400102.json,,
+Translator,,,

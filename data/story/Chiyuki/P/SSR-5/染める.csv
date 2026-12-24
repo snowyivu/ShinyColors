@@ -3,8 +3,7 @@ id,name,text,trans
 2016012020020,千雪,うーん……,Hmm...
 0000000000000,プロデューサー,もう一回……かな,One more time... I guess.
 2016012020030,千雪,『……私……っ！』,"""...I...!"""
-2016012020040,千雪,はぁ……,"Haa...
-"
+2016012020040,千雪,はぁ……,"Haa..."
 2016012020050,千雪,あ、あの……,U-Um...
 2016012020060,千雪,今のじゃ、いまいち……ですよね……！,It wasn't good enough this time too... huh...!
 0000000000000,プロデューサー,"演技で頬を染めるって、難しいよなぁ……
@@ -87,5 +86,5 @@ different from the emotions portrayed in the script."
 もうちょっと描き込んでみますね","──Alright. 
 I'll try drawing a little more."
 2016012020350,千雪,私の顔と、向かい合いながら,While I face my own expression.
-info,produce_events/201601202.json,
-Translator,cloverbunz,
+info,produce_events/201601202.json,,
+Translator,cloverbunz,,

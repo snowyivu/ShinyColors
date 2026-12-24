@@ -1,0 +1,188 @@
+id,name,text,trans
+2024005020010,にちか,────……,────……
+0,プロデューサー,"──────
+……にちか","──────
+...Nichika."
+2024005020020,にちか,"…………──────
+────はいー……","......──────
+────Yeees...?"
+0,プロデューサー,"…………あぁ、いや
+すまんな、いいんだ……","......Ah, no.
+Sorry, it’s nothing..."
+2024005020030,にちか,"えー……
+いいんだったら話しかけなくてよくないですかー……","Ehh...
+If it’s nothing, why even say anything...?"
+0,プロデューサー,"すまん、その……
+大丈夫かなって思って…………","Sorry, I just...
+I was wondering if you were okay......"
+2024005020040,にちか,"…………うわ……絶対大丈夫じゃない状況で……
+大丈夫かって聞いてきますよねプロデューサーさん……","......Wow... When I’m obviously not okay...
+that’s when you ask if I’m okay, Producer-san..."
+2024005020050,にちか,"…………ぁぁぁ…………
+……あっつ…………──────","......Aaah......
+...So hot......──────"
+0,プロデューサー,"……だよな
+ちょっとでも俺の陰に入ってくれ","...Yeah, it is.
+Here, stand where I can block the sun for you a bit."
+2024005020060,にちか,"あー……
+そういうの……意味ないのでー…………","Ahh...
+That... won’t make any difference......"
+0,プロデューサー,"そうか……？
+それなりに変わると思うんだけど","You think so...?
+I’d say it makes some difference."
+2024005020070,にちか,"……
+うざ…………","...
+What a pain......"
+0,プロデューサー,な、にち────,N-Nichi────
+2024005020080,にちか,あーもうしゃべるのうざいーーー…………,"Ahh, even talking is a paaain......"
+0,プロデューサー,……じゃあ、アイス食べるか？,"...Want some ice cream, then?"
+2024005020090,にちか,えっ……,Eh...?
+2024005020100,にちか,はーーーー！　スーパー最高じゃないですか！？,Haaaah! Aren’t supermarkets the best?!
+0,プロデューサー,"おう、ガーっと冷やしてくれるよな！
+────いいぞ、どれでも選んでくれ。おごるから","Yeah, that blast of cold air cools you right down!
+────Go on, pick whichever one you want. My treat."
+2024005020110,にちか,"あははっ、えー
+いくらまでアリです？","Ahaha, ehh...
+So what’s my limit?"
+0,プロデューサー,"いや、いくらまでっていうか……
+なんでもかまわないよ","Well, I didn’t have a limit in mind...
+Anything you want is fine."
+2024005020120,にちか,"…………！
+えっ、じゃ300円ちょっとまでいけます！？","......!
+Eh, so I can go a little over 300 yen?!"
+0,プロデューサー,"え、うん
+300円くらいなら全然……","Eh? Sure.
+300 yen or so is no big deal..."
+2024005020130,にちか,"うーわ、300円バカにする感覚めっちゃめちゃパンチ
+なんですけど今だけちょっと例外にしますね！","Wooow, acting like 300 yen is nothing?
+That’s a seriously punchable offense.
+But I’ll let it slide just this once!"
+0,プロデューサー,お、おう────,O-okay────
+2024005020140,にちか,アイスやめよーーー……！,"I’ll skip the ice cream, thennn...!"
+0,プロデューサー,────えっ,────Eh?
+0,プロデューサー,"……それは、ええと
+お菓子なのか？","...Is that, um...
+some kind of candy?"
+2024005020150,にちか,"いや見たらわかりますよね……！
+めっっちゃアクセサリーですけど……！","I mean, can’t you tell just by looking...?!
+It’s sooo obviously accessory...!"
+0,プロデューサー,"いやその……アクセサリーが何かひとつと
+チョコレートがひとつ入ってる、って感じなのかな","Well, I mean... Is it the kind that comes with
+one piece of accessory and one chocolate?"
+2024005020160,にちか,"まぁ、ですねー
+お姉ちゃんこういうの絶対買ってくれないんでー","Well, yeah.
+My big sister would never buy me stuff like this."
+0,プロデューサー,"はは、自分で買ってもいいんじゃないか？
+このくらいは","Haha, couldn’t you buy it yourself?
+At that price, I mean."
+2024005020170,にちか,"わー……300円くらいとか思ってるのほんとやばいし
+私バイト減らしてるの知ってますよねー？","Wow... You really think “it’s only 300 yen”? That’s wild.
+You know I’ve cut back on my shifts, right?"
+0,プロデューサー,"いや、うん……！
+それはそうなんだけど────","Well, yeah...!
+I know you have, but────"
+2024005020180,にちか,"それにこういうの、
+買ってもらうからワクワクするんじゃないですかー！","Besides, with stuff like this,
+having someone buy it for you is what makes it exciting!"
+0,プロデューサー,──────,──────
+select,,"どのアクセサリーが
+出てほしいんだ？",Which piece are you hoping to get?
+select,,"……欲しいのが
+出ればいいんだけど",...I hope you get the one you want.
+select,,"それ着けて
+出かけたりするのか",Would you wear it when you go out?
+2024005020190,にちか,"えーーと、これですね！　このネックレス
+おっきいペアシェイプのペリドット！","Ummm, this one! The necklace
+with the big pear-shaped peridot!"
+0,プロデューサー,"お、おお……！
+何億円って感じだな……！","O-ohh...!
+Looks like it’s worth hundreds of millions of yen...!"
+2024005020200,にちか,"えへへ～でしょー？
+でもめっっっちゃ可愛くないですか？","Ehehe, right?
+But isn’t it sooo cute?"
+0,プロデューサー,"うん
+────きっとよく似合うよ","Yeah.
+────I bet it’d look great on you."
+2024005020210,にちか,"──────っ
+ま、まぁ……300円なんでぴったりですよね私にー","──────!
+W-well... it’s only 300 yen, so it’s perfect for me, right?"
+0,プロデューサー,……,……
+0,プロデューサー,……ええと,...Umm...
+0,プロデューサー,"300円くらい、とか思ってる人は
+パンチだよ。俺的に","Calling it “only 300 yen” is a punchable offense.
+In my book, anyway."
+2024005020220,にちか,"………………っ
+うーわ…………",".........!
+Wooow......"
+2024005020230,にちか,うーわ………………！,Wooow.........!
+0,プロデューサー,"ほら、レジ行こう
+──アイスもサービスするからさ","Come on, let’s go pay.
+──I’ll throw in the ice cream, too."
+2024005020240,にちか,"えー、適当ー……！
+私が何出てほしいかって、考えました！？","Ehh, you’re just saying that...!
+Did you even think about which one I’d want?!"
+0,プロデューサー,あ、いや……,"Ah, well..."
+0,プロデューサー,"ごめんごめん
+俺にはあんまりアクセサリーのことはわからないけど──","Sorry, sorry.
+I don’t know much about jewelry, but──"
+0,プロデューサー,"そうだなぁ、
+このアイスの形の指輪なんて可愛いんじゃないか？","Let’s see...
+How about this ring shaped like ice cream? It’s cute."
+2024005020250,にちか,"うわー！
+それ今食べたいだけじゃないですかー","Wooow!
+You just want ice cream right now, don’t you?"
+0,プロデューサー,え？　あぁ、そうかな……！,"Eh? Ah, maybe I do...!"
+2024005020260,にちか,"ちゃんと考えてくださいよー
+私がどれつけたら可愛いか！","Give it some real thought, okay?
+Which one would look cute on me?!"
+2024005020270,にちか,"────どの箱にしよっかなー……
+奥の方のやつ買うと当たるって感じするんですよねー……","────Now, which box should I pick...?
+I feel like I’ve got better odds with one from the back..."
+0,プロデューサー,"……
+そうやって選んでるにちかは、可愛いよ","...
+You look cute picking one out like that, Nichika."
+2024005020280,にちか,"……っ
+て、適当なこと言うなぁ……！","...!
+D-don’t just say things you don’t mean...!"
+0,プロデューサー,"これは適当じゃない
+……にちかにもわかってもらいたいよ。にちかのいいとこ","I mean this, Nichika.
+...I want you to see the good things about yourself, too."
+2024005020290,にちか,"──────う、うわー……
+じゃあさっきのやっぱり適当だったんだー！","──────W-wow...
+So you were just saying it earlier!"
+2024005020300,にちか,"…………これにしますねー
+お会計お願いしますー","......I’ll go with this one.
+Can you pay for it, please?"
+2024005020310,にちか,え？,Eh?
+0,プロデューサー,"いや、実用できるのかなって
+小さい子用のおもちゃみたいだからさ","I just wondered if you could actually wear it.
+It looks like a toy for little kids."
+2024005020320,にちか,"うーわー……！
+的確にワクワク潰しますねプロデューサーさんー！","Wooow...!
+You know just how to kill the excitement, Producer-san!"
+0,プロデューサー,い、いやすまん……！,"N-no, sorry...!"
+2024005020330,にちか,"ほら想像してみてくださいー
+この写真、おっっきいイヤリング！","Come on, picture it.
+See these earrings in the photo? They’re huuuge!"
+2024005020340,にちか,"カッティング、結構本格的なんですよねー……
+ほら！！","The way the stones are cut looks pretty legit...
+Look!!"
+0,プロデューサー,"おう……！
+にちかの耳についてるとして──────","Okay...!
+I’m picturing you wearing them, Nichika──────"
+0,プロデューサー,"────うん。確かに
+おもちゃかどうかは関係ないよな","────Yeah. You’re right.
+It doesn’t matter if they’re toys."
+2024005020350,にちか,はいー,Yep.
+0,プロデューサー,にちかが着ければ、宝石だよ,"On you, Nichika, they’re jewels."
+0,プロデューサー,"会計したら着けて帰ろうか
+どれが出てもさ？","Once we’ve paid, how about wearing it home?
+Whichever one you get?"
+2024005020360,にちか,"……っ────
+そ、それはどうですかねー……！","...!────
+W-well, I don’t know about that...!"
+2024005020370,にちか,"……めっちゃめちゃ
+ただの安物のおもちゃだからなー！！","...I mean, it really is
+just a cheap toy, you know!!"
+info,produce_events/202400502.json,,
+Translator,eDen,,

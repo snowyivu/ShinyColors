@@ -1,0 +1,64 @@
+id,name,text,trans
+20000140010010,甘奈,"（今日は……
+レッスンもお仕事もお休みだよね）","(For today... I don't think I have any lessons or work
+scheduled... Right?)"
+20000140010020,甘奈,（お洋服見に行こうかな）,(Maybe I'll go check out some clothes～)
+20000140010030,甘奈,"（あれ、でもそういえば……
+昨日プロデューサーさん……）","(Oh, wait... Come to think of it, yesterday Producer...)"
+20000140010040,甘奈,"プロデューサーさん
+このあとってまだやることある？","Producer, do you still have a lot to do after this?"
+00000000000000,プロデューサー,ああ、結構仕事が残っててな……,"Yeah, I've still got quite a bit of work left..."
+20000140010050,甘奈,お疲れ様です,You've been working hard!
+00000000000000,プロデューサー,"おお、お疲れ様……
+……あれ？　甘奈、今日何かあったっけ？","Oh, thanks... You're working hard too...
+Huh? Wait, Amana, did you have something scheduled
+today?"
+20000140010060,甘奈,ちょっと、忘れ物しちゃったの……,I think I left something behind...
+00000000000000,プロデューサー,"そうか……
+そういうことなら大丈夫だ……！","Oh, I see...
+Well, in that case, you're welcome to stay here...!"
+20000140010070,甘奈,（やっぱり、ちょっと疲れてるね……）,(He really does look a little tired...)
+20000140010080,甘奈,"（でも……今はきっと
+無理をしなくちゃいけない時、なんだよね……）","(But... This must be one of those times when he has
+to push himself a little...)"
+20000140010090,甘奈,"『ママ、ごめん！
+家に帰るの、ちょっと遅くなりそう！』"," ""Mama, sorry! I think I'll be home a little later
+than usual!"""
+00000000000000,プロデューサー,"……？
+忘れ物はもういいのか？","...?
+Did you find what you were looking for?"
+20000140010100,甘奈,"勘違いだったみたい……！
+でも、せっかく来たから、ここで課題やってもいいかな？","Turns out I didn't leave anything behind..!
+But since I'm already here, would it be okay if I
+worked on some homework?"
+00000000000000,プロデューサー,ああ、大丈夫だ,"Sure, that's fine."
+20000140010110,甘奈,えへへ、ありがと！,"Ehehe, thanks!"
+20000140010120,甘奈,"でも、その前に、ちょっとコンビニ行ってくるね
+何か欲しいもの、ある？","But before that, I'm going to run to the convenience
+store. Do you want me to get you anything?"
+00000000000000,プロデューサー,"いや、平気だよ
+ありがとうな","No, I'm okay. Thanks, though."
+20000140010130,甘奈,はーい,Okaaay～!
+00000000000000,プロデューサー,"……ふー……
+こんなところか……", Phew... That should about do it...
+20000140010140,甘奈,"あ、終わったんだね、お疲れ様！
+お腹空いてない？","Oh, you're finished! Good work～!
+Are you hungry?"
+00000000000000,プロデューサー,"そうだな……
+……確かに、ちょっと空いてる","Hmm... Actually, yeah. A little."
+20000140010150,甘奈,"冷蔵庫にプリンとケーキがあるよ
+どっちがいい？","There's pudding and cake in the fridge.
+Which would you like?"
+00000000000000,プロデューサー,"……？　じゃあ、プリンを……
+って甘奈、もしかしてそれ……","...? Then I'll have the pudding...
+Wait, Amana, is that...?"
+20000140010160,甘奈,"すぐに用意するねっ！
+コーヒーとセットにしま～す☆","I'll get it ready right away～!
+And I'll bring you some coffee to go with it～☆"
+00000000000000,プロデューサー,……,.......
+00000000000000,プロデューサー,甘奈ー！,"Hey, Amana...!"
+20000140010170,甘奈,なーにー？,Yees～?
+00000000000000,プロデューサー,"ありがとなー！
+すごく嬉しいよ！",Thanks! This really means a lot to me!
+info,produce_events/2000014001.json,,
+Translator,Yuzukicchi,,

@@ -28,7 +28,7 @@ now if it weren't for her."
 6902001090050,社長,なら、私たちのことは気にせず\n早く行ってこい,"Well, don't mind us.
 Go and see her!"
 6901001090070,はづき,彼女のこと、いっぱい\n褒めてあげてくださいねー！,Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,──円香……！,──Madoka...!
 6021001090010,円香,……何か用ですか\nもう帰るところなんですが,"...What is it? 
 I was just about to go home."
@@ -84,5 +84,5 @@ your usual self?"
 See you tomorrow."
 6021001090220,円香,…………,......
 6021001090230,円香,………………プロデューサー,............Producer.
-info,produce_events/602100109.json,
-Translator,,
+info,produce_events/602100109.json,,
+Translator,,,

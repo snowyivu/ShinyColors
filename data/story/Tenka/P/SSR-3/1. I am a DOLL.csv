@@ -11,23 +11,23 @@ so far... )"
 この時間だともう始まってるな……）","(I managed to wrap up that overlapping meeting
 quickly... but they must have already started by now...)"
 0000000000000,プロデューサー,（──おっと、あのスタジオか）,(──Oh... that's the studio.)
-0000000000000,プロデューサー,すみません、遅れまし……,"Sorry for being la... "
-2015009010030,甜花,…………,"...... "
-2015009010040,甜花,……………………,"......... "
+0000000000000,プロデューサー,すみません、遅れまし……,Sorry for being la... 
+2015009010030,甜花,…………,...... 
+2015009010040,甜花,……………………,......... 
 0000000000000,カメラマン,そのまま、目線だけ少し左にもらえるかな？,"Could you keep your pose like that, and
 just look a little to the left?"
-2015009010050,甜花,は、はい……,"Y-Yes... "
+2015009010050,甜花,は、はい……,Y-Yes... 
 2015009010060,甜花,…………あ,... Ah.
-2015009010070,甜花,……,"...... "
+2015009010070,甜花,……,...... 
 2015009010071,甜花,……あっ,... Ah!
 0000000000000,カメラマン,"甜花ちゃーん
 笑顔になるのはまだ早いよー","Tenka-chaaan.
 It's a little too early for you to be smiling."
-2015009010080,甜花,あうう……,"Auuu... "
+2015009010080,甜花,あうう……,Auuu... 
 0000000000000,カメラマン,もう少しだけ、お人形さんでいてねー,"Stay just like a doll for a little bit longer, okayー"
-2015009010090,甜花,あう、ごめんなさい……,"Auu... sorry... "
+2015009010090,甜花,あう、ごめんなさい……,Auu... sorry... 
 0000000000000,カメラマン,──少し、休憩しようか,──Why don't we take a short break?
-0000000000000,プロデューサー,ごめんな、集中途切れさせちゃって……,"Sorry for breaking your concentration... "
+0000000000000,プロデューサー,ごめんな、集中途切れさせちゃって……,Sorry for breaking your concentration... 
 2015009010100,甜花,"プロデューサーさん、悪くない……
 甜花が……ちゃんと、できなかった……","Producer-san, that's not your fault... 
 Tenka... couldn't do it right... "
@@ -48,7 +48,7 @@ make a good doll... ?"
 0000000000000,プロデューサー,"ああ
 まるで甜花じゃな──……","Yeah.
 Almost like you weren't really──... "
-0000000000000,プロデューサー,…………,"...... "
+0000000000000,プロデューサー,…………,...... 
 2015009010150,甜花,…………？,...... ?
 0000000000000,プロデューサー,"……いや、甜花らしさを活かした
 いい表情だったよ","... I mean, you made use of your very own 
@@ -61,7 +61,7 @@ Nihehe... "
 So just do it naturally, without pushing yourself too
 hard."
 0000000000000,プロデューサー,甜花らしく、な,"Just be yourself, alright?"
-2015009010170,甜花,自然に……,"Naturally... "
+2015009010170,甜花,自然に……,Naturally... 
 2015009010180,甜花,て、甜花、もう一回頑張ってくる……！,"T-Tenka, is going to give it another shot... !"
 2015009010190,甜花,"えと、その……
 て、甜花らしく……！","Uh, umm... 
@@ -74,5 +74,5 @@ B-Be myself... !"
 行ってきます……！","Yeah... !
 It's go time... !"
 2015009010210,甜花,……甜花、らしく……！,"... Just be, myself... !"
-info,produce_events/201500901.json,
-Translator,"@kotonekotoP, Rinka",
+info,produce_events/201500901.json,,
+Translator,"@kotonekotoP, Rinka",,

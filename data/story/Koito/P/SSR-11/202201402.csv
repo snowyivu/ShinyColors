@@ -3,7 +3,7 @@ id,name,text,trans
 お乗りのお客様は──……","Attention all passengers. The bus scheduled at 
 19:30 hours will be arriving shortly──..."
 2022014020010,小糸,"（わたしが乗るのは20時のバスだから……
-お茶を買ったら、乗り場の方に行こうかな……）","(The bus doesn’t leave until 8pm... 
+お茶を買ったら、乗り場の方に行こうかな……）","(The bus doesn't leave until 8pm... 
 I guess I'll buy some tea before heading over.)"
 2022014020020,小糸,…………,......
 0000000000000,友達連れの学生,ねぇねぇ、途中でパーキング寄るんだっけ？,"Heeeey, are we gonna stop by the parking lot first?"
@@ -38,7 +38,7 @@ the other members with me... but now...)"
 プロデューサーさんからもメッセージ……）","(Texts from my mom and
 Producer-san, too...)"
 2022014020150,小糸,…………,...
-2022014020160,小糸,……ふふっ,"...Ehehe. "
+2022014020160,小糸,……ふふっ,...Ehehe. 
 2022014020170,小糸,"（お母さんとプロデューサーさん
 最後の部分、同じこと書いてる）",(They both wrote the same thing at the end...)
 0000000000000,off,『気を付けていってらっしゃい』,"""Be careful and have a safe trip."""
@@ -55,5 +55,5 @@ felt...? Every time they went outside?)"
 but still, I can't shake this anxious feeling...)"
 2022014020230,小糸,（──……でも）,(──But I...)
 2022014020240,小糸,やってみるって、決めたから……,"...This was my decision, I'm going to see it through...!"
-info,produce_events/202201402.json,
-Translator,pyon,
+info,produce_events/202201402.json,,
+Translator,pyon,,

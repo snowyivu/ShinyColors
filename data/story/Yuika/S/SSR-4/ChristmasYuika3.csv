@@ -38,8 +38,7 @@ id,name,text,trans
 3007009030240,結華,"でも、あの時さくやんとたまたま会って、
 さくやんが背中を押してくれてなかったら！",But that only happened because I met with you and you gave me that push I needed!
 3007009030250,結華,"三峰は家族にカードなんて送ってないんだよねぇ
-多分、クリスマスプレゼント自体途中で諦めてたし","If you hadn't, I would have never sent that card to my family. In fact, I probably would have given up on getting them a Christmas gift altogether.
-"
+多分、クリスマスプレゼント自体途中で諦めてたし","If you hadn't, I would have never sent that card to my family. In fact, I probably would have given up on getting them a Christmas gift altogether."
 3007009030260,結華,──ということはつまりー？,"So that means, in other words?"
 3007009030270,咲耶,『……つまり？』,[...In other words?]
 3007009030280,結華,"さくやんのおかげで三峰の気持ちが届いたし、
@@ -94,5 +93,5 @@ id,name,text,trans
 結華は付き合ってくれるかい……？』","[Um, Yuika? If I said I didn't want you to hang up the phone just yet, would you stay here and keep talking with me?]"
 3007009030630,結華,当然！,Of course I would!
 3007009030640,結華,じゃあ早速今日イチの面白かった話なんだけど──,"So, you will not believe the funniest thing that happened to me earlier──"
-info,produce_events/300700903.json,
-Translator,,
+info,produce_events/300700903.json,,
+Translator,,,

@@ -39,13 +39,13 @@ id,name,text,trans
 3013010010280,果穂,"あたしはマメ丸が大好きで
 マメ丸もきっとあたしが大好きなので……","I love Mamemaru, and I'm sure Mamemaru loves me too..."
 3013010010290,果穂,だから、『仲良しの笑顔』です！,"So it's our ""Buddy Smile""!"
-3013010010300,夏葉,そうね……,"I see... "
-3013010010310,夏葉,マメ丸は果穂の家族だものね──……,"Mamemaru is like a member of your family... "
+3013010010300,夏葉,そうね……,I see... 
+3013010010310,夏葉,マメ丸は果穂の家族だものね──……,Mamemaru is like a member of your family... 
 3013010010320,夏葉,…………！,......!
 3013010010330,果穂,……夏葉さん？,...Natsuha-san?
 3013010010340,夏葉,"改めてこうやって見ると……
 果穂とマメ丸ってそっくりね……！？","Now that look closely, don't you and Mamemaru look a bit alike!?"
-3013010010350,果穂,えっ、そうですか？,"Really? "
+3013010010350,果穂,えっ、そうですか？,Really? 
 3013010010360,夏葉,"ええ、ちょっと……
 マメ丸みたいにしても構わないかしら？","Yes, in fact... Would you mind if I did something like in the photo?"
 3013010010370,果穂,えっ……？,Huh...?
@@ -84,5 +84,5 @@ id,name,text,trans
 3013010010620,果穂,"それに、写真を見ればとっても仲良しだって
 すぐにわかります！",And when they look at the picture I'm sure they'll say we look really buddy-buddy!
 3013010010630,果穂,写真をとる時は『仲良しの笑顔』で写りますから……！,"Cause when we take it, we'll be making a ""Buddy Smile""!"
-info,produce_events/301301001.json,
-Translator,Vio,
+info,produce_events/301301001.json,,
+Translator,Vio,,

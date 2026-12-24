@@ -60,7 +60,7 @@ And Hinana will come second!"
 3023004030310,小糸,ちょ、ちょっと……！,H-Hey......!
 3023004030320,小糸,待ってよ雛菜ちゃん……！,"Wait, Hinana-chan......!"
 3023004030330,小糸,"わ、わたし
-日誌出して来なきゃだから……！","I-I gotta go submit my journal......! "
+日誌出して来なきゃだから……！",I-I gotta go submit my journal......! 
 3023004030340,雛菜,小糸ちゃん、早く～～～！,"Quickly, Koito-chan～～～!"
 3023004030350,小糸,"だから雛菜ちゃん
 廊下は走っちゃ──……","Ah, I've already said it just now, but you shouldn't
@@ -91,5 +91,5 @@ W-Why......"
 some snacks, right?"
 3023004030470,円香,………………,.........
 3023004030480,円香,……ほんと馬鹿,......That's so stupid.
-info,produce_events/302300403.json,
-Translator,Mycstea,
+info,produce_events/302300403.json,,
+Translator,Mycstea,,

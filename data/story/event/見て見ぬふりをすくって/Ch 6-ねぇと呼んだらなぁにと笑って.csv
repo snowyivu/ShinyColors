@@ -93,7 +93,7 @@ so I made up one for you anyway."
 4001034070440,咲耶,──！,──!
 4001034070450,咲耶,──フフ……！　そうだね……！,──Fufu...! I see...!
 4001034070460,咲耶,ありがとう、摩美々,"Thank you, Mamimi."
-4001034070470,摩美々,えー,"Ehhh... "
+4001034070470,摩美々,えー,Ehhh... 
 4001034070480,摩美々,"そこはお礼じゃなくてー、
 余計なことしてって思ってもらわないとー","You're supposed to be annoyed about my meddling,
 not feeling grateful."
@@ -103,7 +103,7 @@ not feeling grateful."
 摩美々ー、咲耶ー！","──Heeey!
 Mamimi, Sakuya!"
 0000000000000,プロデューサー,そろそろ帰るぞー！,We have to go soon!
-4001034070492,摩美々＆咲耶,……,"...... "
+4001034070492,摩美々＆咲耶,……,...... 
 4001034070500,咲耶,──今度は本当に時間のようだね,──It appears that it really is time now.
 4001034070510,摩美々,悪い子の時間はこれからなんですケドー,"But a bad girl's time is just starting, though."
 4001034070520,咲耶,フフ、そう言わずに,"Fufu, oh please."
@@ -115,5 +115,5 @@ you to the other side?"
 4001034070550,摩美々,"ふふー
 苦しゅうなぁい","Fufu～
 Do as you please."
-info,game_event_communications/400103407.json,
-Translator,"Lewdacriz, Rinka",
+info,game_event_communications/400103407.json,,
+Translator,"Lewdacriz, Rinka",,

@@ -26,7 +26,7 @@ is always cute... but, this one is super cute..."
 where you can have tea with a super-cute Chiyuki-san☆"
 3016003030100,千雪,"ええっ
 そういうことだったの？",Eh? Is that what you meant!?
-3016003030110,千雪,もう……からかわないで……っ,"Hey... don't tease me... "
+3016003030110,千雪,もう……からかわないで……っ,Hey... don't tease me... 
 3016003030120,甘奈,"えーっ？
 そんなことないよね～？　甜花ちゃんっ","What?
 Not true at all! Right, Tenka-chan?"
@@ -37,7 +37,7 @@ But now... Tenka a lot better...!"
 3016003030150,甘奈,"えへへ
 そういうところは、いつもの千雪さんだね☆","Ehehe,
 that is our usual Chiyuki-san☆"
-3016003030160,千雪,もう……,"Hey... "
+3016003030160,千雪,もう……,Hey... 
 3016003030170,千雪,"今日はありがとう
 ふたりのおかげで、とっても楽しかった♪","Thanks for today, you two...
 I had so much fun♪"
@@ -104,5 +104,5 @@ then..."
 それはまだ早い……かな？","Hmm,
 I think It's a little early for that...? "
 3016003030530,千雪,……ふふっ♪,Fufu...♪
-info,produce_events/301600303.json,
-Translator,,
+info,produce_events/301600303.json,,
+Translator,,,

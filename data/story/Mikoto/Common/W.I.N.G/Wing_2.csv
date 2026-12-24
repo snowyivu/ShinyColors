@@ -42,7 +42,7 @@ today for you?"
 今、２８３プロダクションにいるの","We came for some short meetings and introductions...
 I'm with 283Pro now, by the way."
 0000000000000,ディレクター,"えー！　そうだったの！？
-全然知らなかったよ、言ってよー！","Huh! Really!? I didn't know at all! Tell me more! "
+全然知らなかったよ、言ってよー！",Huh! Really!? I didn't know at all! Tell me more! 
 1025001030090,美琴,"本当に、最近の話なの
 ね、プロデューサー","It's a really recent development.
 Right, Producer?"
@@ -127,5 +127,5 @@ It's not like you don't know her, right?"
 1025001030320,美琴,"ううん
 ……ルカはもう、ひとりでちゃんとやってるから","No...
 Luca is all on her own, now."
-info,produce_events/102500103.json,
-Translator,alice,
+info,produce_events/102500103.json,,
+Translator,alice,,

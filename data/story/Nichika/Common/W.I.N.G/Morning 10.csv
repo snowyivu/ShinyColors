@@ -1,0 +1,50 @@
+id,name,text,trans
+1024001001010010,にちか,────えーーっとですねーーー……,"────Ummm, sooo..."
+1024001001010020,にちか,"にちかのお願い、叶えちゃうぞのコーナー
+始めますねー！","Our “Grant Nichika’s Wish” segment
+starts now!"
+0000000000000,プロデューサー,"……えっ！
+ええと────","...Eh?!
+Umm────"
+1024001001010030,にちか,"じゃーん、こちらです……！
+このチケット、取れませんかねー……！？","Ta-da! Here it is...!
+Any chance you could get me a ticket to this...?!"
+select,,"も、もちろん
+取れる……！",O-of course I can get you one...!
+select,,"そんなコーナー
+あったか……！？",Since when do we have a segment like that...?!
+select,,"取れないことは
+ないと思うけど……","I wouldn’t say I can’t get you one, but..."
+1024001001010040,にちか,"えっ……！
+す、すごい！　ほんとですかーー！！！","Eh...!
+W-wow! For reeeal?!!"
+0000000000000,プロデューサー,"うん……ただし、研究目的ってことじゃないと難しいよ
+レポートとか、出せるか？","Yeah... but it’ll be tricky unless it’s for research.
+Could you turn in a report or something?"
+1024001001010050,にちか,"……！　もちろん出せます！！
+４万字とか超えちゃうかもですけど、読めますか！？？","...! Of course I can!!
+It might run over 40,000 characters, though.
+Think you can read all that?!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001001010060,にちか,"ナーウ！　オン・エアー！
+これに行けたら、私、また伸びますよ！！","Right nooow! We’re on the air!
+If I get to go, I’ll get even better!!"
+0000000000000,プロデューサー,"おお……！
+そういうことなら、なんとか押さえてみるか……！","Ohh...!
+In that case, I’ll see if I can get you one...!"
+1024001001010070,にちか,"……！
+ほんとですか！？　絶対お願いしますね！　ぜったい！！","...!
+Really?! Promise you’ll get me one, okay? Promise!!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001001010080,にちか,"えっ……！
+ど、どっちです……！？","Eh...!
+Wh-which is it...?!"
+0000000000000,プロデューサー,"うーん、押さえることはできるけど、
+事務所としては個人的な目的のためにそういう────","Hmm, I can reserve one, but having the agency
+do that sort of thing for personal reasons────"
+1024001001010090,にちか,"……っ
+個人的な目的が個人を高めるんじゃないですかね……？","...!
+But don’t personal goals help you grow as a person...?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100101.json,,
+Translator,eDen,,

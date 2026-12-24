@@ -1,13 +1,11 @@
 id,name,text,trans
-2007008110010,結華,『すみません』,"""Sorry.""
-"
+2007008110010,結華,『すみません』,"""Sorry."""
 2007008110020,結華,"『熱が出てしまったので、
 今日のレッスンはお休みさせてください』","""I have a fever so I'd like to take a break from lessons today."""
 0000000000000,プロデューサー,"（熱か……
 『了解した。お大事にな』と……）","(A fever, huh... ""Understood. Take care,"" and send...)"
 0000000000000,プロデューサー,"（……あれ、待てよ
-結華って一人暮らしだったよな……）","(...Wait a minute. Yuika lives alone, doesn't she...)
-"
+結華って一人暮らしだったよな……）","(...Wait a minute. Yuika lives alone, doesn't she...)"
 0000000000000,プロデューサー,（…………）,(...)
 2007008110030,結華,…………はぁい……,...Hello...
 2007008110040,結華,"──って、えっ……はぁ！？
@@ -55,8 +53,7 @@ My work-life balance was flawless that day."
 0000000000000,プロデューサー,はは……,Haha...
 2007008110170,結華,"……でも本当に、ありがとう
 心細かったから、嬉しかった","...But I mean it, thanks. I was feeling pretty helpless so that brightened my day."
-0000000000000,プロデューサー,……そうか,"...It did?
-"
+0000000000000,プロデューサー,……そうか,"...It did?"
 2007008110180,結華,そう！,Yup!
 2007008110190,結華,"だからね、
 『プロデューサーが熱出したら三峰が看病してあげる♡』","And so, ""If you ever get sick, Mitsumine will nurse you back to health ♡"""
@@ -64,5 +61,5 @@ My work-life balance was flawless that day."
 2007008110210,結華,"……本当に嬉しかったから、この先プロデューサーが
 熱出したりしないように、見ててあげる","...Rather, since you really made me happy, I'll keep an eye on so you don't come down with anything in the first place instead."
 2007008110220,結華,──お礼として！,──As my thanks!
-info,produce_events/200700811.json,
-Translator,"Enzo and Mondo, Minor edits by Belvera",
+info,produce_events/200700811.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,

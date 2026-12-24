@@ -36,7 +36,7 @@ has quite a retro vibe to it, don't you think? "
 それで、見てただけなんですけど……","Y-Yeah...
 So I was just taking a look..."
 2022003010120,小糸,………………,......
-0,プロデューサー,……よし,"...Alright then. "
+0,プロデューサー,……よし,...Alright then. 
 0,プロデューサー,──入ってみるか？,Shall we have a look inside?
 2022003010130,小糸,え……！,Huh...!
 0,プロデューサー,"俺も
@@ -93,16 +93,14 @@ Let's visit another time and have fun!"
 2022003010270,小糸,……プロデューサーさん……,...Producer-san...
 0,プロデューサー,"それで、
 小糸はどれが食べたかったんだ？","So Koito, 
-which one did you want to eat most?
-"
+which one did you want to eat most?"
 2022003010280,小糸,"え……！
 えっとですね、わたしは……","Eh...!
 U-Um, let's see...I..."
 2022003010290,小糸,この、青いクリームソーダが……,"This, the blue cream soda..."
 0,プロデューサー,"おお、いいな！
 それだけでいいのか？","Ooh, good choice!
-Just that?
-"
+Just that?"
 2022003010300,小糸,"え、ええ……！
 他にもですか……！","E-Ehhh...!
 Another one...?"
@@ -140,5 +138,5 @@ eat that much all at once...!"
 0,プロデューサー,"それならやっぱり
 何回でも来ないとだな！","Then we'll just have to keep coming back 
 until we try them all!"
-info,produce_events/202200301.json,
-Translator,pyon,
+info,produce_events/202200301.json,,
+Translator,pyon,,

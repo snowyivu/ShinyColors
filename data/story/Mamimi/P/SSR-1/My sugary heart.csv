@@ -36,7 +36,7 @@ Ngh!?"
 I don't make pastries much so..."
 2005004110110,摩美々,レシピは、ちゃんと見たんですケド……,I did follow what's on the recipe but...
 0000000000000,プロデューサー,…………,......
-0000000000000,プロデューサー,（……摩美々、真剣な表情だな……）,"(Mamimi has this serious look on her face.) "
+0000000000000,プロデューサー,（……摩美々、真剣な表情だな……）,(Mamimi has this serious look on her face.) 
 0000000000000,プロデューサー,"（このものすごく甘いマフィンは……
 イタズラ……じゃないのか……？）","(Which means that... this really sweet muffin...
 isn't some sort of prank?) "
@@ -77,5 +77,5 @@ M-Mamimi!!"
 2005004110220,摩美々,"……なんて
 ほんとのところは……ご想像にお任せしまぁす","...Or something like that.
 As for what really happened... I leave it up to your imagination."
-info,produce_events/200500411.json,
-Translator,,
+info,produce_events/200500411.json,,
+Translator,,,

@@ -20,7 +20,7 @@ it's like the ocean has always been there with me."
 なんとなく思ってた","The sea has always meant a lot to me.
 Because we always came here... all together. "
 2022014110130,off,……でも、今はわたしだけ,"...But now, I'm here alone. "
-2022014110140,小糸,……もっと、寂しいと思ってたな,"...I thought I'd feel much lonelier. "
+2022014110140,小糸,……もっと、寂しいと思ってたな,...I thought I'd feel much lonelier. 
 2022014110150,off,他の人と比べたら全然かもしれないけど,"I'm sure this kind of thing wouldn't be a big deal to 
 others..."
 2022014110160,off,わたし、少しは大人になれたってことなのかな……,But to me... this is proof that I've grown up a little...!
@@ -64,5 +64,5 @@ and what kind of person I should be."
 踏み出し続ければ、前には進めるから","...Even if you're unsure, just keep going...!
 If you do, things will surely progress."
 2022014110360,off,ちょっとずつ、考えてみよう──……,So let's take our time to figure it all out──...!
-info,produce_events/202201411.json,
-Translator,pyon,
+info,produce_events/202201411.json,,
+Translator,pyon,,

@@ -6,7 +6,7 @@ speeding vehicle."
 泥棒が侵入している疑いがあります！","Reporting to Chief Hiori, we've received a call from 
 283 Production.
 It's suspected that a burglar has entered the building!"
-4001009030040,灯織,ど、泥棒はもう勘弁……,"G-Give me a break on the burglars... "
+4001009030040,灯織,ど、泥棒はもう勘弁……,G-Give me a break on the burglars... 
 4001009030050,真乃,ふふっ,Heehee.
 4001009030060,真乃,こちら、紙テープを買って、急行しますっ,"Then, I'll buy some masking tape, and rush over!"
 4001009030061,一同,ふふっ,Heehee!
@@ -29,7 +29,7 @@ I was just trying to do anything I could."
 自分に厳しいからなー","Hiori's been working so hard, but she won't even 
 acknowledge it... 
 All because she's so hard on herself... "
-4001009030180,灯織,もう……,"Geez... "
+4001009030180,灯織,もう……,Geez... 
 4001009030190,めぐる,"──でも！　頑張ってる、っていうなら、
 もちろんわたしもそのつもりだよっ","──But! When it comes to doing our best,
 I definitely don't plan to lose either!"
@@ -37,32 +37,32 @@ I definitely don't plan to lose either!"
 みんなで頑張らなくっちゃ！","I mean, our joint live concert is coming up soon,
 so we've got to work hard with everyone too!"
 4001009030210,めぐる,──ね、真乃？,"──Isn't that right, Mano?"
-4001009030220,真乃,……,"...... "
+4001009030220,真乃,……,...... 
 4001009030230,めぐる,真乃……？,Mano...?
 4001009030240,真乃,──……え？,──... Huh?
 4001009030250,真乃,う、うんっ,Y-Yeah.
 4001009030260,真乃,（……そうだ……ライブ……）,(... That's right... the concert... )
-4001009030270,真乃,……,"...... "
+4001009030270,真乃,……,...... 
 4001009030280,真乃,"（……灯織ちゃん、
 真ん中でとってもかっこよかった……）","(... Hiori-chan,
 looked really cool in the center... )"
 4001009030281,めぐる,"プロデューサーが真乃にお願いしたっていうことは、
 なにかちゃんとした理由があるんだと思うな！","I think if Producer asked you to do it, Mano,
 he must have a really good reason to!"
-4001009030282,真乃,めぐるちゃん……,"Meguru-chan... "
+4001009030282,真乃,めぐるちゃん……,Meguru-chan... 
 4001009030283,灯織,"私も……プロデューサーは
 真乃だからお願いしたんだって思う","I agree... I think Producer asked you
 because only you can do it, Mano."
-4001009030284,灯織,どういう理由かは、今はわからなくても……,"Even if we don't know the actual reason now... "
+4001009030284,灯織,どういう理由かは、今はわからなくても……,Even if we don't know the actual reason now... 
 4001009030285,灯織,"真乃は、それがわかった時に
 その理由に負けないように、もっと頑張ればいい","Once you do understand, you can do 
 an even better job for that reason."
-4001009030286,真乃,灯織ちゃん……,"Hiori-chan... "
+4001009030286,真乃,灯織ちゃん……,Hiori-chan... 
 4001009030287,真乃,いっぱい考えてくれて……ありがとう,Thank you... for thinking hard about it.
 4001009030288,真乃,"プロデューサーさんが私を選んでくれたのは……
 きっと、私が一番頑張りなさいってことだよね","Producer chose me to do it... 
 because he wants me to work the hardest, right?"
-4001009030290,真乃,……ヒカリの先……,"... Beyond the light... "
+4001009030290,真乃,……ヒカリの先……,... Beyond the light... 
 4001009030300,灯織,……真乃？,... Mano?
 4001009030310,真乃,あ、ううんっ,"Ah, it's nothing."
 4001009030320,真乃,"あのね、頑張らなきゃって
@@ -82,7 +82,7 @@ early, right?"
 4001009030390,灯織,……だったらふたりとも、少し休んで,... Then maybe you two should rest a while.
 4001009030400,灯織,着いたらちゃんと起こすから,I'll wake you up when we get there.
 4001009030410,めぐる,どうしよう、お言葉に甘えちゃう？,"Well, should we take her up on that offer?"
-4001009030420,真乃,ちょっとだけなら、いいかなぁ……,"Maybe just for a little bit... "
+4001009030420,真乃,ちょっとだけなら、いいかなぁ……,Maybe just for a little bit... 
 4001009030430,灯織,"もちろん
 ──署長が許可します","Of course.
 ──The Chief allows it."
@@ -101,6 +101,6 @@ Umm... Here...!"
 4001009030510,真乃,……？,......?
 4001009030520,真乃,……あ、あれ……！？,... H-Huh...!?
 4001009030530,真乃,ここ、どこ……！？,"Where, is this...!?"
-4001009030540,めぐる,……すー……,"... Zzz... "
-info,game_event_communications/400100903.json,
-Translator,Rinka,
+4001009030540,めぐる,……すー……,... Zzz... 
+info,game_event_communications/400100903.json,,
+Translator,Rinka,,

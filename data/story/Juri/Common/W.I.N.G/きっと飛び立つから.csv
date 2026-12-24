@@ -14,20 +14,19 @@ Hm, wonder what she's staring so hard at.)"
 タ－ンの後タメてから、ポ－ズっと","...One, two,
 delay after the turn and then pose."
 1011001050030,樹里,"あいつの間の取り方、綺麗に見えるな……
-あれならすぐにでも――","The way she works with the off-beats looks nice...
-I bet right now I could even――"
+あれならすぐにでも――","The way she works with the off-beats looks
+nice... I bet right now I could even──"
 0000000000000,プロデューサー,探したぞ、樹里,"Was looking for you, Juri."
 1011001050040,樹里,"うわっ！　……って、なんだアンタか
 いきなり話しかけんなよ、ビックリするだろ","Wha! ...'S just you.
 Don't start talking out of nowhere. You scared me."
 0000000000000,プロデューサー,"おっと、すまん。それに邪魔して悪かったな
-他のアイドルのステ－ジを研究してたんだろ？","Whoops, sorry. Shouldn't have interrupted like that.
-You were studying the other idols' performances,
-right?"
+他のアイドルのステ－ジを研究してたんだろ？","Whoops, sorry. Shouldn't have interrupted like
+that. You were studying the other idols'
+performances, right?"
 1011001050050,樹里,"研究ってほどじゃね－よ
-ただ、盗めるもんは盗んどきたいって思ってな","Study's a fancy way to put it.
-Just thought I should steal whatever I can get away
-with."
+ただ、盗めるもんは盗んどきたいって思ってな","Study's a fancy way to put it. Just thought I should
+steal whatever I can get away with."
 0000000000000,プロデューサー,"なるほど
 それで、成果はあったか？","I see.
 So, did you get anything out of it?"
@@ -48,9 +47,10 @@ The tips of your fingers are shaking."
 1011001050090,樹里,"こんな大きなステージだし、
 お客さんがいっぱい見にきてんだ","It's such a big event and
 so many people came to watch."
-1011001050100,樹里,そりゃ、いつもよりドキドキすんに決まってんだろ……,"So y'know, of course my heart's pounding more than usual..."
+1011001050100,樹里,そりゃ、いつもよりドキドキすんに決まってんだろ……,"So y'know, of course my heart's pounding more
+than usual..."
 select,,お客さんは味方だ,"The audience
-are on your side."
+is on your side."
 select,,"大きな舞台に
 立ちたかったんじゃ
 ないのか","Weren't you hoping
@@ -59,7 +59,7 @@ select,,"いつもみたいに
 自信を持て","Bring your usual
 confidence."
 0000000000000,,★選択肢①【お客さんは味方だ】,★選択肢①【お客さんは味方だ】
-0000000000000,プロデューサー,お客さんは味方だ,The audience are on your side.
+0000000000000,プロデューサー,お客さんは味方だ,The audience is on your side.
 1011001050110,樹里,"味方……ね
 まあ、敵じゃないってのは、わかるけどよ","On my side... yeah?
 Well I get that they aren't my enemies."
@@ -70,8 +70,8 @@ Well I get that they aren't my enemies."
 This some kind of mindfulness exercise?
 Well, if you say so, I'll give it a shot."
 0000000000000,プロデューサー,"どうだ
-ステ－ジの向こうから一筋の声が聞こえてこないか","How's that? It's just a few voices on the other side
-of the stage, but can you hear them?"
+ステ－ジの向こうから一筋の声が聞こえてこないか","How's that? It's just a few voices on the other
+side of the stage, but can you hear them?"
 1011001050130,樹里,"…………
 ……へへ","......
 ...Hehe."
@@ -118,7 +118,8 @@ even greater than when I played basketball."
 1011001050250,樹里,"アンタが連れてきたんだ、聞くまでもね－だろ
 ……まぁ、想像以上だったよ","You're the one that led me here, there's no point
 in asking. ...Well, it turned out better than I thought."
-1011001050260,樹里,アタシ、マジでアイドルとしての道を突っ走ってるよ,I really am speeding headlong down this road as an idol.
+1011001050260,樹里,アタシ、マジでアイドルとしての道を突っ走ってるよ,"I really am speeding headlong down this road as
+an idol."
 0000000000000,プロデューサー,ああ、今の樹里は光り輝いてる,"Yeah, you're shining brilliantly now."
 1011001050270,樹里,"へへ
 まだまだだけどな……","Hehe.
@@ -165,5 +166,5 @@ you're here."
 1011001050390,樹里,"ああ、分かった
 アンタはそこでしっかり見ててくれよな！","Yup, you've got it.
 Stay right there and watch closely!"
-info,produce_events/101100105.json,
-Translator,Enzo and Mondo,
+info,produce_events/101100105.json,,
+Translator,Enzo and Mondo,,

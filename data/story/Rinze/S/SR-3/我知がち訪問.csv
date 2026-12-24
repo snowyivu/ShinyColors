@@ -128,7 +128,7 @@ but──"
 3012008020590,夏葉,"お礼としてガチガチに友茶、
 ３杯所望するわ！","As a 'thanks' for your seriously-delicious tea,
 I want three more cups!"
-3012008020600,樹里,え？　ガチガチに……？,"Huh? Seriously-delicious...? "
+3012008020600,樹里,え？　ガチガチに……？,Huh? Seriously-delicious...? 
 3012008020610,夏葉,"そう簡単には買えないお茶よ
 支払いは、そうねぇ……──","For tea like this, can't be bought so very easily
 And the payment too, as well..."
@@ -151,5 +151,5 @@ Two friends enjoying the very warm tea..."
 3012008020700,凛世,"チョコレートも……
 お出ししましょう……","I'll serve...
 some chocolate for them."
-info,produce_events/301200802.json,
-Translator,,
+info,produce_events/301200802.json,,
+Translator,,,

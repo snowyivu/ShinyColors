@@ -89,8 +89,7 @@ your own future through the project."
 1020004050180,透,……請けろってこと？,"...So, are you saying that I should accept the offer?"
 1020004050190,透,"やなこともあるけど、
 もっといいこともあるからってこと？","Because there are better things ahead,
-even if I run into things I dislike along the way?
-"
+even if I run into things I dislike along the way?"
 0000000000000,プロデューサー,"────やなこと、か……
 透に、もっと違う自由をくれるものかもしれない","────Things you dislike, huh...
 There might be a different kind of freedom waiting 
@@ -154,8 +153,7 @@ Let's go home."
 I wonder what it's like. The smell of gunpowder."
 1020004050260,透,"できたの？　先生
 爆弾","Did you succeed, teacher?
-In making the bomb?
-"
+In making the bomb?"
 1020004050270,透,──────…………,──────......
 0000000000000,映画館前の貼り紙,『閉館のご案内』,"""Regarding the closure"""
 0000000000000,映画館前の貼り紙,"『長らくのご愛顧を賜りまして誠にありがとうございます。
@@ -164,8 +162,7 @@ premises. Due to deteriorating business conditions
 and the closure of this building, we have decided"""
 1020004050280,透,"──────
 うそ","──────
-No way.
-"
+No way."
 0000000000000,映画館前の貼り紙,"『跡地に新設されるショッピングビル内に
 入る予定はございません』","""We have no plans to move into the new shopping mall 
 that will replace the current building."""
@@ -203,5 +200,5 @@ The one thing I didn't want to burn."
 焼いたヤツが、私に","it's handing it to me.
 The one I burnt."
 1020004050370,透,未来を,The future.
-info,produce_events/102000405.json,
-Translator,OrangeKabocha,
+info,produce_events/102000405.json,,
+Translator,OrangeKabocha,,

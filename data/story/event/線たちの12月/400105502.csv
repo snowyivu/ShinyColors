@@ -2,12 +2,12 @@ id,name,text,trans
 0000000000000,クラスメイト１,"────ねー、せんせー
 ここクリスマスツリー置いていー？","────Hey, Teach!
 Can we put a Christmas tree here?"
-4001055020010,小糸,……,"...... "
+4001055020010,小糸,……,...... 
 0000000000000,教師,ええ？　なんで？　ダメ,What? Why? No.
 0000000000000,クラスメイト２,あはっ、えー！　まだ理由言ってないじゃんー,"Ahah, what!? Like, you didn't even ask us why."
 0000000000000,教師,一応聞こうかな,"Just for the sake of it, tell me why."
 0000000000000,クラスメイト１,楽しいから！！！！,Cause it's fun!!!!
-4001055020020,小糸,……,"...... "
+4001055020020,小糸,……,...... 
 0000000000000,教師,そうなの？　ダメ,Is that so? The answer's still no.
 0000000000000,クラスメイト２,なんでー！？,Why!?
 4001055020030,小糸,"ぴぇ……！
@@ -16,7 +16,7 @@ Can we put a Christmas tree here?"
 0000000000000,クラスメイト３,"ねー！　ツリーどうだったー？
 ダメー？","Hey! What'd he say 'bout the tree?
 Is it a no?"
-4001055020040,小糸,──────……,"──────...... "
+4001055020040,小糸,──────……,──────...... 
 0000000000000,クラスメイト１,"ダメとか言ってるー
 ねー、もう買ってきたんだよせんせー？","Like, he keeps saying no?
 But Teach, we already bought one, y'know?"
@@ -42,7 +42,7 @@ Today's that fire safety thing...! At the neighborhood association... "
 4001055020090,小糸,"放課後迎えにきてって……
 と、透ちゃんが言ってたんだよ……！","Come and get me after school... 
 T-Toru-chan, you're the one who said that...!"
-4001055020100,透,あー……,"Ahh... "
+4001055020100,透,あー……,Ahh... 
 4001055020110,透,イエス,Yes.
 4001055020120,凛世,"…………！
 鳴りました……","......!
@@ -89,7 +89,7 @@ I'm sorry, so you've already started the meeting."
 まぁご挨拶ですし、全員揃ってる必要はないですけど……","... Yes, that's true... 
 Well, it is just first greetings, so there's no need for 
 all members to be there, but... "
-4001055020200,透,……,"...... "
+4001055020200,透,……,...... 
 4001055020210,小糸,……────,......────
 4001055020220,小糸,"……
 ぼ、ボランティア……？","...... 
@@ -107,7 +107,7 @@ But────"
 0000000000000,プロデューサー,できるだけみんなに、色んなことやってもらいたいと思って,"I'd like you all to have as many different experiences
 as possible."
 0000000000000,プロデューサー,仕事も、そうじゃないことも,"For work, and outside work too."
-4001055020240,小糸,……,"...... "
+4001055020240,小糸,……,...... 
 4001055020250,透,"うぃー
 ────うわ、話し中","Heeey.
 ────Whoa, talking."
@@ -162,7 +162,7 @@ I have some eyedrops────"
 これ差したら、れ、連絡入れた方がいいよね……！","────......
 After I put this, w-we should probably send him a
 message...!"
-0000000000000,プロデューサー,────通話、出ないか……,"────She's not picking up the phone... "
+0000000000000,プロデューサー,────通話、出ないか……,────She's not picking up the phone... 
 4001055020430,小糸,"ぴぇ……！
 な、なんかスマホ鳴ってる…………！","Pyeh...!
 L-Looks like my phone is ringing...!"
@@ -205,7 +205,7 @@ I have to go pick her up today────!"
 4001055020520,灯織,"……！
 はい……","......!
 Yes... "
-4001055020530,灯織,上半身……,"My upper body... "
+4001055020530,灯織,上半身……,My upper body... 
 0000000000000,ダンス講師,"──こうなっちゃう。いい？
 腕で色々表現すると……ほら、上半身が持ってかれる","──It becomes like this. Get it?
 You're expressing everything with your arms, and... 
@@ -216,7 +216,7 @@ see, your upper body is being dragged along."
 1, 2, keep────"
 4001055020541,咲耶＆凛世,────お疲れ様でした……！,────Thank you for today...!
 4001055020550,咲耶,それじゃあはづきさん、ここで,"Well then, Hazuki-san, we'll be leaving here."
-4001055020560,凛世,ありがとうございました……,"Thank you very much... "
+4001055020560,凛世,ありがとうございました……,Thank you very much... 
 4001055020570,咲耶,────このまま帰る？,────Are you heading straight back?
 4001055020580,凛世,──咲耶さんは……？,"──What about you, Sakuya-san...?"
 4001055020590,咲耶,"可憐な花の言いなりさ
@@ -250,7 +250,7 @@ satisfied."
 0000000000000,プロデューサー,"────なるほど、出るのが少し遅れて、
 途中色々とトラブルがあって……","────I see, so you left a little late,
 and ran into some trouble on the way... "
-4001055020691,透＆小糸,……,"...... "
+4001055020691,透＆小糸,……,...... 
 0000000000000,プロデューサー,"…………はぁ……！
 まぁ、無事でよかったよ……！","...... Haah...!
 Well, I'm glad you're safe...!"
@@ -272,7 +272,7 @@ agreed, and I don't want you to force yourselves."
 相手もあるし、みんなもいることだ","However, since you've made a promise,
 remember that there are other people involved,
 and what you do affects everyone else."
-4001055020740,小糸,……,"...... "
+4001055020740,小糸,……,...... 
 4001055020750,透,ふわい,Yeaaah.
 4001055020760,透,……はい,... Yes.
 0000000000000,プロデューサー,"……
@@ -292,7 +292,7 @@ Sorry. Let's continue this tomorrow."
 今のところ、さらっておきます","Yes... 
 I'll practice what I've learnt just now."
 4001055020790,灯織,ありがとうございました……！,Thank you very much...!
-4001055020800,灯織,────ふぅ……,"────Phew... "
+4001055020800,灯織,────ふぅ……,────Phew... 
 0000000000000,スタジオスタッフ,"────ルカさーん
 ルームAでーす！　ピアノある方取ったので────","────Luca-saaan!
 It's Room A! I've booked a room with a piano────"
@@ -314,7 +314,7 @@ You have cream on the side of your mouth."
 4001055020850,凛世,"……！
 そ、それでは……","......!
 W-Well then... "
-4001055020860,凛世,咲耶さんも……つけなければ…………,"Sakuya-san... you must stick some on too... "
+4001055020860,凛世,咲耶さんも……つけなければ…………,Sakuya-san... you must stick some on too... 
 4001055020870,咲耶,ええ……！？,Eeeh...!?
 4001055020880,凛世,"エモ盛りカスタードワッフル……
 がぶりといってくださいませ……！","This Overwhelmingly Loaded Custard Waffle... 
@@ -325,6 +325,6 @@ Please take a huge bite of it...!"
 4001055020910,咲耶,────心躍る季節だ,────It's a heart-pounding season.
 4001055020920,透,ただいまー,I'm hooome.
 4001055020930,小糸,こ、こんばんは……！,G-Good evening...!
-0000000000000,プロデューサー,──────…………,"──────...... "
-info,game_event_communications/400105502.json,
-Translator,Rinka,
+0000000000000,プロデューサー,──────…………,──────...... 
+info,game_event_communications/400105502.json,,
+Translator,Rinka,,

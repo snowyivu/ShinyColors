@@ -6,7 +6,7 @@ game_event_communications4001047058,年配の男性,（いや……）,(No...)
 game_event_communications4001047059,年配の男性,（逆に考えよう、この歳で何を恥じらうことがある）,(What is there to be ashamed of at my age?)
 game_event_communications40010470511,年配の男性,（俺は深い意味もなく手に取っただけだ）,(I'm just picking it up casually.)
 game_event_communications40010470512,年配の男性,（そしてさっと裏返し）,(Quickly flipping it over.)
-game_event_communications40010470513,年配の男性,（商品表示を確認しているだけ）,"(And checking out the product display.) "
+game_event_communications40010470513,年配の男性,（商品表示を確認しているだけ）,(And checking out the product display.) 
 game_event_communications40010470516,店員,……っしゃいませー,...Welcome.
 game_event_communications40010470519,年配の男性,（……今の店員はこう思ったはずだ）,(...The clerk just now must have thought)
 game_event_communications40010470521,年配の男性,（『音楽関係の業者が市場調査に来たのかなあ？』）,"(""Is someone from a music company here to do market research?"")"
@@ -231,5 +231,5 @@ game_event_communications400104705373,年配の男性,………………,.......
 game_event_communications400104705374,年配の男性,（あの子も、こんなふうに輝いているといいんだが）,(I hope she's shining like this too.)
 game_event_communications400104705377,年配の男性,……既読、つかないな,...She's not reading my texts.
 game_event_communications400104705379,年配の男性,もう親が必要ない歳なのはわかっているが,I know she's old enough that she doesn't need her parents anymore.
-info,game_event_communications/400104705.json,
-Translator,Ruru,
+info,game_event_communications/400104705.json,,
+Translator,Ruru,,

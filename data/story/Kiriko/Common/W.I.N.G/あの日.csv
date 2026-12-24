@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 6901001090080,はづき,ああ、プロデューサーさん……,"Ah, Producer..."
 6901001090090,はづき,"霧子さんだったら公園だと思いますよ
 そろそろ迎えに行ってあげてくださいね",Kiriko-san is most likely in the park. You should go meet her.
@@ -120,5 +120,5 @@ At my good sides... my bad sides..."
 0000000000000,プロデューサー,"ああ、霧子
 まだまだ……これからなんだ","Yeah, Kiriko. This is just the beginning, right?"
 0000000000000,プロデューサー,頑張ろうな……！,Let's keep on giving it our all...!
-info,produce_events/600800109.json,
-Translator,萌え豚,
+info,produce_events/600800109.json,,
+Translator,萌え豚,,

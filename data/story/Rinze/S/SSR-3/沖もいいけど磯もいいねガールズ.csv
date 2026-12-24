@@ -1,7 +1,7 @@
 id,name,text,trans
 3012007010001,一同,きゃ～～～～～～っ！！,Kyaaa!!!
 3012007010010,智代子,──あああっ、思ったより長いね！？,"Woahhh, it's way higher than I thought!"
-3012007010020,果穂,ほんとに飛んでますっ,"We're really flying! "
+3012007010020,果穂,ほんとに飛んでますっ,We're really flying! 
 3012007010030,夏葉,総員、衝撃に備えて！,"Everyone, brace yourselves!"
 3012007010031,一同,──っ！,!!!
 3012007010040,果穂,"わぁっ……！　樹里ちゃん見てください！
@@ -76,7 +76,7 @@ Of course, I couldn't forget chocolate!"
 3012007010430,樹里,"あはは、果穂
 そんなに心配しなくても大丈夫だって",Ahaha. Don't worry about that Kaho. It's natural.
 3012007010440,智代子,"潮の満ち引きっていってね、
-時間によって水の高さが変わるんだよ","It's just the rise and fall of the tide. The sea level changes naturally throughout the day. "
+時間によって水の高さが変わるんだよ",It's just the rise and fall of the tide. The sea level changes naturally throughout the day. 
 3012007010450,果穂,"へぇ……！
 そうなんですね！",Woah! So that's why!
 3012007010460,夏葉,そう、つまり……,Indeed. In other words...
@@ -89,5 +89,5 @@ Of course, I couldn't forget chocolate!"
 3012007010510,智代子,張りきってるねぇふたりとも……！,You two are really getting into this!
 3012007010520,樹里,ったく、しょうがねぇな……,"Well, it seems we have no choice."
 3012007010530,凛世,……ふふ,Fufu...
-info,produce_events/301200701.json,
-Translator,,
+info,produce_events/301200701.json,,
+Translator,,,

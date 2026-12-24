@@ -2,8 +2,7 @@ id,name,text,trans
 2020004020010,透,──やば,──Crap.
 2020004020020,透,"寝てた
 ごめん","I fell asleep.
-Sorry.
-"
+Sorry."
 0000000000000,プロデューサー,"おう、大丈夫だ
 まだ少し先だったよな","Right, no worries.
 There's still a few more stops to go, right?"
@@ -15,8 +14,7 @@ There's still a few more stops to go, right?"
 I thought there'd be 3 more stops or something."
 2020004020050,透,"──あれ
 そうだっけ","──Huh.
-Is that so?
-"
+Is that so?"
 0000000000000,プロデューサー,"そうだっけって……
 ははっ、毎日乗ってるんじゃないのか","""Is that so""...?
 Haha, don't you take this bus every day?"
@@ -110,5 +108,5 @@ Things that glow in the day."
 Huuh..."
 2020004020290,透,そっか,I see.
 2020004020300,透,すごいじゃん,That's great.
-info,produce_events/202000402.json,
-Translator,OrangeKabocha,
+info,produce_events/202000402.json,,
+Translator,OrangeKabocha,,

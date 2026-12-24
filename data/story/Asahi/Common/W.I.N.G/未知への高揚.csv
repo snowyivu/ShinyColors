@@ -116,7 +116,7 @@ just by looking at it?"
 0000000000000,プロデューサー,"（……簡単に言ってのけたけど、
 この子、すごいことをしている自覚はないのか……）","(...She says that as if it's normal, but it doesn't seem 
 like she realizes how amazing that is...)"
-0000000000000,プロデューサー,（もしかしたら……とんでもない才能を持ってるのかも）,"(Could it be... that she's got tremendous talent?) "
+0000000000000,プロデューサー,（もしかしたら……とんでもない才能を持ってるのかも）,(Could it be... that she's got tremendous talent?) 
 1017001010070,？？？,～♪,♪Hm-hm-hmmmmmm♪
 0000000000000,プロデューサー,実は俺、こういうものなんだ,"Actually, I'd like you to have this."
 1017001010080,？？？,……,.......
@@ -139,5 +139,5 @@ I wanna become an idol then!"
 Then let's do our best from now on!"
 1017001010130,あさひ,"はい！　わたし、芹沢あさひっす！
 よろしくっす！",Yeah! I'm Asahi Serizawa. Nice to meetcha!
-info,produce_events/101700101.json,
-Translator,Cheez,
+info,produce_events/101700101.json,,
+Translator,Cheez,,

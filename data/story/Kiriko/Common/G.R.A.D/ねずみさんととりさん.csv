@@ -60,7 +60,7 @@ I'm done... with reading practice... "
 学校の試験も終わったばっかりなのに──","Volunteering for the hospital?
 When you've just finished your school exams too──"
 0000000000000,プロデューサー,霧子は、よく頑張ってるよ,"You're really giving it your all, Kiriko."
-1008003010190,霧子,プロデューサーさん……,"Producer-san... "
+1008003010190,霧子,プロデューサーさん……,Producer-san... 
 0000000000000,プロデューサー,"仕事が立て込んでも
 ちゃんと成績も落とさないしな","You're keeping your grades up even
 with all these jobs in your schedule."
@@ -69,7 +69,7 @@ with all these jobs in your schedule."
 0000000000000,プロデューサー,"その感じで、
 『G.R.A.D.』も張りきっていこう！","Let's keep it up and give it our all
 for ""G.R.A.D"", too!"
-1008003010210,霧子,…………,"...... "
+1008003010210,霧子,…………,...... 
 0000000000000,プロデューサー,……霧子？　どうかしたか,... Kiriko? What's wrong?
 1008003010220,霧子,"は、はい……！
 『G.R.A.D.』……頑張ります……！","Y-Yes... !
@@ -105,5 +105,5 @@ can share... and eat half... "
 1008003010290,霧子,"どっちにも……
 理由があるから……","Both of them... 
 have their own reasons... "
-info,produce_events/100800301.json,
-Translator,Rinka,
+info,produce_events/100800301.json,,
+Translator,Rinka,,

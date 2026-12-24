@@ -1,8 +1,7 @@
 id,name,text,trans
 2020007020010,透,"わかる
 どこにいても","Wherever it is.
-I can tell.
-"
+I can tell."
 2020007020020,透,レンズ,The lens.
 2020007020030,透,"狙ってる
 そいつが",It aims at me.
@@ -16,16 +15,14 @@ I can tell."
 2020007020070,透,それで……,And then...
 2020007020080,透,"食べられてやる
 時々","I get eaten.
-Sometimes.
-"
+Sometimes."
 0000000000000,スポンサー,"……なんだよね
 だからここはもっともっと加速してほしいの！","...know right?
 That's why we have to put more speed into it!
 "
 2020007020090,透,"──────
 はい","──────
-Yes.
-"
+Yes."
 2020007020100,透,……え？,...Eh?
 0000000000000,スポンサー,"うん。もうむしろ終わらせるための加速っていうのかなー
 いくとこまでいって、それによってすべて壊すイメージ！","Right. Like, you're trying to accelerate and 
@@ -74,20 +71,17 @@ senses, not strange yet secondary──"
 2020007020180,透,……────,...───
 2020007020190,透,"狙ってくる
 空の高いとこから","It aims for me.
-From the skies above.
-"
+From the skies above."
 2020007020200,透,まっすぐ,Straight towards me.
 0000000000000,広告会社ディレクター,"──はぁ……無理やり休憩入れちゃいますね、この後
 浅倉クンもたなくなっちゃうよ……","──Haah...I think I'll call for a break after this.
 Asakura-kun isn't going to last at this rate..."
 0000000000000,プロデューサー,"……え？
 あぁ、ありがとうございます────","...Eh?
-Ahh. I appreciate your kindness────
-"
+Ahh. I appreciate your kindness────"
 2020007020210,透,"柔らかい羽根
 腹","Its soft wings
-and tender belly.
-"
+and tender belly."
 2020007020220,透,"音
 これから鳴るはずの","A sound
 that it'll soon make.
@@ -97,8 +91,7 @@ that it'll soon make.
 About Asakura, she'll be fine."
 2020007020230,透,"どんな感じ？
 ねぇ","How does it feel?
-Tell me,
-"
+Tell me,"
 2020007020240,透,ギター,guitar.
 0000000000000,プロデューサー,"大丈夫ですよ
 ……カメラが生きてるかぎり","She'll be fine.
@@ -106,8 +99,7 @@ Tell me,
 2020007020250,透,生まれ変わる時って,How does it feel to reincarnate?
 2020007020260,透,"ねぇ
 これ","Hey,
-about this.
-"
+about this."
 2020007020270,透,こいつ,This.
 2020007020280,透,"……これ
 こいつ","...This.
@@ -115,5 +107,5 @@ This one."
 2020007020290,透,生きてる？,Is it alive?
 0000000000000,プロデューサー,はは、うん,"Haha, yeah."
 0000000000000,プロデューサー,生きてるよ,It's alive.
-info,produce_events/202000702.json,
-Translator,OrangeKabocha,
+info,produce_events/202000702.json,,
+Translator,OrangeKabocha,,

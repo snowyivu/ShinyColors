@@ -124,7 +124,7 @@ I know some places nearby if you'd like──"
 4001080070560,ルカ,……,......
 4001080070561,灯織＆智代子,！？,!?
 4001080070570,智代子,お、お疲れ様です……！,G-Good work today...!
-4001080070580,ルカ,ああ──、……,"Yeah── ...... "
+4001080070580,ルカ,ああ──、……,Yeah── ...... 
 4001080070590,灯織,……っ……,......uh......
 4001080070600,智代子,灯織ちゃん……！,Hiori-chan...!
 4001080070610,灯織,！,!
@@ -211,5 +211,5 @@ Wait──Ah, Luca-san! Please excuse us!"
 4001080071100,ルカ,お、おお……,"Uh, yeah......"
 4001080071110,ルカ,──────…………,──────......
 4001080071120,ルカ,……プレゼント、買わねぇと,......I still gotta buy presents.
-info,game_event_communications/400108007.json,
-Translator,,
+info,game_event_communications/400108007.json,,
+Translator,,,

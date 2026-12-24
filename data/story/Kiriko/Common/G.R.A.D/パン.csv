@@ -101,12 +101,12 @@ for ""G.R.A.D"", too!"
 幽谷さん、国公立の医学部も十分狙えると思うの","We won't know unless you take an actual mock exam... 
 but I think you could even aim for medical school at 
 a national university, Yukoku-san."
-1008003030200,霧子,お日さま……,"Mr. Sun... "
-1008003030210,霧子,わたしは……──,"I... "
+1008003030200,霧子,お日さま……,Mr. Sun... 
+1008003030210,霧子,わたしは……──,I... 
 1008003030220,霧子,"じゅうぶんに動けるし……
 パンも……スープもあります……","I can move well... 
 and I have bread... and soup too... "
-1008003030230,霧子,なのに……,"And yet... "
+1008003030230,霧子,なのに……,And yet... 
 0000000000000,アイドル,"いいよねぇ、あんたは！
 なんにも考えないで出られるんだから……！","You have it so easy, now don't you!?
 You can just get in without a second thought... !"
@@ -117,5 +117,5 @@ that fluffy bread too... "
 もらうべき人は……","Even though... 
 the one who really deserves it..."
 1008003030260,霧子,わたしじゃ……──,Isn't me...──
-info,produce_events/100800303.json,
-Translator,Rinka,
+info,produce_events/100800303.json,,
+Translator,Rinka,,

@@ -65,7 +65,7 @@ guest models to feel its importance too."
 協力をもらったわけだな","I get it now... So another idol already
 gave you a good example of cooperation
 right off the bat, huh."
-2025010010130,美琴,うん,"Yep. "
+2025010010130,美琴,うん,Yep. 
 2025010010140,美琴,"でも私は何も返せていないから
 協力とは言えないんじゃないかって……","But I haven't done anything to return the favor,
 so now I doubt if this can really be called as
@@ -99,5 +99,5 @@ together. You might still find something to
 help her with."
 2025010010180,美琴,うん、そうだね……わかった,"Yep, fair enough...
 I got it."
-info,produce_events/202501001.json,
-Translator,pygoscelis,
+info,produce_events/202501001.json,,
+Translator,pygoscelis,,

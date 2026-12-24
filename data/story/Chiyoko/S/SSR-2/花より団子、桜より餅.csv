@@ -11,7 +11,7 @@ id,name,text,trans
 3010004010060,智代子,"……よだれ……？
 ……ふあっ、樹里ちゃん！？　た、垂れてないよ！","...Drooling...? Bwah! Juri-chan!?
 I-I wasn't drooling!"
-3010004010061,智代子,っ！,"Slurp! "
+3010004010061,智代子,っ！,Slurp! 
 3010004010070,樹里,いいからティッシュ使え。ほら……,"Come on, just use a tissue please! Here..."
 3010004010080,智代子,ん、んむ、ありがとう……,"Y-Yeah, thanks..."
 3010004010090,樹里,"ずいぶん気持ちよさそうだったじゃねーか
@@ -65,7 +65,7 @@ I-I wasn't drooling!"
 だからさ──","Since we aren't able to go flower viewing, how about we make some sweets together instead!? And then, we──"
 3010004010430,果穂,おやつ、食べるんですか？,And then we can eat them?
 3010004010440,智代子,違っ……うとも言いきれないけど……,No... She didn't let me finish...
-3010004010450,樹里,飲み物、用意するか？,"Do you have any drinks prepared? "
+3010004010450,樹里,飲み物、用意するか？,Do you have any drinks prepared? 
 3010004010460,智代子,"いやいやっ、今じゃなくて！
 今度、お菓子を作って食べようって話だよ！","No, no! I'm not talking about right now! I'm saying the next time we meet up, we can make some sweets that we can eat afterwards!"
 3010004010470,智代子,"桜のお菓子を持ってって、みんなで外でパーティーするの！
@@ -98,5 +98,5 @@ I-I wasn't drooling!"
 みんなでお菓子作り、頑張ろう！","Everyone, let's make the best sakura mochi ever for our party!"
 3010004010650,果穂,おーっ！,Yeahhh!
 3010004010660,樹里,お、おー……,Y-Yeah...
-info,produce_events/301000401.json,
-Translator,,
+info,produce_events/301000401.json,,
+Translator,,,

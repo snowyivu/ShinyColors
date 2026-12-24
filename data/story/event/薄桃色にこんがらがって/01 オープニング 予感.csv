@@ -41,12 +41,12 @@ Ch-Chiyuki-san......"
 反対だと思えば、嫌なことだって……！","──It's the Opposite Game, Tenka-chan...!
 If you think of the opposite, 
 even bad things are easy to say...!"
-4001022010170,甜花,……っ,"...... "
+4001022010170,甜花,……っ,...... 
 4001022010180,甜花,────あ、挨拶のキレが……いまいち、です……！,──Y-Your greeting...... lacks... energy......!
 4001022010190,千雪,"はい、それに……
 言い間違えましたよね、ごまかせないですよ……！","Yes, and... 
 You misspoke just now, don't try to hide it...!"
-4001022010200,甘奈,──め、メンタルが……削れちゃう……っ,"──M-My mental points... are being cut... "
+4001022010200,甘奈,──め、メンタルが……削れちゃう……っ,──M-My mental points... are being cut... 
 4001022010210,甘奈,"──すみません……！
 もう一度だけ、よろしいでしょうか……！","──Please forgive me...!
 May I please have just one more chance...!"
@@ -97,7 +97,7 @@ named that long ago..."
 4001022010380,千雪,"……うん
 それのことかは、わからないんだけど……──","... Yes.
 But I can't tell if it's really the same magazine... ──"
-4001022010390,甜花,……,"...... "
+4001022010390,甜花,……,...... 
 4001022010400,千雪,あっ……ううん……！,Ah... Don't mind me...!
 4001022010410,千雪,"甘奈ちゃん、プロデューサーさんからも
 アドバイスもらって、頑張ろうね！","Amana-chan, you should get advice from
@@ -160,9 +160,9 @@ Hello......!"
 0000000000000,プロデューサー,"──……
 『３人で、アルストロメリア』…………","──......
 ""The three of us make up Alstroemeria""... "
-4001022010570,千雪,…………,"...... "
+4001022010570,千雪,…………,...... 
 4001022010580,千雪,"……
 『アプリコット』──","...... 
 ""Apricot""──"
-info,game_event_communications/400102201.json,
-Translator,Rinka,
+info,game_event_communications/400102201.json,,
+Translator,Rinka,,

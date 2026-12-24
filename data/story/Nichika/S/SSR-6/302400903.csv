@@ -44,7 +44,7 @@ No, that's not what I mea—"
 3024009030200,にちか,────った……！,——Owwww...!
 0000000000000,整形外科医,はい、消毒終わり,"Okay, I'm done disinfecting your wound."
 0000000000000,整形外科医,"捻挫とかじゃなくてよかったと言うべきか
-擦りむいちゃって不幸だったと言うべきか────","I'm not sure if I should say ""good thing  it's
+擦りむいちゃって不幸だったと言うべきか────","I'm not sure if I should say ""good thing it's
 not a sprain"" or ""too bad you got grazed""..."
 3024009030210,にちか,"……
 すみません。ありがとうございましたー……","...Sorry for the trouble.
@@ -115,7 +115,7 @@ It's so bright——!"
 3024009030490,にちか,"桜、いつのまにか
 葉っぱだけになっちゃってるなーって思って……","Just noticed that the cherry blossoms fell off
 in an instant, and now it's just all leaves...."
-3024009030500,美琴,……これ、桜なの,...That's  a cherry blossom tree?
+3024009030500,美琴,……これ、桜なの,...That's a cherry blossom tree?
 3024009030510,にちか,"えっ
 あ……ですですたぶん！","Huh? Ahh...
 Yupyup, I think it is!"
@@ -129,5 +129,5 @@ Yupyup, I think it is!"
 3024009030580,美琴,……飲み終わったら、行こう,"...Let's go for another lap
 after we finish drinking."
 3024009030590,にちか,はい……！,Absolutely...!
-info,produce_events/302400903.json,
-Translator,pygoscelis,
+info,produce_events/302400903.json,,
+Translator,pygoscelis,,

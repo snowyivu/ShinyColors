@@ -37,7 +37,7 @@ You look perfect for this programme!"
 最年長は福丸さんなんだ","The youngest children here are currently in 
 elementary school, so you'll be the oldest!"
 0000000000000,番組ディレクター,"その下は中学２年生で……
-ちょっと騒がしい収録になるかもだけど","There’s also some middle schoolers, 
+ちょっと騒がしい収録になるかもだけど","There's also some middle schoolers, 
 so the filming may get a little loud."
 0000000000000,番組ディレクター,よろしくね、福丸さん,"Great to be working with you, Fukumaru-san. "
 2022007020090,小糸,"……！
@@ -77,8 +77,7 @@ of Science. Today's theme will be..."
 it turned out really well."
 2022007020160,小糸,"は、はい……！　緊張したんですけど……
 最初の号令のところで、その……","U-Uh huh...! I was so nervous, 
-especially about giving the starting order...
-"
+especially about giving the starting order..."
 2022007020170,小糸,"な、なんとなくできそうかもって、思って……
 ちょっと、緊張が解けたっていうか……","I-I started to think “maybe...maybe I can do this 
 after all”...so I started to relax... little by little..."
@@ -86,9 +85,15 @@ after all”...so I started to relax... little by little..."
 見ていても思ったよ",You could tell just by watching you.
 0000000000000,プロデューサー,小糸、上手くやっていけそうだなって,"Very well done. I think you'll only get better from here, Koito."
 2022007020180,小糸,え、えへへ……,E-ehehe...
-select,,いい番組になりそうだな,It's going to be a great programme.
-select,,いい挑戦ができそうだな,It’s turning out to be a great challenge.
-select,,学ぶことが多いな,There's still a lot we can learn from this.
+select,,いい番組になりそうだな,"It's going to 
+be a great 
+programme."
+select,,いい挑戦ができそうだな,"It's turning 
+out to be a 
+great challenge."
+select,,学ぶことが多いな,"There's still a 
+lot we can learn 
+from this."
 2022007020190,小糸,"は、はい……！
 収録の合間とかに、出演者の子たちとも少し話して","Y-Yeah...! During the break, I got to chat a little 
 with the other cast members."
@@ -109,7 +114,7 @@ Y-Yeah, I guess I am!"
 2022007020230,小糸,"こ、このくらいは……
 よゆーですし……！","T-That much is to be expected,
 after all...!"
-0000000000000,プロデューサー,この番組は,"...this kind of programme. "
+0000000000000,プロデューサー,この番組は,...this kind of programme. 
 2022007020240,小糸,そ、そうですよね……！,A-Agreed...!
 2022007020250,小糸,"わたしも……もっと積極的に発言したりとか
 してみます……！","I... I'd like to be more proactive... and maybe speak up
@@ -136,7 +141,7 @@ there's so much they can teach me..."
 0000000000000,プロデューサー,"うん
 仲良くなって色々教えてもらわないとな！","I bet you'll pick up all kinds of things
 as you grow closer with the cast!"
-2022007020300,小糸,そ、そうですね……！,"T-That’s true...! "
+2022007020300,小糸,そ、そうですね……！,T-That's true...! 
 2022007020310,小糸,"中学生とか……小学生って今
 何が流行ってるんだろう……","It's got me wondering though...
 What's popular with younger kids nowadays...? "
@@ -144,5 +149,5 @@ What's popular with younger kids nowadays...? "
 0000000000000,プロデューサー,"……はは……！
 やっぱり上手くやっていけそうだ、小糸","Ahaha...!
 Well, that said, let's keep at it, Koito!"
-info,produce_events/202200702.json,
-Translator,pyon,
+info,produce_events/202200702.json,,
+Translator,pyon,,

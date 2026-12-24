@@ -68,7 +68,7 @@ GPS coordinates."
 0000000000000,オフ,off,off
 0000000000000,off,PLEASE,PLEASE
 0000000000000,off,PLEASE……,PLEASE......
-4001084040340,off,どこでもない,"A place "
+4001084040340,off,どこでもない,A place 
 4001084040350,off,海,Like
 4001084040360,off,の,In the middle of
 4001084040370,off,"真ん中
@@ -237,5 +237,5 @@ on an"
 足跡をつける",Unknown path
 4001084040900,off,はじまる,An adventure
 4001084040910,off,冒険,Begins
-info,game_event_communications/400108404.json,
-Translator,Mycstea,
+info,game_event_communications/400108404.json,,
+Translator,Mycstea,,

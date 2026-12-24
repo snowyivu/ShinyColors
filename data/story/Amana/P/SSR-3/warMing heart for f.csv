@@ -1,0 +1,106 @@
+id,name,text,trans
+0000000000000,クラスメイト,今日放課後ちょっと時間ある～？,"Hey, do you have some time after school today ～ ?"
+2014008020010,甘奈,放課後？　うん、大丈夫だよ～！,"After school? Yeah, I'm free ～ !"
+0000000000000,クラスメイト,サンキュー！　ちょっと相談あってさぁ,"Nice, thanks!
+I wanted to get your take on something..."
+2014008020020,甘奈,……,...
+0000000000000,プロデューサー,甘奈、ちょっと話が──,"Amana, can I have a moment with you to talk about
+this..."
+2014008020030,甘奈,──う～ん……,Hmm ～ 
+0000000000000,プロデューサー,甘奈……？,Amana...?
+2014008020040,甘奈,えっ！？,Huh!?
+2014008020050,甘奈,"あっ！　プロデューサーさん！
+ごめん、どうしたの？","Oh! Producer! Sorry, what were you talking about?"
+0000000000000,プロデューサー,次の仕事について話そうと思ったんだけど,"I wanted to go over our next job, but..."
+0000000000000,プロデューサー,……何か考え事か？,...Is something on your mind?
+2014008020060,甘奈,あ！　大丈夫！　なんでもないから！,"Oh! I'm fine! It's nothing, really!"
+0000000000000,プロデューサー,それにしてはだいぶ悩んでる感じに見えたけど……,"You looked pretty deep in thought for it to be
+nothing..."
+0000000000000,プロデューサー,……甘奈さえよければ、話聞くぞ,"...If you don't mind, I'm here to listen.
+"
+0000000000000,プロデューサー,少し気持ちが軽くなるかもしれないし,It might help take a little weight off your mind.
+2014008020070,甘奈,"ありがと、じゃあ、ちょっとだけ
+聞いてもらうね","Thank you...
+Okay, I'll tell you just a little bit about it then..."
+2014008020080,甘奈,"友達が、クラスの男の子と付き合うことになって
+今度デートするんだって","A friend of mine just started going out with a boy in
+our class, and they're going on a date soon."
+2014008020090,甘奈,"けど、そういうの初めてだから
+どうしたらいいかなって相談されて","But it's her first time doing anything like that, so
+she asked me for advice on what she should do."
+2014008020100,甘奈,色々とお話、聞いたの,I listened to everything she had to say...
+2014008020110,甘奈,甘奈、自分なりに考えて答えてはいたんだけど,"And I tried my best to think through it and give her
+good advice..."
+2014008020120,甘奈,想像でしか話せてないから……,But I could only go off what I imagined...
+2014008020130,甘奈,本当に力になれたかがちょっとだけ不安で,"So I'm just a little worried about whether I was 
+actually of help for her..."
+0000000000000,プロデューサー,そういうことか……,I see...
+select,,"聞いてあげただけで
+力になれてると思う","""I think just listening to her
+was already a big help."""
+select,,"ご両親の話を聞いて
+参考にするとか","""Maybe you could ask your
+ parents about their
+experience for reference."""
+select,,何事もそうなんだけど,"""I think it goes for
+everything, but..."""
+0000000000000,プロデューサー,"甘奈がそれだけ考えて
+聞いてあげたんだし、大丈夫じゃないかな","Since you thought about it so seriously and really
+listened to her, I'm sure it was enough."
+2014008020140,甘奈,うーん……そうかなぁ……,Hmm... Do you really think so...?
+0000000000000,プロデューサー,"その子のことを真剣に考えてなかったら
+今みたいに心配することもないと思うよ","If you didn't genuinely care about your friend,
+you wouldn't be worrying like this right now."
+0000000000000,プロデューサー,"だから、悩むってことは
+真面目に聞いてあげてた証拠だ","So the fact that you're stressing over it just proves
+how sincerely you listened to her."
+2014008020150,甘奈,そっか……そういう考え方もあるね……,I see... That's one way to look at it...
+2014008020160,甘奈,"それに、甘奈が悩んでたら
+友達まで不安になっちゃうかも……！","Plus, if I'm worrying over it, it might just make my
+friend anxious too...!"
+2014008020170,甘奈,うん……！　考えすぎるのはよくないねっ！,Yeah! I shouldn't overthink it!
+2014008020180,甘奈,えっ！？　お父さんたちの？,Huh?! My parents?
+0000000000000,プロデューサー,"ああ、さっきの甘奈の口ぶりだと
+具体的な話ができないことを気にしてるようだったから","Yeah, from the way you were talking earlier,
+it sounded like you were worried about not having
+any real-life examples to share."
+0000000000000,プロデューサー,"ご両親の付き合い始めの頃の話を
+聞いてみたらいいんじゃないかと思って","So I thought maybe you could ask them about what it
+was like when they first started dating."
+2014008020190,甘奈,"たまに聞いてたけど
+あまり詳しくは知らないかも……","I've heard a little bit from them from time to time...
+Though I don't really know all the details..."
+2014008020200,甘奈,"……うん！　すっごく良さそう！
+帰ったらさっそく聞いてみるねっ！","...Yeah! That sounds like a really great idea!
+I'll ask them as soon as I get home!"
+2014008020210,甘奈,"ふたりとも仲良しだから
+色々素敵なお話聞けそうだな～、えへへっ","They're really close, so I bet they have lots of lovely
+stories to share ～ Ehehe."
+0000000000000,プロデューサー,解決できそうだな,Sounds like you've got it figured out.
+2014008020220,甘奈,うん！,Yeah!
+2014008020230,甘奈,"……ちなみに
+……プロデューサーさんは──","...Oh, by the way...
+What about you, Produc—"
+0000000000000,プロデューサー,──すまん。ちょっと電話だ,"—Sorry, I have to take this call... "
+0000000000000,プロデューサー,いつもお世話になっております──,"Hello, thank you for your continued support—"
+2014008020240,甘奈,……後でまた聞いてみよっと,...I'll just ask him again later.
+0000000000000,プロデューサー,悩みすぎない方がいいと思うぞ,I think it's best not to worry too much.
+0000000000000,プロデューサー,"だから、下手に考えすぎずに
+出たとこ勝負をした方がいいんじゃないかな","Rather than overthinking it, maybe it's better to
+just go with the flow and see what happens."
+2014008020250,甘奈,出たとこ勝負……,Go with the flow...
+0000000000000,プロデューサー,"ああ、自分でどうすることもできないなら
+流れに任せてしまうのもありだ","Yeah, if it's something you can't completely plan out,
+leaving it up to the moment is a good option."
+0000000000000,プロデューサー,"その方が、気楽に楽しめて
+結果的にいい思い出になるかもしれないし","That way it's easier to relax and enjoy, and it
+might end up with them making even better memories."
+2014008020260,甘奈,なるほど……,I see...
+2014008020270,甘奈,"初めてどこかに出かけたり、何かを食べたりする時って
+ワクワクするもんね！","Going somewhere new or trying a new food for the
+first time is always exciting, right?"
+2014008020280,甘奈,"プロデューサーさん、ありがと！
+明日、友達にそのお話してみるねっ！","Thank you so much, Producer!
+I'll tell my friend about that tomorrow!"
+info,produce_events/201400802.json,,
+Translator,Yuzukicchi,,

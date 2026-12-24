@@ -54,7 +54,7 @@ game_event_communications40010470446,コンビニ店員,バイトの顔ぶれは
 game_event_communications40010470447,コンビニ店員,俺も気がついたら古株になっていたけど,"Before I knew it, I had become an old-timer too."
 game_event_communications40010470448,コンビニ店員,彼は俺よりも長くここで働いている,"He has worked here longer than I have, though."
 game_event_communications40010470449,コンビニ店員,"これから先もずっと
-ここで働き続けるのだろうか","I wonder if he will keep staying here in the future. "
+ここで働き続けるのだろうか",I wonder if he will keep staying here in the future. 
 game_event_communications40010470451,コンビニ店員,それから俺も,"I ask myself that, too."
 game_event_communications40010470456,コンビニ店員,（余裕はないのに、単調な毎日────）,(A monotonous cycle with no room to breathe────)
 game_event_communications40010470457,コンビニ店員,……慣れの問題,...Just have to get used to it.
@@ -163,5 +163,5 @@ game_event_communications400104704224,ピアスの女性,私の代わりにで�
 game_event_communications400104704225,ピアスの女性,私がいなくてもまわる,Things can go on without me.
 game_event_communications400104704226,ピアスの女性,私の代わりは,I can be
 game_event_communications400104704228,ピアスの女性,いる,replaced.
-info,game_event_communications/400104704.json,
-Translator,Ruru,
+info,game_event_communications/400104704.json,,
+Translator,Ruru,,

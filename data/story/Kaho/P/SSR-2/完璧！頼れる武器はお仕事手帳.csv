@@ -17,7 +17,7 @@ Would that be fine?"
 2009006030040,果穂,"わかりました！　えっと……
 『プロデューサーさんがお迎えにきます』……っと","I got it! Let's see...
 ""The producer will come to pick me up""..."
-2009006030050,果穂,これでばっちりです！,"This is perfect! "
+2009006030050,果穂,これでばっちりです！,This is perfect! 
 0000000000000,プロデューサー,仕事のこと、ちゃんとメモしてて偉いな,"For this kind of job, it's really important to write
 stuff down on a memo."
 2009006030060,果穂,えへへ、ありがとうございますっ！,Hehehe! Thank you so much!
@@ -94,7 +94,7 @@ I thought it would make me more serious about my
 work."
 2009006030210,果穂,プロデューサーさんも……,Producer-san...
 2009006030220,果穂,"……えへへ！
-あたしも、負けません！","Hehehe! I won't lose! "
+あたしも、負けません！",Hehehe! I won't lose! 
 2009006030230,果穂,"だってあたし、アイドルのお仕事……
 大大、だーい好きですから！","This is why I love, love, LOVE idol work!"
 2009006030240,果穂,"わあっ！　プロデューサーさんもそう思いますか！？
@@ -129,7 +129,7 @@ Want this Kaho-styled sticker!?"
 0000000000000,プロデューサー,"ん？　……柴犬のシールか
 もらっちゃっていいのか？","Huh? Is it alright for me to have this
 Shiba Inu sticker?"
-2009006030300,果穂,はい、おすそわけです！,"Sure! You can have it! "
+2009006030300,果穂,はい、おすそわけです！,Sure! You can have it! 
 0000000000000,プロデューサー,"ありがとう
 果穂のおかげで、スケジュール管理がはかどりそうだよ","Thank you. My schedule managing might improve
 thanks to you, Kaho."
@@ -179,5 +179,5 @@ totally different now!"
 2009006030410,果穂,"だから、プロデューサーさんに出会った日のこと……
 あたし、ずっとずーっと、忘れません！","So that's why I'll never forget the day when I first
 met you, Producer-san. I'll never ever forget it!"
-info,produce_events/200900603.json,
-Translator,W0ps (edited by meri),
+info,produce_events/200900603.json,,
+Translator,W0ps (edited by meri),,

@@ -107,7 +107,7 @@ first!"
 snacks..."
 3011005020440,夏葉,ありがとう、凛世,"Thanks, Rinze."
 3011005020450,夏葉,"──あら
-このプリン、美味しいじゃない","Oh wow. This custard really is delicious. "
+このプリン、美味しいじゃない",Oh wow. This custard really is delicious. 
 3011005020460,夏葉,"……心配なんてしなくていいのに
 ……ばかね",You really didn't have to worry about me... You idiot...
 3011005020470,樹里,アタシは……バームクーヘンにするか,I guess I'll try out some of the baumkuchen.
@@ -121,8 +121,7 @@ So, this is peace huh...)"
 3011005020520,樹里,（もう、心配するようなことは何もな──）,(There really isn't anything I have to worry about──)
 3011005020530,樹里,"…………あ
 アンケート……忘れてた……","...... 
-Ah. I forgot to fill out the questionnaire...
-"
+Ah. I forgot to fill out the questionnaire..."
 3011005020540,樹里,…………,......
 3011005020550,樹里,……なぁチョコ……,Hey Choco...
 3011005020560,智代子,……っ、なぁに樹里ちゃん？,... What's up Juri-chan?
@@ -143,5 +142,5 @@ want to keep eating!"""
 ちょっと違うんじゃねーかな……","No, well...
 I'm pretty sure that's something else altogether..."
 3011005020620,智代子,…………あれっ？,Huh?
-info,produce_events/301100502.json,
-Translator,,
+info,produce_events/301100502.json,,
+Translator,,,

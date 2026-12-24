@@ -14,7 +14,7 @@ I've made the decision to leave 283 Pro."
 2015017030040,甜花,"じ、じゃあ……
 甜花たちは……？",Th-Then...... what about us......?
 2015017030050,甜花,"……あ……
-アルストロメリア、どうなるの……？","......Wha...... what about... Alstroemeria......? "
+アルストロメリア、どうなるの……？",......Wha...... what about... Alstroemeria......? 
 0000000000000,プロデューサー,アルストロメリアは、解散だ,Alstroemeria will be disbanding.
 0000000000000,プロデューサー,"──甘奈も、千雪も
 新しく叶えたい夢があるらしい","──Amana and Chiyuki both seem to have new dreams
@@ -117,5 +117,5 @@ leave Tenka... all by herself......?"
 やった……！",Nihehe...... thank goodness......!
 2015017030340,甜花,"プロデューサーさん……
 甜花と……ずっと一緒に、いてね……！",Producer-san... stay with Tenka... forever......!
-info,produce_events/201501703.json,
-Translator,@KotonekotoP,
+info,produce_events/201501703.json,,
+Translator,@KotonekotoP,,

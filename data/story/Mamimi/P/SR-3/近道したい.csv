@@ -7,8 +7,7 @@ id,name,text,trans
 0000000000000,プロデューサー,（摩美々……）,(Mamimi...)
 0000000000000,プロデューサー,"（そういえばさっきから
 ずっとぼんやりしているような……）","(Come to think of it, she seems to be
-in a haze for quite a while.)
-"
+in a haze for quite a while.)"
 0000000000000,プロデューサー,"……摩美々
 さっきから何をやってるんだ？","...Mamimi,
 what have you been doing?"
@@ -76,7 +75,7 @@ now?"
 0000000000000,プロデューサー,俺がさっき言ってたのは、物理的なもので……！,I was talking about the literal thing!
 2005006010200,摩美々,それに、時間を無駄にするのは感心しないーって,"You also said that you're not happy about me 
 wasting my time."
-0000000000000,プロデューサー,そ、それとこれとは話が違う……！,"T-This and that are two different things! "
+0000000000000,プロデューサー,そ、それとこれとは話が違う……！,T-This and that are two different things! 
 0000000000000,プロデューサー,…………摩美々は,"...Mamimi,"
 0000000000000,プロデューサー,"今はとにかく、努力をするべきなんだ
 そもそも、アイドルっていうのは一朝一夕には──","You should be putting in the effort right now, 
@@ -95,5 +94,5 @@ some lessons now."
 0000000000000,プロデューサー,（……上手く、気持ちを伝えられなかった……）,(I wasn't able to her what I wanted to say...)
 0000000000000,プロデューサー,……摩美々,Mamimi...
 0000000000000,プロデューサー,（この先……大丈夫だろうか……）,(I wonder if her future would just be fine...)
-info,produce_events/200500601.json,
-Translator,,
+info,produce_events/200500601.json,,
+Translator,,,

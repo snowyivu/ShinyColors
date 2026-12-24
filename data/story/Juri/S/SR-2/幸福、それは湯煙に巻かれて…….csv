@@ -26,7 +26,7 @@ is complete!"
 ……そーいえばよー","......
 By the way..."
 3011005010150,樹里,"果穂と凛世は……
-あのアンケート、どんな感じだ……？","What did you two think about that questionnaire? "
+あのアンケート、どんな感じだ……？",What did you two think about that questionnaire? 
 3011005010160,果穂,この前もらった、雑誌用のアンケートですかっ？,"Are you talking about that one questionnaire for
 the magazine?"
 3011005010170,樹里,……そうそう、あの──,"Yeah, yeah. That one."
@@ -151,5 +151,5 @@ It's not the toy we wanted... but..."
 ──１等ってことは……",Ah... But the first prize was...
 3011005010740,凛世,……３名様……,For three...
 3011005010750,樹里,…………どーするよ、コレ……,Now what should we do...
-info,produce_events/301100501.json,
-Translator,,
+info,produce_events/301100501.json,,
+Translator,,,

@@ -27,7 +27,7 @@ the mission here."
 4001083030130,冬優子,『それでは、この駅でのミッションをお伝えします』,"""Now, let me reveal the mission at this station."""
 4001083030140,冬優子,ミッションは────,The mission is────
 4001083030150,冬優子,『カタカナ禁止食レポ』です,"""No Katakana Food Review"""
-4001083030160,咲耶,『カタカナ禁止……？』,"No katakana...? "
+4001083030160,咲耶,『カタカナ禁止……？』,No katakana...? 
 4001083030170,冬優子,"そう！　駅の近くに、地元で人気の
 自家製パンのお店があるので──","That's right! There's a local homemade bakery 
 near the station──"
@@ -172,5 +172,5 @@ for conversation."
 4001083030690,にちか,"いや……語り合うとか
 えー……","More opportunities for conversation...?
 I don't know..."
-info,game_event_communications/400108303.json,
-Translator,Ru,
+info,game_event_communications/400108303.json,,
+Translator,Ru,,

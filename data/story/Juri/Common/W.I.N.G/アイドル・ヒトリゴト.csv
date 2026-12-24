@@ -40,7 +40,7 @@ now if it weren't for her."
 Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！",Make sure to shower her with lots and lots of praise!
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,（はづきさんの話だと、たしかこっちに……いた）,"(According to Hazuki-san, she should be right around... here.)"
 6011001090010,樹里,……,...
 0000000000000,プロデューサー,樹里、何してるんだ？,"Juri, what are you up to?"
@@ -50,16 +50,19 @@ Thinking about W.I.N.G. and stuff."
 0000000000000,プロデューサー,……そうだな、色んなことがあったもんな,...Makes sense. A lot happened after all.
 6011001090030,樹里,"ああ。それに、ちょっと思い出したんだ
 前は、ひとりで余韻に浸るのが好きだったなって","Yeah. And I was sort of remembering things.
-Back before, I used to love being alone to bask in the moment."
+Back before, I used to love being alone to bask in
+the moment."
 6011001090040,樹里,"バスケの試合で勝った時、負けた時……
 こうやってひとりになって、色んなこと考えてた","Whether I won or lost a basketball game...
-I would go somewhere alone like this and think about things."
+I would go somewhere alone like this and think
+about things."
 0000000000000,プロデューサー,"……なら、邪魔にならないよう
 俺は事務所に戻るとするよ","...Oh, I didn't mean to disturb you.
 I'll head back to the office."
 6011001090050,樹里,いや、待ってくれプロデュ－サ－,"No, hold on, Producer."
 0000000000000,プロデューサー,ん、なんだ？,Hm? What's up?
-6011001090060,樹里,……今は、アンタと余韻に浸りたい気分なんだ,...Right now I feel like taking this moment in with you.
+6011001090060,樹里,……今は、アンタと余韻に浸りたい気分なんだ,"...Right now I feel like taking this moment in
+with you."
 6011001090070,樹里,もうちょっと、一緒にいてくれないか,Could you stay here with me a little longer?
 0000000000000,プロデューサー,……じゃあ、付き合わせてもらうよ,"...Okay, I'll take you up on that."
 0000000000000,プロデューサー,樹里は、どんなことを思い出してたんだ？,"What kind of things were you remembering, Juri?"
@@ -76,7 +79,8 @@ Even now it feels strange."
 今さら実感したっつ－か、な","I guess I really did become an idol even if
 it took me until now to feel like it, huh?"
 0000000000000,プロデューサー,……そうか、良かったな,...I see. I'm glad.
-6011001090120,樹里,……なんだよ、その顔。変にニコニコしやがって,...The hell is that look? You're freaking me out with that grin of yours.
+6011001090120,樹里,……なんだよ、その顔。変にニコニコしやがって,"...The hell is that look? You're freaking me out with
+that grin of yours."
 0000000000000,プロデューサー,"樹里の感動が伝わってきて、
 俺もなんだか嬉しくなったんだよ","It came through how moved you were,
 so I'm feeling happy too."
@@ -93,16 +97,18 @@ everything I needed to keep going."
 6011001090160,樹里,……ありがとな、プロデュ－サ－,"...Thanks, Producer."
 0000000000000,プロデューサー,こっちこそ、最高のステ－ジを見せてくれてありがとな,"You too, thanks for that amazing performance."
 6011001090170,樹里,……,...
-6011001090180,樹里,あ－ったく、これじゃ全部終わりみてぇじゃね－か,"Ahhh, for crying out- You're making it sound like this is the end."
+6011001090180,樹里,あ－ったく、これじゃ全部終わりみてぇじゃね－か,"Ahhh, for crying out──You're making it sound
+like this is the end."
 6011001090190,樹里,"『W.I.N.G.』で優勝できたっつっても、
 まだアイドルとしては始まったばかりだろ","Even if I won W.I.N.G.,
 I've still only just started as an idol, y'know."
 0000000000000,プロデューサー,"ああ
-もっとたくさんの仕事も、ファンも待ってるはずだ","Yeah.
-You still have a lot of jobs and a lot of fans waiting for you."
+もっとたくさんの仕事も、ファンも待ってるはずだ","Yeah. You still have a lot of jobs and a lot of fans
+waiting for you."
 6011001090200,樹里,"で、ライバルももっと強くなるんだろ？
-こうなったら、とことんやってやるぜ","And the rivals are only going to get tougher, right?
-I made it this far so I've gotta be ready to take on all comers."
+こうなったら、とことんやってやるぜ","And the rivals are only going to get tougher,
+right? I made it this far so I've gotta be ready to
+take on all comers."
 6011001090210,樹里,"だからプロデュ－サ－も……
 アタシをもっとアイドルにしてくれよ","So you too, Producer...
 Keep helping me improve as an idol."
@@ -111,5 +117,5 @@ Keep helping me improve as an idol."
 I promise."
 6011001090220,樹里,へへっ、頼りにしてるぜ,"Hehe, I'm counting on you."
 6011001090230,樹里,これからもよろしくな、プロデュ－サ－,"Thanks for sticking around, Producer."
-info,produce_events/601100109.json,
-Translator,Enzo and Mondo,
+info,produce_events/601100109.json,,
+Translator,Enzo and Mondo,,

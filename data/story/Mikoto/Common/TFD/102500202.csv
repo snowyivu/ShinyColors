@@ -19,8 +19,8 @@ I didn't notice you there at all."
 しばらく待っていようと思って","I was trying to call out to you but you weren't noticing so, I thought I'd just wait here for a little while."
 0000000000000,プロデューサー,そしたら……,"And then, next thing I knew..."
 1025002020040,美琴,"……疲れが出たのかもね
-感謝祭も終わって","...Your tiredness might be catching up to you. Now that FanFest is done. "
-1025002020050,美琴,少しだけ落ち着いたから,"And things have calmed down a little. "
+感謝祭も終わって",...Your tiredness might be catching up to you. Now that FanFest is done. 
+1025002020050,美琴,少しだけ落ち着いたから,And things have calmed down a little. 
 0000000000000,プロデューサー,"いや……
 こんなことじゃいけないよな","I mean...
 That's still no excuse to let things like this happen."
@@ -63,5 +63,5 @@ Oh..."
 私は大丈夫","No, I'll be just fine."
 1025002020190,美琴,……やれるよ,...I can do it.
 0000000000000,プロデューサー,…………そうか,"...Alright, then."
-info,produce_events/102500202.json,
-Translator,Belvera,
+info,produce_events/102500202.json,,
+Translator,Belvera,,

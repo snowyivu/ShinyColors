@@ -10,7 +10,7 @@ Why──......"
 これまでの美琴を否定することにはならないよ","The fact that you didn't win this time doesn't mean
 that the you up until now had been wrong."
 6025003100040,美琴,……そうかな,...Perhaps.
-0000000000000,プロデューサー,うん……そうだよ,"Yeah... "
+0000000000000,プロデューサー,うん……そうだよ,Yeah... 
 6025003100050,美琴,だけど、おかしいでしょ？,"But it's funny, isn't it?"
 6025003100060,美琴,"誰より長くやってきたのに
 それでも、かなわないものがあるなんて","I've been doing this longer than anyone else.
@@ -26,5 +26,5 @@ If you're strange, then I'm strange too."
 0000000000000,プロデューサー,"悔しくて苦しい想いをしたとしても
 ……美琴にステージに立って欲しいって思ってるんだから","Even if it's frustrating and painful.
 ...I still want you to stand on stage."
-info,produce_events/602500310.json,
-Translator,Ruru,
+info,produce_events/602500310.json,,
+Translator,Ruru,,

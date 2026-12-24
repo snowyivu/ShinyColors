@@ -177,8 +177,7 @@ I have a few words for the both of you."
 Okay."
 4001032060850,円香,……,...
 0000000000000,プロデューサー,遅刻する時は、あらかじめ連絡を入れてほしいんだ,"If you knew you're about to run late, 
-I'd appreciate it if you told us.
-"
+I'd appreciate it if you told us."
 4001032060860,透,"……あー
 すみません","...Ahh.
 Sorry."
@@ -369,5 +368,5 @@ drinking hot chocolate now, can you?"
 Goodnight."
 4001032061550,円香,ん,Mn.
 4001032061560,円香,────…………,────......
-info,game_event_communications/400103206.json,
-Translator,OrangeKabocha,
+info,game_event_communications/400103206.json,,
+Translator,OrangeKabocha,,

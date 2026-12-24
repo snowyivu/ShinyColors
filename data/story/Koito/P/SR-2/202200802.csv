@@ -17,7 +17,7 @@ her...! Her schedule was open, too..."
 0000000000000,プロデューサー,"はは……大丈夫だよ
 ありがとな","It's alright, 
 don't worry too much."
-0000000000000,プロデューサー,だけど、小糸が来てくれてよかったよ,"I'm really glad you could make it. "
+0000000000000,プロデューサー,だけど、小糸が来てくれてよかったよ,I'm really glad you could make it. 
 0000000000000,プロデューサー,"社長とはづきさんも急遽の用事で
 出なきゃならなくなったから","Hazuki-san and the President had some urgent 
 matters to attend to, so..."
@@ -98,5 +98,5 @@ T-That's right!"
 2022008020221,off,"鬼はー外！　鬼はー外！
 福はー内ーー！！！！！","Demons out! Demons out! 
 Fortune iiiiiiiiinー!!! "
-info,produce_events/202200802.json,
-Translator,pyonP,
+info,produce_events/202200802.json,,
+Translator,pyonP,,

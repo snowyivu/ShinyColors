@@ -42,7 +42,7 @@ Asahi, where is the beetle..."
 0000000000000,プロデューサー,大丈夫か！　見せてみろ！,Are you alright? Let me see your hand!
 2017004030230,あさひ,平気っす！　ちょうどとがってない部分だったんで,I'm fine! It's pincers ain't that sharp.
 0000000000000,プロデューサー,……確かに血は出てない……,"...Well, you aren't bleeding..."
-0000000000000,プロデューサー,けど、少し赤くなってるから、事務所で手当てしよう,"But it looks a bit red. We'll treat it when we get back to the office. "
+0000000000000,プロデューサー,けど、少し赤くなってるから、事務所で手当てしよう,But it looks a bit red. We'll treat it when we get back to the office. 
 2017004030240,あさひ,え～、痛くないし大丈夫っすよ～,But why? It doesn't even hurt～!
 0000000000000,あさひ,それより、ほら、このクワガタ、かなり大きいっす！,"Anyway, doesn't this stag beetle seem extra big?"
 2017004030250,あさひ,"けど、どうしてこんなとこにいたのかな……
@@ -59,5 +59,5 @@ And what species is it..."
 2017004030290,あさひ,"あ、でも表面は思ってたより固いっすね～
 とげだけ触ったら──","Ooo, it's shell is a lot harder than you'd think～!
 OK, time to try touchin' it's horn──"
-info,produce_events/201700403.json,
-Translator,,
+info,produce_events/201700403.json,,
+Translator,,,

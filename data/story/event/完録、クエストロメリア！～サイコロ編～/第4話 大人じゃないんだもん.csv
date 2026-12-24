@@ -104,8 +104,7 @@ happy......!"
 I was spoiled by Producer-san."
 4001012050460,甜花,うぅ……,Uuu......
 0000000000000,甜花,プロデューサーさんも……ありがと……,Thanks to you too... Producer-san......
-4001012050470,甘奈,ありがとう、プロデューサーさん！,"Thank you very much, Producer-san!
-"
+4001012050470,甘奈,ありがとう、プロデューサーさん！,"Thank you very much, Producer-san!"
 select,,そんなのもちろんだ,It's not a big deal.
 0000000000000,プロデューサー,俺に言わなかったら、むしろ問題だぞ？,"Rather, it'd be a bigger problem if you didn't tell me,
 right?"
@@ -141,7 +140,7 @@ Then I guess I'll have to do my best after all!"
 4001012050640,甘奈,千雪さん……？,Chiyuki-san...?
 4001012050650,千雪,──私、大人じゃないもの,──I'm not really an adult.
 4001012050660,甜花,ち……千雪さん……！,Ch-Chiyuki-san...!
-4001012050670,千雪,……ふふっ,"...Fufu. "
+4001012050670,千雪,……ふふっ,...Fufu. 
 4001012050680,千雪,私、全然大人じゃないんだもん……！,I'm not an adult at all...!
 4001012050690,甘奈,"あーっ、千雪さんっ
 滑り台乗るの～！？","Ah, Chiyuki-san, you're getting on the slide～!?"
@@ -160,5 +159,5 @@ Then I guess I'll have to do my best after all!"
 0000000000000,プロデューサー,──お、おう……！　待っててくれ！,──A-Alright...! Wait for me!
 0000000000000,プロデューサー,ははっ……,Haha...
 0000000000000,プロデューサー,俺は、大人だよな……,I wonder if I'm an adult too...
-info,game_event_communications/400101205.json,
-Translator,Clover,
+info,game_event_communications/400101205.json,,
+Translator,Clover,,

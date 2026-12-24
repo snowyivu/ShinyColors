@@ -56,7 +56,7 @@ Thanks a lot～!"
 1023001020190,雛菜,プロデューサー……？,Producer...?
 0000000000000,プロデューサー,えっ……ああ、雛菜！\nお疲れ様,"Eh... Ah, Hinana!
 Good work."
-1023001020200,雛菜,……また考え事ですか～？,"...Were you thinking about something again～? "
+1023001020200,雛菜,……また考え事ですか～？,...Were you thinking about something again～? 
 select,,雛菜のプロデュース\n方法を考えてた,"I was thinking
 about how to
 produce Hinana."
@@ -85,5 +85,5 @@ I'm so happy～!"
 1023001020280,雛菜,うん～♡\n雛菜、それはたぶん得意～～～！,"Yeah～♡ 
 Hinana is probably good at that sort of stuff～!"
 1023001020290,雛菜,あは～、楽しみだな～～～,"Aha, I'm getting pumped already～!"
-info,produce_events/102300102.json,
-Translator,,
+info,produce_events/102300102.json,,
+Translator,,,

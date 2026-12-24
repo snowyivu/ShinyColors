@@ -39,7 +39,7 @@ id,name,text,trans
 口の中に静かに流し込むようにするといいわ","──W-wow, not bad. Make sure to drink the soup as quietly as possible."
 3013007020270,夏葉,"それから中座する場合ね
 基本的に席は立たないものだけど、もしものときは──","Next, if you are sitting in the middle, you can't just get up from your seat. If something comes up──"
-3013007020280,夏葉,──見事だわ。ナプキンは椅子の上……,"──Well done. You even placed your napkin on top of your chair. "
+3013007020280,夏葉,──見事だわ。ナプキンは椅子の上……,──Well done. You even placed your napkin on top of your chair. 
 3013007020290,夏葉,…………,......
 3013007020300,凛世,……何か……至らぬ点など……？,... Is there... anything you would like to comment on...?
 3013007020310,夏葉,"いいえ、ここまではパーフェクト
@@ -83,15 +83,15 @@ Kiss... it...?"
 It is something you do to convey these two feelings."
 3013007020540,夏葉,無作法とされる場合もあるけれど……,"Of course, there are many places that would consider this rude... "
 3013007020550,夏葉,私は、ちゃんと感謝と罪の気持ちを表現したいわ,But I want to be able to convey my feelings of thanks and regret.
-3013007020560,凛世,夏葉さん……,"Natsuha-san... "
+3013007020560,凛世,夏葉さん……,Natsuha-san... 
 3013007020570,夏葉,"だから、凛世。アナタがこうして
 パンを拾ったこと、私としては満点評価よ","That's why, Rinze, you get a perfect evaluation from me for that."
 3013007020580,凛世,……はい,... Thank you.
 3013007020590,夏葉,"ふふ、少しは凛世のためになることを
 教えてあげられたかしら","Fufu, was I able to teach you something worth nothing?"
-3013007020600,凛世,はい……,"Yes... "
+3013007020600,凛世,はい……,Yes... 
 3013007020610,凛世,マナーは……心……,Manners come from... the heart...
 3013007020620,凛世,"夏葉さんの……お心……
 しかと……実践いたしましょう……",With Natsuha-san's... heart... Let's resume our practice...
-info,produce_events/301300702.json,
-Translator,Mei W.,
+info,produce_events/301300702.json,,
+Translator,Mei W.,,

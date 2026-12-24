@@ -70,7 +70,7 @@ The one at home is from when we were kids."
 4001030070230,甘奈,"昔、家族でキャンプした時のだから
 もう使えないかな","We had it from when our family went camping a long
 time ago. I don't think we can use it now."
-4001030070240,甜花,キャンプ………………,"Camping...... "
+4001030070240,甜花,キャンプ………………,Camping...... 
 4001030070250,甜花,"なーちゃん、キャンプ道具に、
 双眼鏡とか……なかったっけ……？","Naa-chan... in our camping goods...
 were there any binoculars......? Do you remember......?"
@@ -84,7 +84,7 @@ I'll send a message to my mom──"
 ──あ、でも、ちょっとストップ……","Okay.
 ──Ah, but, stop what you're doing for a while... "
 4001030070290,甘奈,？,?
-0,女子高生,…………あ……,"...Ah... "
+0,女子高生,…………あ……,...Ah... 
 4001030070300,千雪,……えっと、ごめんなさい,"...Umm, excuse me."
 4001030070310,千雪,もしかして、ご用事ですか,"Do you perhaps, have something to ask us?"
 0,女子高生,"あっ、いえ！　ええと……！
@@ -118,7 +118,7 @@ Amana-chan, and Tenka-chan, too... uhh...!"
 こんなかわいー子に応援してもらえるなんてうれしーなぁ！","...Ehehe☆ Here's a suuuper big thanks to you!!
 I'm really glad that someone sooo cute is rooting
 for us!"
-0,女子高生,えっ…………あれ……,"Huh... what... "
+0,女子高生,えっ…………あれ……,Huh... what... 
 4001030070360,甘奈,えへへ……ごめんね、気付いちゃったかな？,"Ehehe... Sorry, have you realized?"
 4001030070370,甘奈,ラジオが上手な甜花ちゃんは……こっち！,"The awesome radio host, Tenka-chan, is... this one!"
 4001030070380,甜花,な、なーちゃんは……こっち！,N-Naa-chan is... this one!
@@ -135,7 +135,7 @@ Uh... umm......"
 4001030070410,甜花,"あ、あの、バスタオル、
 間違ってなーちゃんの使っちゃったり……","Ah... umm... like... using Naa-chan's 
 bath towel by mistake...... "
-4001030070420,甜花,その……,"And... uh...... "
+4001030070420,甜花,その……,And... uh...... 
 4001030070430,千雪,……ふふっ、甜花ちゃんもつられて緊張してる？,"...Fufu, don't tell me you've caught the nerves too,
 Tenka-chan?"
 4001030070440,甜花,に、にへへ……！,N-Nihehe......!
@@ -152,19 +152,19 @@ You two... really do look alike."
 テントの中に入ったら？","Are you two cold?
 Why don't you come into the tent?"
 4001030070443,甘奈＆甜花,さむくなーい……！,We're not coooold......!
-0,ママ,そう……,"Is that so... "
+0,ママ,そう……,Is that so... 
 0,ママ,"もうちょっとでお星さまが降ってくるから
 テントから離れないようにね","The stars will start falling soon,
 so don't go too far from the tent, alright?"
 4001030070444,甘奈＆甜花,はーい！,Alriiight!
-4001030070450,甘奈,……,"...... "
-4001030070460,甘奈,…………,"...... "
+4001030070450,甘奈,……,...... 
+4001030070460,甘奈,…………,...... 
 4001030070470,甜花,"なーちゃん……
 てんかの手、にぎって","Naa-chan...... 
 Hold... Tenka's hand."
 4001030070480,甜花,はなれちゃ、ダメだよ,Don't let go... okay.
 4001030070490,甘奈,……うん、はなれない,"...Okay, Amana won't let go."
-4001030070500,甘奈,……,"...... "
+4001030070500,甘奈,……,...... 
 4001030070510,甘奈,てんかちゃんは……,Tenka-chan...
 4001030070520,甘奈,くらいの……こわくない……？,It's dark... Aren't you scared... ?
 4001030070530,甜花,……うん,......Nope.
@@ -190,8 +190,8 @@ Let's watch together."
 Let's take a good look... "
 4001030070610,甘奈,あっ、いたー！,"Ah, there!"
 4001030070620,甜花,あっちも、いたー……！,Over there... too......!
-0,ママ,ふふ……,"Heehee... "
+0,ママ,ふふ……,Heehee... 
 0,ママ,ほらほら、ふたりとも。願い事は？,"Come on, you two. What are your wishes?"
 4001030070621,甘奈＆甜花,…………！！,......!!
-info,game_event_communications/400103007.json,
-Translator,Rinka,
+info,game_event_communications/400103007.json,,
+Translator,Rinka,,

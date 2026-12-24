@@ -1,5 +1,5 @@
 id,name,text,trans
-4001021080010,果穂,今日は一日……,"To everyone here today... "
+4001021080010,果穂,今日は一日……,To everyone here today... 
 4001021080011,一同,ありがとうございましたー！！！！！,Thank you very much!!!!!
 0000000000000,商店街の会長,──みんな、一日お疲れ様,"──Thanks for all your hard work, girls."
 4001021080020,樹里,……おっちゃん,... Gramps.
@@ -63,7 +63,7 @@ Producer! And Gramps too!"
 4001021080140,樹里,"あ、また『ちょっと』とか
 言うんじゃねーだろうな？","Ah, you're not gonna cover it up
 with ""nothing much"" again, are you?"
-0000000000000,商店街の会長,…………,"...... "
+0000000000000,商店街の会長,…………,...... 
 4001021080150,樹里,"──あれ、
 おっちゃん、スマホに変えたのか？","──Hey,
 Gramps, did you switch to a smartphone?"
@@ -79,8 +79,8 @@ to keep up with your idol activities."
 283 Pro's videos, and the subject came up."
 0000000000000,商店街の会長,ちょっと、プロデューサーさん……！,"Hush now, Producer-san...!"
 0000000000000,プロデューサー,はは、いいじゃないですか,"Hahaha, it's fine now, isn't it?"
-0000000000000,プロデューサー,樹里だってすごく喜んで──……,"I'm sure Juri is glad to hear──... "
-4001021080180,樹里,…………,"...... "
+0000000000000,プロデューサー,樹里だってすごく喜んで──……,I'm sure Juri is glad to hear──... 
+4001021080180,樹里,…………,...... 
 0000000000000,プロデューサー,……樹里？,... Juri?
 4001021080190,樹里,"──アタシが、もっと、
 テレビとかにたくさん出られるようになって……","──I was, just thinking,
@@ -135,5 +135,5 @@ a professional cameraman, you know!"
 0000000000000,写真館の主人,──はい、撮るよー,"──Alright, I'm taking it!"
 0000000000000,写真館の主人,ほら、みんな笑ってー,"Everyone, smile for the camera!"
 0000000000000,写真館の主人,３、２、１──……,"3, 2, 1──... "
-info,game_event_communications/400102108.json,
-Translator,Rinka,
+info,game_event_communications/400102108.json,,
+Translator,Rinka,,

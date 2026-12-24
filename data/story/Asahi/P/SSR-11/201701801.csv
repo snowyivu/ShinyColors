@@ -29,7 +29,7 @@ When is the script for episode one scheduled to be finished?"
 0000000000000,制作会社社員,"ありがとうございます
 では、引き続きよろしくお願いします","Thank you.
 We appreciate your continued cooperation."
-0000000000000,女性,あたしはこのドレスがいいな～," I want this dress~"
+0000000000000,女性,あたしはこのドレスがいいな～, I want this dress~
 0000000000000,男性,"ちょっと試してみようか
 君ならどれでも似合うと思うけどね","Let’s try it on.
 I think anything looks good on you."
@@ -56,7 +56,7 @@ Because of that drama scene coming up, it’s got you thinking."
 2017018010080,あさひ,"プロデューサーさん
 結婚ってなんでするっすか？","Producer-san,
 why do people get married?"
-0000000000000,プロデューサー,……難しい質問だな," ...That’s a tough question."
+0000000000000,プロデューサー,……難しい質問だな, ...That’s a tough question.
 2017018010090,あさひ,難しいことなんすか？,Really tough?
 0000000000000,プロデューサー,"あ、待ってくれ……！
 俺がそう思ってるだけかも……","Ah, wait... Maybe that’s just how I see it..."
@@ -110,5 +110,5 @@ wouldn’t that be wonderful?"
 0000000000000,プロデューサー,"……いるさ
 きっとどこかに、な",".....Somewhere out there, I'm sure."
 2017018010180,あさひ,ふーん,Hmm...
-info,produce_events/201701801.json,
-Translator,Dee,
+info,produce_events/201701801.json,,
+Translator,Dee,,

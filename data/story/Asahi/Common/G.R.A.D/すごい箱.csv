@@ -48,7 +48,7 @@ id,name,text,trans
 1017003010160,あさひ,"はいっす！
 また明日っす！",Got it! See you tomorrow!
 0000000000000,プロデューサー,────…………,────............
-0000000000000,プロデューサー,なんて言えばいいんだろうなぁ……,"I don't know what to say... "
+0000000000000,プロデューサー,なんて言えばいいんだろうなぁ……,I don't know what to say... 
 1017003010170,あさひ,わっせっ、わっせっ……！,"Whoa, whoa......! "
 0000000000000,プロデューサー,"まぁ……結局は
 ちゃんと練習してるかどうかってことではあるけど────","Well......ultimately,
@@ -76,5 +76,5 @@ You're really fast..."
 くれぐれも、危ないことはしないように』……","──If you notice anything, call me.
 And be careful not to do anything dangerous......"
 0000000000000,プロデューサー,はぁ……────,Hah......────
-info,produce_events/101700301.json,
-Translator,Dee,
+info,produce_events/101700301.json,,
+Translator,Dee,,

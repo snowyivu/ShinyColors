@@ -71,7 +71,7 @@ It's not as easy a world as you think. "
 待ってくださ──……わっ！","Huh, ah─
 Please wai──...... Wah!"
 0000000000000,他事務所の面接官,"……あなたみたいな可愛いだけの女の子、
-探さなくても見つかる","......Pretty girls like you are a dime a dozen. "
+探さなくても見つかる",......Pretty girls like you are a dime a dozen. 
 0000000000000,他事務所の面接官,"月岡さんはアイドルになりたいって言うけど
 ──あなたがなりたいアイドルって、一体何？","You say you want to be an idol, Tsukioka-san. 
 ──But what kind of idol do you even want to be?"
@@ -122,11 +122,11 @@ Haha, I feel like I've heard you say that before. "
 0000000000000,プロデューサー,おう、頑張れ,"Yeah, give it your all. "
 1004003030200,恋鐘,"うん、うち頑張ってくるばい！
 見とってね！",I will! Just you watch!
-0000000000000,プロデューサー,…………ああ,"............Okay. "
+0000000000000,プロデューサー,…………ああ,............Okay. 
 0000000000000,プロデューサー,"（元気で自信満々、
 どこか人を引きつけるような魅力がある……）","(She's so confident and energetic, 
 and has that charm that draws people in......)"
 0000000000000,プロデューサー,（恋鐘は最初からそういうアイドルだった）,(Kogane's been that kind of idol from the start.)
 0000000000000,プロデューサー,（……──だけど……）,(──But......)
-info,produce_events/100400303.json,
-Translator,laynie,
+info,produce_events/100400303.json,,
+Translator,laynie,,

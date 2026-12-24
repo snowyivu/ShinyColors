@@ -51,9 +51,8 @@ to pass up
 on too."
 select,,もうすっかり秋だな,"It's autumn 
 already, huh."
-2016012010150,千雪,そうですか？," Is that so?"
-0000000000000,プロデューサー,うん,"Yup.
-"
+2016012010150,千雪,そうですか？, Is that so?
+0000000000000,プロデューサー,うん,"Yup."
 2016012010160,千雪,"──もう……！
 プロデューサーさんだけわかって……","──Jeez...! 
 Only Producer-san understands..."
@@ -104,5 +103,5 @@ I definitely have an autumn appetite."
 2016012010300,千雪,"食べすぎないように、
 お互いに気を付けなきゃ、ですね","We should watch out for each other to make sure
 we don't overeat."
-info,produce_events/201601201.json,
-Translator,cloverbunz,
+info,produce_events/201601201.json,,
+Translator,cloverbunz,,

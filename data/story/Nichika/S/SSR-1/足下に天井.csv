@@ -118,8 +118,7 @@ Aketa-san is just downstairs, actually～"
 3024003030330,にちか,"あっ、ほんとですか！
 ありがとうございます────","Oh, she is!?
 Thank you so much!"
-3024003030340,にちか,──────ううん,"──────No.
-"
+3024003030340,にちか,──────ううん,"──────No."
 3024003030350,にちか,"反対になったらいい夢が見れる、
 んじゃない","Believing that if our positions were reversed,
 I could start having a good dream, is foolish."
@@ -134,8 +133,7 @@ is in itself, a dream."
 Just, wow... This place is incredible..."
 3024003030400,美琴,そう？,Is it?
 3024003030410,にちか,…………────,...────
-3024003030420,にちか,下にいた。美琴さん,"Mikoto-san was below me.
-"
+3024003030420,にちか,下にいた。美琴さん,"Mikoto-san was below me."
 3024003030430,美琴,────どうしたの？,────What's wrong?
 3024003030440,にちか,"……あっ、すみません！
 メイク終わりました！　美琴さんどうぞ……！","...Oh um, excuse me!
@@ -158,7 +156,7 @@ And, I'm just fine! Really!"
 ……ここ、すごく最初の頃にも来たことあったので！","I was just thinking, this building doesn't feel like
 that big a deal to me anymore... I remember it seemed
 so incredible when we came here way back when!"
-3024003030520,美琴,……ビルはビルだから,"...Any building is still just a building. "
+3024003030520,美琴,……ビルはビルだから,...Any building is still just a building. 
 3024003030530,にちか,"は、はい……！
 ビルはビルですよね……！","O-Of course...!
 Buildings are all just buildings, after all...!"
@@ -171,5 +169,5 @@ Dreams are all just dreams."
 ceiling once more."
 3024003030570,にちか,"──────
 でも……",──────But...
-info,produce_events/302400303.json,
-Translator,Belvera,
+info,produce_events/302400303.json,,
+Translator,Belvera,,

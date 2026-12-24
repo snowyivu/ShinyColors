@@ -1,0 +1,34 @@
+id,name,text,trans
+1024001001510010,にちか,ふぁさっ……！,Fwish...!
+0000000000000,プロデューサー,"────うわっ……！
+なんだ、にちか……！","────Whoa...!
+What was that, Nichika...?!"
+1024001001510020,にちか,"髪、切りましたね……！
+ふぁさ……っ！！！","You got a haircut, didn’t you...?!
+Fwish...!!!"
+0000000000000,プロデューサー,こ、こらこら……っ,"H-hey, hey...!"
+select,,くすぐったいって！,That tickles!
+select,,"髪で
+遊ばない！",Don’t play with my hair!
+select,,ちょっと……！,Would you just...!
+1024001001510030,にちか,"あははははっ！
+ふぁさっ、ふぁさーーーっ！！","Ahahahaha!
+Fwish, fwiiiish!!"
+1024001001510040,にちか,あっ、逃げたら５倍にしますね！,"Ah, if you run away, you get 5 times as much!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001001510050,にちか,"えーっ
+じゃ何なら遊んでいいんですかー？","Ehh?
+Then what am I allowed to play with?"
+0000000000000,プロデューサー,"……えっ
+えーと────","...Eh?
+Umm────"
+1024001001510060,にちか,じゃ、髪にしますねー！,"Your hair it is, then!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001001510070,にちか,ちょっと、何ですかー？,Just whaaat?
+0000000000000,プロデューサー,いや、何ですかってそりゃあ────,"Well, what do you mean, “what”? Obviously────"
+1024001001510080,にちか,"ちょっとなんなのか
+言ってもらわないとわからないですねー","If you don’t tell me what comes after “just,”
+how am I supposed to know?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100151.json,,
+Translator,eDen,,

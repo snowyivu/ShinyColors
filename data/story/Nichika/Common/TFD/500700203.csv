@@ -54,7 +54,7 @@ requires, and we're up to the challenge. "
 ちゃんと体が作れてるから、広がりのある動きになる","That's it. Graceful, but full of power. Since you're
 using your body to create an image, you want to use
 movements that will open up your form."
-5007002030170,美琴,……続けてやってみていいですか？,"...Is it alright if I continue? "
+5007002030170,美琴,……続けてやってみていいですか？,...Is it alright if I continue? 
 0000000000000,舞踏講師,"もちろん。七草さんもしっかり見てて
 横移動でも上昇の力強さは表現できるから","Certainly. Nanakusa-san, watch her closely. Notice
 how even when moving to the side, she's still able
@@ -185,5 +185,5 @@ within the next week."""
 0000000000000,プロデューサー,"……
 はい……","...Yes, ma'am..."
 5007002030400,にちか,……,...
-info,produce_events/500700203.json,
-Translator,Belvera,
+info,produce_events/500700203.json,,
+Translator,Belvera,,

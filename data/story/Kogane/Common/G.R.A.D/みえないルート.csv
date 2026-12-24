@@ -20,7 +20,7 @@ Woah......!"
 1004003040070,恋鐘,"……いったたぁ……
 ばり痛か～…………","......Ouchie......
 That one hurt real bad〜............"
-1004003040080,恋鐘,──ひとりやと、この部屋も広かね～……,"──This room sure feels big with just me here. "
+1004003040080,恋鐘,──ひとりやと、この部屋も広かね～……,──This room sure feels big with just me here. 
 0000000000000,off,『審査の結果、残念ながら』,"""After careful consideration, 
 we regret to inform you......"""
 0000000000000,off,『──あなたがなりたいアイドルって、一体何？』,"""──What kind of idol do you even want to be?"""
@@ -142,7 +142,7 @@ from when you came for your first interview here. "
 0000000000000,プロデューサー,"『元気で自信満々、どこか人を
 引きつけるような魅力がある』ってメモしてあった","They said, ""Lively, brimming with confidence, 
 and has a certain charm that draws people in."" "
-0000000000000,プロデューサー,恋鐘は最初からそういうアイドルだった,"You've been that kind of idol from the start. "
+0000000000000,プロデューサー,恋鐘は最初からそういうアイドルだった,You've been that kind of idol from the start. 
 0000000000000,プロデューサー,"──だけど、今
 それだけじゃなくなろうとしてるんだな","──But you're growing beyond that now, 
 aren't you?"
@@ -184,5 +184,5 @@ One that only you can be. "
 ありがとう、プロデューサー","......Yeah. 
 Thank you, Producer. "
 1004003040420,恋鐘,うちに、まかせとってね！,Just leave it to me!
-info,produce_events/100400304.json,
-Translator,laynie,
+info,produce_events/100400304.json,,
+Translator,laynie,,

@@ -1,7 +1,7 @@
 id,name,text,trans
-4001024010010,霧子,──……っ,"──...... "
+4001024010010,霧子,──……っ,──...... 
 0000000000000,off,『アンティーカは泣いていた』,[L'Antica was crying]
-4001024010020,結華,────きついよ、これは……,"────This is too much... "
+4001024010020,結華,────きついよ、これは……,────This is too much... 
 0000000000000,off,『暗い部屋の中で』,[In a dark room]
 4001024010030,摩美々,…………────,......──
 0000000000000,off,『声を殺して』,[Holding in their voices]
@@ -12,7 +12,7 @@ id,name,text,trans
 ...this kind of thing──"
 4001024010060,恋鐘,こ、こがん……,──that could just...
 4001024010070,恋鐘,全米を泣かしよった映画──────,...move anyone to tears──────
-4001024010071,一同,ううっ…………,"Uuuu... "
+4001024010071,一同,ううっ…………,Uuuu... 
 4001024010080,結華,──いやぁ、さすがにこれは不可抗力でしょ,"──Oh boooy, this is pretty much nature running
 its course."
 4001024010090,結華,泣いた人ー？　はい,Who cried just now? I did!
@@ -151,5 +151,5 @@ worried if everyone can sleep well tonight."
 4001024010480,結華,"『最強落ちないマスカラブランド
 《グッドラフ》の提供でお届けします！』","[...brought to you by ""Goodlaugh""!
 The strongest mascara brand that won't rub off!]"
-info,game_event_communications/400102401.json,
-Translator,"Rinka, Lewdacriz",
+info,game_event_communications/400102401.json,,
+Translator,"Rinka, Lewdacriz",,

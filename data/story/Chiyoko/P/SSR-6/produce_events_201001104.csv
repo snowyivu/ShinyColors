@@ -60,7 +60,7 @@ If only, I had more strength right now...!"
 0000000000000,プロデューサー,……！,......!
 2010011040150,智代子,…………っ……,.......gh ....
 0000000000000,プロデューサー,…………うん──……,......Yeah──...
-2010011040160,智代子,…………,"...... "
+2010011040160,智代子,…………,...... 
 0000000000000,プロデューサー,"…………なぁ、智代子
 嫌じゃなかったら……見せてほしいものがあるんだ","... Hey, Chiyoko.
 There's something I want you to show me... but only 
@@ -101,5 +101,5 @@ and everyone who supported us so far!"""
 spectacular cast, and experience many things that 
 are hard to come by..."""
 2010011040300,智代子,『私は、ずっと、忘れません』,"""I'll never forget you, ever."""
-info,produce_events/201001104.json,
-Translator,Rinka,
+info,produce_events/201001104.json,,
+Translator,Rinka,,

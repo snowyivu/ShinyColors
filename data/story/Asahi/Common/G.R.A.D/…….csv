@@ -62,7 +62,7 @@ But with the preliminaries coming up, I'm a little worried."
 ハチマキなら預かってきたぞ",Ah... I actually picked up the headband for you.
 1017003030080,あさひ,"ええっ！　プロデューサーさんもお店行ったんすか！？
 弟子になるっすか！？","Really!? Did you go to the shop too, Producer-san!? Are you going to become my disciple!?"
-0000000000000,プロデューサー,いや────あさひ," No—Asahi."
+0000000000000,プロデューサー,いや────あさひ, No—Asahi.
 0000000000000,プロデューサー,その、座ってくれるか,"I mean, could you sit down?"
 0000000000000,プロデューサー,"ええと……出前の件、話を聞いてきたよ
 ひとまず、危険なことじゃなさそうでよかった","Um... I heard about the delivery situation. For now, it seems like there's nothing dangerous about it."
@@ -90,5 +90,5 @@ But with the preliminaries coming up, I'm a little worried."
 0000000000000,プロデューサー,"………………
 俺は……",...I...
 0000000000000,プロデューサー,俺が、間違ってるのか──────？,Am I wrong──────?
-info,produce_events/101700303.json,
-Translator,Dee,
+info,produce_events/101700303.json,,
+Translator,Dee,,

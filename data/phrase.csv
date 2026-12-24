@@ -335,7 +335,7 @@ fes.resumeDialog.text,進行中のフェスがあります。\nフェスを再�
 fes.terminateDialog.title,フェス終了,End Fes
 fes.terminateDialog.text,進行中のフェスを終了します。,End the Fes in progress. 
 fes.terminateDialog.textWarning,フェス参加権は返却されません,Fes Entries will not be refunded. 
-fes.fesDeck.title,フェスユニット編成,Fes Unit Organization
+fes.fesDeck.title,フェスユニット編成,Organize Fes Unit
 fes.fesDeck.invalidFesDeckNotice.title,確認,Confirm
 fes.fesDeck.invalidFesDeckNotice.message,フェスユニットに空きがあるため\n編成を終了できません,There is an empty slot in the Unit.\r\nCould not finish setup. 
 fes.fesDeckView.title,確認,Confirm
@@ -655,7 +655,7 @@ idolDetail.fromGashaNotice,最大特訓時の状態を表示しています。,D
 idolDetail.headerTitle.produce,プロデュースアイドル詳細,Produce Idol Details
 idolDetail.headerTitle.support,サポートアイドル詳細,Support Idol Details
 idolDetail.headerTitle.fes,フェスアイドル詳細,Fes Idol Details
-idolDetail.holdTapHint,※アイコンを長押しでアイドルの詳細が確認できます,※Tap and hold on an idol to check its details
+idolDetail.holdTapHint,※アイコンを長押しでアイドルの詳細が確認できます,※Tap and hold on an idol to check details
 idolDetail.skill.lockPanel,特訓%{evolutionStage}段階目,Evolve Stage %{evolutionStage}
 idolDetail.supportParameter.remainingExp,あと%{exp},%{exp} Remaining
 idolDetail.totalFan.idolName,【%{name}】累計ファン人数,【%{name}】Total Fan Count
@@ -2498,7 +2498,7 @@ daifugo.idolSelectPop.confirmationComment,一緒に遊ぶアイドル1名を選�
 daifugo.menuPopupTitle,メニュー,Menu
 daifugo.resultScore,%{score}pt,%{score}pt
 daifugo.resultCardBonus,%{total}pt(%{cardNum}x%{perValue}),%{total}pt(%{cardNum}x%{perValue})
-daifugo.resultBonusRate,x%{rate}倍(%{numberOfConsecutiveWins}勝),x%{rate}倍(%{numberOfConsecutiveWins}勝)
+daifugo.resultBonusRate,x%{rate}倍(%{numberOfConsecutiveWins}勝),x%{rate}Times(%{numberOfConsecutiveWins}Wins)
 daifugo.resumeConfirmPopup.title,再開確認,Confirm Resume
 daifugo.resumeConfirmPopup.message,保存中のゲームがあります\n再開しますか？,There is a game in progress.\nWould you like to resume it?
 daifugo.retireConfirmPopup.title,破棄確認,Confirm Retire
@@ -2784,7 +2784,7 @@ filter.texts.lessonCard.mental,メンタル,Mental
 filter.texts.lessonCard.inspiration,ひらめき,Inspiration
 filter.texts.lessonCard.goodnight,おやすみ,Rest
 filter.texts.lessonCard.work,お仕事,Work
-filter.texts.lessonCard.limit_break,限界突破,Limit Break
+filter.texts.lessonCard.limit_break,限界突破,Limit\nBreak
 filter.texts.lessonCard.wild,ベスト,Best
 bulkSelectResultPop.title,一括選択結果,Select All
 bulkSelectResultPop.selectIdolNum,選択アイドル数,Nr. of Idols Selected
@@ -2929,13 +2929,13 @@ characterQuestionAndAnswer.voteDialog.allVoteNum,%{num}票,%{num} votes
 characterQuestionAndAnswer.voteDialog.getGiftNotice,あと%{remaining}票で花束獲得(%{current}/%{max}),%{remaining} votes left until bouquet obtained (%{current}/%{max})
 characterQuestionAndAnswer.voteDialog.allGetGiftNotice,全ての花束を獲得しました,Obtained all bouquets
 characterQuestionAndAnswer.returnGiftDialog.title,報酬獲得,Earned Rewards
-characterQuestionAndAnswer.returnGiftDialog.message,%{name}\nを獲得しました,%{name}\nを獲得しました
+characterQuestionAndAnswer.returnGiftDialog.message,%{name}\nを獲得しました,Obtained\n%{name}
 common.tenThousand,万,万
 common.oneHundredMillion,億,億
 common.oneTrillion,兆,兆
 eventPoint.characterQuestionAndAnswer.50052,ローズpt,Rose pts
 gameEvent.tapCounterEvent.effectNone,効果なし,No Effect
-gameEvent.tapCounterEvent.getOfflinePointPopTitle,イベント再開,イベント再開
+gameEvent.tapCounterEvent.getOfflinePointPopTitle,イベント再開,Event Resume
 gameEvent.tapCounterEvent.nameOfPointByTap.50052,収穫力,Harvest Power
 gameEvent.adventureStoryEvent.50050.choiceConditionBalloon.conditionItem,「%{name}」所持で解放,Unlocked by owning [%{name}]
 skillBord.releasedConditionsWithMemoryAppealLevel,思い出Lv.%{requiredMemoryAppealLevel}で解放,Unlocked at Memory Lv.%{requiredMemoryAppealLevel}
@@ -3093,3 +3093,214 @@ common.urText,UR,UR
 common.ssrText,SSR,SSR
 common.srText,SR,SR
 common.rText,R,R
+filter.categories.pokerIdolSkill,スキル,Skill
+filter.categories.pokerHand,役,Hand
+filter.categories.pokerSupportIdolSkill,スキル,Skill
+filter.categories.pokerSkillChargeTrigger,チャージ対象,Charge Trigger
+filter.categories.pokerFesDeckTier,ステージアイドルランク,Stage Idol Rank
+filter.categories.pokerIdolParameterTier,ステータスランク,Status Rank
+filter.categories.pokerFesDeckSkill,スキル効果,Skill Effect
+filter.categories.pokerFesDeckSkillTargetHand,スキル対象,Skill Target
+filter.categories.pokerFesDeckMark,ステージアイドルマーク,Stage Idol Mark
+filter.cautions.pokerFesDeckMark,ステージアイドル詳細から好きなアイドルマークを設定できます,ステージアイドル詳細から好きなアイドルマークを設定できます
+filter.texts.pokerTierRangeSeparator,〜,〜
+pokerHome.header,283ステージ,283 Stage
+pokerHome.staminaGauge,%{current} / %{max},%{current} / %{max}
+pokerHome.pokerHandsListDialog.title,役一覧,List of Hands
+pokerHome.pokerResumeDialog.title,プロデュース再開,Resume Produce
+pokerHome.pokerResumeDialog.progress,シーズン%{season} / 残り%{week}週,Season %{season} / %{week} weeks left
+pokerHome.pokerRetireDialog.comment1,プロデュース中のデータは失われます\n消費したスタミナは返却されません\nステージアイドルは誕生しません\nプロデュースによる報酬の獲得はありません,プロデュース中のデータは失われます\n消費したスタミナは返却されません\nステージアイドルは誕生しません\nプロデュースによる報酬の獲得はありません
+pokerHome.pokerRetireDialog.comment2,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします
+pokerFesDeckList.title,ステージアイドル一覧,ステージアイドル一覧
+pokerFesDeckList.groupSettingPopTitle,グループ設定,グループ設定
+pokerFesDeckList.achievementPop.title,実績一覧,実績一覧
+pokerFesDeckList.achievementPop.noAchievement,実績を獲得していません,実績を獲得していません
+pokerFesDeckList.bulkSelectResultPop.title,一括選択結果,一括選択結果
+pokerFesDeckList.bulkSelectResultPop.selectIdolNum,選択アイドル数,選択アイドル数
+pokerFesDeckList.bulkSelectResultPop.selectExist,条件に合致する\nステージアイドルを選択しました,条件に合致する\nステージアイドルを選択しました
+pokerFesDeckList.bulkSelectResultPop.selectNotExist,選択条件に合致する\nステージアイドルがいませんでした,選択条件に合致する\nステージアイドルがいませんでした
+pokerJokerList.title,心得一覧,心得一覧
+pokerAchievementList.title,獲得実績一覧,獲得実績一覧
+pokerAchievementList.emptyNotice,獲得した実績はありません,獲得した実績はありません
+pokerAchievementList.rarityAcquisitionStatus,%{possessionCountByRarity}/%{totalCountByRarity},%{possessionCountByRarity}/%{totalCountByRarity}
+pokerAchievementList.secretText,?????,?????
+pokerDeckDetail.fesDeckTitle,ステージアイドル詳細,Stage Idol Details
+pokerDeckDetail.playDeckTitle,ユニット詳細,Unit Details
+pokerDeckDetail.produceResultTitle,ステージアイドル誕生,Create Stage Idol
+pokerDeckDetail.canNotTradeDialog.title,確認,Confirm
+pokerDeckDetail.canNotTradeDialog.lockedDeck,保護中のため移籍できません,保護中のため移籍できません
+pokerDeckDetail.canNotTradeDialog.defaultDeck,このステージアイドルは移籍できません,このステージアイドルは移籍できません
+pokerDeckDetail.tradeConfirmDialog.title,移籍確認,Confirm Trade
+pokerDeckDetail.tradeConfirmDialog.comment.default,このステージアイドルとはお別れすることになります\n移籍を確定してよろしいですか？,このステージアイドルとはお別れすることになります\n移籍を確定してよろしいですか？
+pokerDeckDetail.tradeConfirmDialog.multiTradeDescription,以下のステージアイドルの移籍を確定してよろしいですか？,以下のステージアイドルの移籍を確定してよろしいですか？
+pokerDeckDetail.tradeConfirmDialog.fesDeckRankS1Notice,S1ランク以上のステージアイドルが含まれています,S1ランク以上のステージアイドルが含まれています
+pokerDeckDetail.tradeConfirmDialog.overSRNotice,レアリティの高いステージアイドルが選択されています,レアリティの高いステージアイドルが選択されています
+pokerDeckDetail.tradeConfirmDialog.tradeConfirmNotice,この動作は取り消すことができません,この動作は取り消すことができません
+pokerDeckDetail.tradeResultDialog.title,移籍結果,移籍結果
+pokerDeckDetail.tradeResultDialog.comment1,ステージアイドル,Stage Idol
+pokerDeckDetail.tradeResultDialog.idolName,%{idolName},%{idolName}
+pokerDeckDetail.tradeResultDialog.comment2,の移籍により,の移籍により
+pokerDeckDetail.tradeResultDialog.money,%{money}マニー,%{money} Money
+pokerDeckDetail.tradeResultDialog.comment3,を獲得しました,を獲得しました
+pokerDeckDetail.tradeResultDialog.comment4,ステージアイドルの移籍により,ステージアイドルの移籍により
+pokerDeckDetail.fesDeckMarkSelectDialog.title,ステージアイドルマーク,Stage Idol Mark
+pokerProduce.top.title,ゲームトップ,Game TOP
+pokerProduce.deck.areaSelectTitle,ステージ選択,Select Stage
+pokerProduce.deck.areaCloseAt,%{closeAt} まで,Until %{closeAt}
+pokerProduce.deck.deckEditTitle,ユニット編成,Organize Unit
+pokerProduce.deck.edit.bonusRate,%{value}%,%{value}%
+pokerProduce.deck.startProducePop.title,使用確認,使用確認
+pokerProduce.deck.memberShortageNotice,アイドルが選択されていないので\nスタートできません,アイドルが選択されていないので\nスタートできません
+pokerProduce.deck.skillNotice,スキルは最大レベルの状態を表示しています,スキルは最大レベルの状態を表示しています
+pokerProduce.selectBossBlindDialog.title,ステージ内容選択,ステージ内容選択
+pokerProduce.selectBossBlindDialog.randomDescription,ステージ開始時に公開されます,ステージ開始時に公開されます
+pokerProduce.costumeChangeDialog.title,衣装変更,Change Outfit
+pokerProduce.idolDeckPossessionLimitDialog.title,ステージアイドル数上限,ステージアイドル数上限
+pokerProduce.idolDeckPossessionLimitDialog.text,ステージアイドル数が上限に達しています\nプロデュースを開始するには\nステージアイドルを移籍してください,ステージアイドル数が上限に達しています\nプロデュースを開始するには\nステージアイドルを移籍してください
+pokerProduce.option.title,オプション,Option
+pokerProduce.option.commuSkip,コミュのスキップ,Skip Commu
+pokerProduce.option.actionConfirmationPop,予定を選択する時に確認画面を表示,予定を選択する時に確認画面を表示
+pokerProduce.blindInfo.scoreFormat,%{value}pt,%{value}pt
+pokerProduce.blindInfo.lowerScore,目標スコア/下限,目標スコア/下限
+pokerProduce.blindInfo.upperScore,目標スコア/上限,目標スコア/上限
+pokerProduce.freeTimeAction.addCardDescription,フォトライブラリーに1~2枚新しいフォトカードを追加することができます,フォトライブラリーに1~2枚新しいフォトカードを追加することができます
+pokerProduce.freeTimeAction.removeCardDescription,フォトライブラリーから1~2枚フォトカードを削除することができます,フォトライブラリーから1~2枚フォトカードを削除することができます
+pokerProduce.freeTimeAction.businessDescription,メンタルを消費し、経験を獲得することができます,メンタルを消費し、経験を獲得することができます
+pokerProduce.freeTimeAction.restDescription,メンタルを回復することができます,メンタルを回復することができます
+pokerProduce.freeTimeAction.nonTargetDescription,予定を選択します,予定を選択します
+pokerProduce.selectBusiness.notice,アイドルが向かう営業を決めましょう！,アイドルが向かう営業を決めましょう！
+pokerProduce.selectBusiness.shortageMessage,メンタル不足,Not Enough Mental
+pokerProduce.startSeason.seasonName,シ ー ズ ン %{seasonNum},Season %{seasonNum}
+pokerProduce.shop.purchase,習得,Acquire
+pokerProduce.shop.purchasedText,心得を習得しました,Acquired
+pokerProduce.shop.sale,忘れる,Forget
+pokerProduce.shop.soldText,心得を忘れました,Forgotten
+pokerProduce.shopClosingConfirmationDialog.title,自主練,Free Training
+pokerProduce.shopClosingConfirmationDialog.description,自主練を終了してよろしいですか？,Finish Free Training?
+pokerProduce.backToHomeAndGiveUpPop.title,トップに戻る・諦める,Return to Top・Give Up
+pokerProduce.backToHomeAndGiveUpPop.description,現在の内容を保存してトップに戻るか\n諦めて現在の内容で\nステージアイドルを誕生させることができます,現在の内容を保存してトップに戻るか\n諦めて現在の内容で\nステージアイドルを誕生させることができます
+pokerProduce.addPlayingCardsConfirmDialog.title,フォトカード追加確認,Added Photo Cards
+pokerProduce.addPlayingCardsConfirmDialog.description,フォトライブラリーにフォトカードを追加できます\nフォトカードを追加しますか？,フォトライブラリーにフォトカードを追加できます\nフォトカードを追加しますか？
+pokerProduce.addPlayingCardsConfirmDialog.notice,フォトカード追加を実行すると、他の予定は実行できません,フォトカード追加を実行すると、他の予定は実行できません
+pokerProduce.addPlayingCardsLayer.description,フォトライブラリーに加えるフォトカードを\n%{maxSelectableCount}枚まで選択してください,フォトライブラリーに加えるフォトカードを\n%{maxSelectableCount}枚まで選択してください
+pokerProduce.removePlayingCardsConfirmDialog.title,フォトカード削除確認,Removed Photo Cards
+pokerProduce.removePlayingCardsConfirmDialog.description,フォトライブラリーからフォトカードを削除できます\nフォトカードを削除しますか？,フォトライブラリーからフォトカードを削除できます\nフォトカードを削除しますか？
+pokerProduce.removePlayingCardsConfirmDialog.notice,フォトカード削除を実行すると、他の予定は実行できません,フォトカード削除を実行すると、他の予定は実行できません
+pokerProduce.removePlayingCardsLayer.description,フォトライブラリーから削除するフォトカードを\n%{maxSelectableCount}枚まで選択してください,フォトライブラリーから削除するフォトカードを\n%{maxSelectableCount}枚まで選択してください
+pokerProduce.playingCardsDialog.remainingCount,残り手札 %{remainingCount}枚,残り手札 %{remainingCount}枚
+pokerProduce.playingCardsDialog.unit,%{count}枚,%{count} cards
+pokerProduce.turnProgressDialog.title,進行ターン,進行ターン
+pokerProduce.turnProgressDialog.turn,%{turn}ターン目,Turn %{turn}
+pokerFes.top.title,エンドコンテンツトップ,End Content
+pokerCommon.defaultPositionName.suit1,ステラ,Stella
+pokerCommon.defaultPositionName.suit2,ルーナ,Luna
+pokerCommon.defaultPositionName.suit3,ソール,Sol
+pokerCommon.defaultPositionName.suit4,ノヴァ,Nova
+pokerCommon.defaultPositionNameMultiline.suit1,ポジション：\nステラ,Position:\nStella
+pokerCommon.defaultPositionNameMultiline.suit2,ポジション：\nルーナ,Position:\nLuna
+pokerCommon.defaultPositionNameMultiline.suit3,ポジション：\nソール,Position:\nSol
+pokerCommon.defaultPositionNameMultiline.suit4,ポジション：\nノヴァ,Position:\nNova
+pokerCommon.pokerProduceIdol.skillLevelMaxOnGauge,MAX,MAX
+pokerCommon.idolDetailDialog.title,プロデュースアイドル詳細,Produce Idol Details
+pokerCommon.idolDetailDialog.skillLv,Lv.%{currentSkillStage},Lv.%{currentSkillStage}
+pokerCommon.idolSkillListDialog.title,リーダーステージスキル,Leader Stage Skill
+pokerCommon.idolSkillListDialog.skillLv,Lv.%{skillStage},Lv.%{skillStage}
+pokerCommon.idolSkillListDialog.currentSkillLv,現在Lv.%{skillStage},Current Lv.%{skillStage}
+pokerCommon.supportIdolDetailDialog.title,サポートアイドル詳細,Support Idol Details
+pokerCommon.supportIdolDetailDialog.empty,アイドルが設定されていません,アイドルが設定されていません
+pokerCommon.supportIdolDetailDialog.blind.skillActivatable,このアイドルのアクティブステージスキルを発動しますか？,このアイドルのアクティブステージスキルを発動しますか？
+pokerCommon.supportIdolDetailDialog.blind.skillNotCharged,スキルゲージ最大でスキルが発動できます,スキルゲージ最大でスキルが発動できます
+pokerCommon.supportIdolDetailDialog.blind.skillBlockedByStageEffect,ステージ効果の影響で発動できません,ステージ効果の影響で発動できません
+pokerCommon.supportIdolDetailDialog.blind.skillNoDiscardCard,使用済みのフォトカードがありません,使用済みのフォトカードがありません
+pokerCommon.supportIdolDetailDialog.blind.skillNoDeckCard,フォトライブラリーがありません,フォトライブラリーがありません
+pokerCommon.supportIdolDetailDialog.blind.skillNextPlayAlreadyActivated,スキルはすでに発動しています,スキルはすでに発動しています
+pokerCommon.ownedJokersDialog.title,所持心得,所持心得
+pokerCommon.ownedJokersDialog.notice,アイコンをタップして詳細確認,アイコンをタップして詳細確認
+pokerCommon.ownedJokersDialog.empty,心得を所持していません,心得を所持していません
+pokerCommon.jokerDetailDialog.title,心得詳細,心得詳細
+pokerCommon.playingCardDetail.chip,テクニック,Technique
+pokerBlind.blindInfo.normal,レッスン,Lesson
+pokerBlind.blindInfo.boss,ステージ,Stage
+pokerBlind.pointInformation.achievedPoint.caption,累計,Total
+pokerBlind.pointInformation.achievedPoint.unit,pt,pt
+pokerBlind.pointInformation.unknownPokerHandName,？？？,？？？
+pokerBlind.turnStart.currentTurn,%{turn}ターン目,Turn %{turn}
+pokerBlind.turnStart.remainingTurnHeader,残り,Left
+pokerBlind.turnStart.remainingTurn,%{turn}ターン,%{turn} turns left
+pokerBlind.jokerList.reorderNotice,スライドで順番を変更,Slide to change order
+pokerBlind.selectPlayingCards.pileOfCardsDescription,フォトライブラリーからフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください,フォトライブラリーからフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください
+pokerBlind.selectPlayingCards.discardCardsDescription,使用済みのフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください,使用済みのフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください
+pokerBlind.selectPlayingCards.upTo,まで,Up to
+pokerBlind.result.title,結果,Results
+pokerBlind.result.idolStatusLimit,/%{limit},/%{limit}
+pokerBlind.result.skillLevel,Lv.%{level}/%{limitLevel},Lv.%{level}/%{limitLevel}
+pokerBlind.stageEffect.retrigger,再発動,Re-Trigger
+pokerBlind.stageEffect.disableReorderMessage,順番は入れ替えられません！,順番は入れ替えられません！
+pokerBlind.stageEffect.repeatHandNoScoreMessage,このステージでは一度出した役は得点になりません,このステージでは一度出した役は得点になりません
+pokerBlind.stageEffect.singleHandNoScoreMessage,このステージでは[%{handName}]しか得点されません,このステージでは[%{handName}]しか得点されません
+pokerBlind.stageEffect.scoreRequiresPlayedCardsMessage,このステージではフォトカードを%{num}枚\n確定しないと得点されません,このステージではフォトカードを%{num}枚\n確定しないと得点されません
+pokerBlind.pokerHandPlayHistoryDialog.title,ポイント詳細,Point Details
+pokerBlind.pokerHandPlayHistoryDialog.targetPoint,成功目標,成功目標
+pokerBlind.pokerHandPlayHistoryDialog.bonusTargetPoint,大成功目標,大成功目標
+pokerBlind.pokerHandPlayHistoryDialog.turn.title,ターン数,Nr. of Turns
+pokerBlind.pokerHandPlayHistoryDialog.turn.value,%{turn}ターン目,Turn %{turn}
+pokerBlind.pokerHandPlayHistoryDialog.pokerHand.title,役,Hand
+pokerBlind.pokerHandPlayHistoryDialog.pokerHand.value,%{handName},%{handName}
+pokerBlind.pokerHandPlayHistoryDialog.pokerHand.playing,プレイ中,Playing
+pokerBlind.pokerHandPlayHistoryDialog.pokerHand.notPlayed,未プレイ,Not Played
+pokerBlind.pokerHandPlayHistoryDialog.scoredPoint.title,獲得pt,獲得pt
+pokerBlind.pokerHandPlayHistoryDialog.scoredPoint.value,%{scoredPoint},%{scoredPoint}
+pokerBlind.pokerHandPlayHistoryDialog.totalPoint.title,累計pt,Cumulative pts
+pokerBlind.pokerHandPlayHistoryDialog.totalPoint.value,%{totalPoint},%{totalPoint}
+pokerBlindBackgroundSettingDialog.title,背景カスタム,Custom Background
+pokerBlindBackgroundSettingDialog.acquisitionDate,獲得日 %{date},Acquired %{date}
+selectPokerCardDesignDialog.title,デザイン変更,Change Design
+pokerCardDesignSettingDialog.title,デザイン変更（裏面）,Change Design (Back)
+pokerCardFrontSettingDialog.title,デザイン変更（表面）,Change Design (Front)
+scriptViewer.title,台本,Script
+topicPath.pokerProduce.areaSelect,ステージ選択,Stage Select
+topicPath.pokerProduce.deckEdit,ユニット編成,Organize Unit
+produce.lockNotice.title,警告,Warning
+produce.lockNotice.start,プロデュース時に不正な挙動を検知したため\nプロデュースをロックしました\nロックは%{minutes}分行われます,プロデュース時に不正な挙動を検知したため\nプロデュースをロックしました\nロックは%{minutes}分行われます
+produce.lockNotice.inProgress,プロデュース時に不正な挙動を検知したため\n現在プロデュースをロックしています\nロック時間は残り%{minutes}分です,プロデュース時に不正な挙動を検知したため\n現在プロデュースをロックしています\nロック時間は残り%{minutes}分です
+idolRoad.needsPokerProduceEnd.title,アイドルロード進行不可,Progress Idol Road Hindered
+idolRoad.needsPokerProduceEnd.message1,%{idolName}は\n現在283ステージをプロデュース中のため\nアイドルロードを進行する事ができません,%{idolName}は\n現在283ステージをプロデュース中のため\nアイドルロードを進行する事ができません
+idolRoad.needsPokerProduceEnd.message2,283ステージのプロデュースを完了するか\n283ステージのプロデュースを終了してください,283ステージのプロデュースを完了するか\n283ステージのプロデュースを終了してください
+idolDetail.tradeResultDialog.comment5,ステージアイドルの移籍により,ステージアイドルの移籍により
+idolDetail.pokerBonusRateDialog.title,283ステージ補正値,283ステージ補正値
+idolDetail.pokerBonusRateDialog.pokerBonusRateLevelRange,Lv.%{levelMin}~%{levelMax},Lv.%{levelMin}~%{levelMax}
+idolDetail.pokerBonusRateValue,%{value}%,%{value}%
+idolDetail.pokerStageSkillName,Lv.%{level} %{skillName},Lv.%{level} %{skillName}
+idolDetail.pokerSkillReleaseConditionEvolution,特訓%{stage}回目で解放,特訓%{stage}回目で解放
+commonMenu.produceRetire.trueEndTeachingComment2,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします
+gameEvent.tapCounterEvent.point,%{point}pt,%{point}pt
+gameEvent.tapCounterEvent.nameOfPointByTap.50065,収穫力,収穫力
+gameEvent.adventureStoryEvent.50050.endingStoryListDialog.lockedTitle,？？？？？,？？？？？
+gameEvent.adventureStoryEvent.50050.obtainItemDialog.itemNameFmt,「%{itemName}」,(%{itemName})
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.conditionItem,「%{name}」所持,「%{name}」所持
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterLikeability,%{name}の好感度が「%{value}」以上,%{name}の好感度が「%{value}」以上
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterCountByLikeability,%{num}人以上の好感度が「%{value}」以上,%{num}人以上の好感度が「%{value}」以上
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterCountByLikeability2,各女の子のルートを%{num}人以上選択,各女の子のルートを%{num}人以上選択
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.conditionSuffix,で解放,で解放
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.choiceConditionTypes.and,&,&
+gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.choiceConditionTypes.or,、もしくは、\n,、もしくは、\n
+gameEvent.adventureStoryEvent.50064.endingStoryListDialog.titleLabel,エンディング%{endingNumber},Ending %{endingNumber}
+gameEvent.adventureStoryEvent.50064.endingStoryListDialog.lockedTitle,？？？？？,？？？？？
+gameEvent.adventureStoryEvent.50064.obtainItemDialog.itemNameFmt,「%{itemName}」,(%{itemName})
+gameEvent.adventureStoryEvent.speechSilentLetters,\n「」『』（）…、。 ！？―,\n「」『』（）…、。 ！？―
+idolList.emptyMessages.pokerFesDeckList,所持しているステージアイドルがいません,所持しているステージアイドルがいません
+idolList.sale.selectedPokerFesDeckCount,選択ステージアイドル数,選択ステージアイドル数
+idolList.sale.selectedPokerFesDeckTitle,移籍するステージアイドル,移籍するステージアイドル
+gasha.gashaGiftShopListDialog.title,対象アイテム一覧,対象アイテム一覧
+gasha.gashaGiftShopListDialog.expiredAt,%{date} まで,Until %{date}
+gasha.gashaGiftShopListDialog.possessionUncountable,-,-
+gasha.gashaGiftRewardListDialog.title,おまけ詳細,Extras Details
+gasha.gashaGiftRewardListDialog.fmtItemName,%{name} x%{num},%{name} x%{num}
+gasha.gashaGiftRewardListDialog.fmtDrawPercentage,%{num}%,%{num}%
+gasha.receiveGashaGiftRewardDialog.title,おまけ獲得確認,Confirm Extras Acquired
+gasha.receiveGashaGiftRewardDialog.fmtItemName,%{name} x%{num},%{name} x%{num}
+gasha.receiveGashaGiftRewardDialog.descConvertedItem,重複したアイテムが変換されました,重複したアイテムが変換されました
+gasha.receiveGashaGiftRewardDialog.noticeConvertion,すでに所持しているアイテムが重複した場合\n交換チケットに変換されます,すでに所持しているアイテムが重複した場合\n交換チケットに変換されます
+header.callFromIdol,アイドルからの電話,Call from Idol
+idolDetail.tradeResultDialog.comment5,ステージアイドルの移籍により,ステージアイドルの移籍により
+profile.options.showUserPokerProduceAchievement,283ステージ実績,283ステージ実績

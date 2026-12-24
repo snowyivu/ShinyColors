@@ -17,7 +17,7 @@ pick her up today."
 家じゃない、事務所にもレッスン場にも河原にもいない──","Actually, if she took a taxi... She wouldn't be going
 home. And she's not at the office, or the lesson
 room, or the riverbed either."
-5007002050040,美琴,──────上へ……上へ…………,"────Upwards... upwards... "
+5007002050040,美琴,──────上へ……上へ…………,────Upwards... upwards... 
 5007002050050,ルカ,"────んでだよ……！　ハァ……！？
 なんでそうなるんだよ……！　勝手に決めんな…………！","────The hell...! Haaah...!?
 Why the hell is this happening...!
@@ -94,7 +94,7 @@ able to do it..."
 5007002050300,にちか,"……このまま…………
 このままやって…………失敗して…………","...At the rate things are going... I'd be so completely
 unprepared... and if we were to fail because of that..."
-0000000000000,にちか,…………すごい,"...She's incredible. "
+0000000000000,にちか,…………すごい,...She's incredible. 
 0000000000000,お笑い,共演者だからね？,"We're co-stars, yeah?"
 5007002050320,にちか,"…………美琴さんのダンス、わ……私が…………
 ……ダメにする……………って、いうのは………………","...I'll just end up... ruining your dancing... with all my
@@ -209,7 +209,7 @@ both of you have improved your skills, too. "
 ……本当にまたこういう機会が巡ってくるとは限らないよ","However, FanFest is a one-time event.
 ...There's no guarantee that there will ever be
 another opportunity like this."
-5007002050510,美琴,……何を大事に,"...What I want to prioritize. "
+5007002050510,美琴,……何を大事に,...What I want to prioritize. 
 0000000000000,プロデューサー,"そうだ。あくまでふたりに理想があるならやめるのもいい
 ……でも何を一番大事にしたいのか、よく考えてほしい","That's right. If you have any doubts, feel free to pull
 things back... But I really do want you both to decide
@@ -223,5 +223,5 @@ grateful..."
 0000000000000,プロデューサー,今っていう時間にも,Even for this time you have right now.
 5007002050520,ルカ,あぁ…………………………！,Aaaaa....!
 5007002050530,ルカ,──────────やりたかった,"─────I'd wanted to do it, so badly."
-info,produce_events/500700205.json,
-Translator,Belvera,
+info,produce_events/500700205.json,,
+Translator,Belvera,,

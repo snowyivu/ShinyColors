@@ -41,7 +41,7 @@ Go and see her!"
 6901001090070,はづき,"彼女のこと、いっぱい
 褒めてあげてくださいねー！","Make sure to shower her with lots and
 lots of praise!"
-0000000000000,プロデューサー,はい！　もちろんです！,"Yes! Absolutely! "
+0000000000000,プロデューサー,はい！　もちろんです！,Yes! Absolutely! 
 0000000000000,プロデューサー,"結華、そこにいたのか
 …………何やってるんだ？","There you are, Yuika.
 ...What are you doing?"
@@ -104,7 +104,7 @@ found my place as an idol."
 6007001090180,結華,"だから、誰からも憧れられるような……
 そんなアイドルになりたいって思うんだ","So, I want to become an idol that's able to inspire
 someone... The same way they inspired me."
-0000000000000,プロデューサー,そっか……良い目標だな,"I see... I think that's a great goal to have. "
+0000000000000,プロデューサー,そっか……良い目標だな,I see... I think that's a great goal to have. 
 6007001090190,結華,……って、うわ。語っちゃったよ、恥ずかしー……！,"Uh, augh! Didn't mean to say all that.
 Well, this is awkward!"
 6007001090200,結華,"えーっと……Ｐたん、今のは忘れて！
@@ -130,5 +130,5 @@ producing me!"
 6007001090240,結華,"うん。三峰が理想のアイドルになれるまで……
 今後ともよろしくねっ、プロデューサー！","Until Mitsumine can become the idol of her dreams...
 Let's do our best together, Producer!"
-info,produce_events/600700109.json,
-Translator,Belvera,
+info,produce_events/600700109.json,,
+Translator,Belvera,,

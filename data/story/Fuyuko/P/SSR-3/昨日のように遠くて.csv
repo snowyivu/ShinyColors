@@ -9,7 +9,7 @@ Heeheehee, what do you want to eat?"
 0000000000000,先生,"偉いなぁ、
 これからもこの調子でね","That's very good,
 please keep it up from now on."
-2018007020010,冬優子,──そっかぁ,"──I get it... "
+2018007020010,冬優子,──そっかぁ,──I get it... 
 2018007020020,冬優子,ふゆがいい子だと,If Fuyu is a good girl...
 2018007020030,冬優子,……みんな喜んでくれるんだ,... it'll make everyone happy.
 0000000000000,プロデューサー,"うん？
@@ -67,7 +67,7 @@ so that other people will think well of us... "
 2018007020140,冬優子,──……,──......
 0000000000000,プロデューサー,だから、そういう言い方は──,"So, please don't put it that way──"
 select,,やめよう,Let's drop it.
-select,,その……,"Umm... "
+select,,その……,Umm... 
 select,,……すまん,... Sorry.
 2018007020150,冬優子,……そうね,... I guess so.
 2018007020160,冬優子,"悪かったわ
@@ -79,7 +79,7 @@ more than you had to."
 2018007020180,冬優子,"……『普通のことだ』、なんて
 初めて言われた","... That's the first time I've been told
 something like, ""That's completely normal""."
-0000000000000,プロデューサー,え……,"Huh... "
+0000000000000,プロデューサー,え……,Huh... 
 2018007020190,冬優子,"まぁそもそも、こういうこと話してるのって
 あんたが初めてだから、当たり前なんだけど","Anyways, you're the first person I've ever
 talked about this stuff with in the first place,
@@ -121,7 +121,7 @@ I thought, maybe I was forcing my own opinion on you."
 0000000000000,プロデューサー,"……でも
 聞いてほしいことなんだ、冬優子","... But, it's something
 I want you to hear, Fuyuko."
-2018007020330,冬優子,…………,"...... "
+2018007020330,冬優子,…………,...... 
 0000000000000,プロデューサー,冬優子が、選んだ道だと思うから,I think this is the path that you chose.
 0000000000000,プロデューサー,……それを悪いことのように言わないでほしい,"... So I don't want you to talk of it like it was a bad
 thing."
@@ -137,5 +137,5 @@ I'd definitely get mad, but... "
 what you're saying before considering what you
 mean."
 0000000000000,プロデューサー,ああ──すまん,Yeah── Sorry.
-info,produce_events/201800702.json,
-Translator,Rinka,
+info,produce_events/201800702.json,,
+Translator,Rinka,,

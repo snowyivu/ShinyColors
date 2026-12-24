@@ -1,0 +1,54 @@
+id,name,text,trans
+1024001000610010,にちか,"えーと、納品数が10。認印こちらでかまいませんかー？
+──はーい、ありがとうございましたー！","Let's see, ten items. Can I stamp hereー?
+──Okaaay, thank you very muchー!"
+0000000000000,プロデューサー,"ありがとな、さすがの接客だ
+手が放せなくて……助かったよ","Thanks. Great customer service, as always.
+Had my hands full... You really helped me out."
+1024001000610020,にちか,"えっへへー
+そのへんはめちゃくちゃプライドあるのでー！","Eheheー
+I take a lot of pride in that stuffー!"
+1024001000610030,にちか,"てか、伝説になりますかねーーー？
+七草にちか、レコード店員時代……！","So, think this'll become a legendーーー?
+Nichika Nanakusa, the record store days...!"
+select,,"にちかの
+頑張り次第だな","Depends on how hard
+you work, Nichika."
+select,,"もちろん
+伝説のフロアになる","Of course.
+This floor'll be legendary."
+select,,"うん
+なったらいいよな","Yeah.
+That'd be nice."
+1024001000610040,にちか,"あははっ！　そうなったら、
+私のレコメンコーナー作ってもらおー！","Ahaha! If that happens, I'll get them
+to make a section for my recommendationsー!"
+1024001000610050,にちか,"毎回、１階フロア分だけでも
+5000枚はオーダーしてもらわないとなー！","They'll have to order at least 5,000 copies each time,
+just for the first floorー!"
+0000000000000,プロデューサー,"ははっ
+マネージャーさんによろしく言っておかなきゃなぁ","Haha.
+I'll have to put in a word with the manager."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Nice, that went really well.)"
+1024001000610060,にちか,"……！　や、やばーい……
+あっ、じつは棚の裏にサインの落書きあるんですけど……","...! O-Oh nooo...
+Uh, I actually scribbled my autograph behind a shelf..."
+0000000000000,プロデューサー,"ははっ、それはフロアマネージャーさんに
+密告しないといけない","Haha, I'll have to report that
+to the floor manager."
+1024001000610070,にちか,"え、えーっ！　みんなで書いたやつなんで……！
+ていうか、それ密告になってないですから！","H-Huh?! We all wrote on it...!
+Besides, that's not even a secret tip-off!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Well, I guess that went okay.)"
+1024001000610080,にちか,"……わー、なんか
+ならないって思ってそうー……","...Wowー, you sound like
+you don't think it willー..."
+0000000000000,プロデューサー,"えっ……
+いや、なったらいいなってほんとに────！","Huh...?
+No, I really do hope it happens────!"
+1024001000610090,にちか,"ふぇぇ……
+いいですいいですー。なんとなくわかりましたぁー……","Aww...
+It's fine, it's fineー. I think I get it nowー..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... I should've said something else instead...)
+info,produce_communications/102400100061.json,,
+Translator,eDen,,

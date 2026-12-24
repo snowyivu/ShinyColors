@@ -6,7 +6,7 @@ id,name,text,trans
 4001024030030,摩美々,"一本勝負
 最下位の者はドリンクバー３人分をごちそうすることー","A single match. The one in last place
 will pay the bill for our three drinks at the bar."
-4001024030040,咲耶,……,"...... "
+4001024030040,咲耶,……,...... 
 4001024030050,摩美々,せーの────,"Ready, set────"
 4001024030060,摩美々,"──えー、咲耶
 ぶっちぎりで最下位じゃんー","Ehh, Sakuya...
@@ -53,7 +53,7 @@ It's cute... and it's full of pens...!"
 このアイスクリームは一体──","Yeah. What a colorful world...
 There's even an ice cream here."
 4001024030210,摩美々,それもペンー,That's also a pen.
-4001024030220,霧子,……いい匂いがする……,"...It smells nice... "
+4001024030220,霧子,……いい匂いがする……,...It smells nice... 
 4001024030230,咲耶,"あぁ、確かに
 これは香り付きのインクかな……ちょっといいかい？","Ah, that's true.
 Could this be scented ink...? Do you mind?"
@@ -74,7 +74,7 @@ Yeah────"
 4001024030290,霧子,"放課後に遊ぶの……
 久しぶりだから……","It's been so long... 
 Since I've hung out after school... "
-4001024030300,霧子,もうちょっと……,"I want to stay a little longer... "
+4001024030300,霧子,もうちょっと……,I want to stay a little longer... 
 4001024030310,咲耶,"もちろんさ
 この流れなら、トロピカルなフレーバーティーを供したいね","Of course. With what was said earlier, I ought
 to bring in some tropical fruit tea."
@@ -102,7 +102,7 @@ Kogane-chan's... delicious food... "
 4001024030400,摩美々,"────っ
 あ……えっと……","────
 Ah... Umm... "
-4001024030410,摩美々,うん……,"Yeah... "
+4001024030410,摩美々,うん……,Yeah... 
 4001024030420,咲耶,"さぁ、お待たせ
 ──これを飲んだら、そろそろいい時間だ","I've kept you waiting long enough.
 ──We'll be leaving after drinking this."
@@ -155,7 +155,7 @@ If we don't rack up... more tear points... "
 きっとなんだって投入されるさ","If we don't cry, then they'll definitely bring in more
 tricks up their sleeve like wasabi or onions or
 another movie."
-4001024030610,霧子,……っ,"...... "
+4001024030610,霧子,……っ,...... 
 4001024030620,摩美々,まぁ、ワサビで咲耶が泣いてたら笑うケドー,"Well, I'd be laughing if Sakuya cries from the
 wasabi."
 4001024030630,咲耶,"フッ、摩美々がタマネギに涙するなら
@@ -182,7 +182,7 @@ up too many points────"
 あからさまな打ち切りを避けられるかもしれない","And if we can continue to reel in high numbers,
 we might be able to avoid direct cancellation."
 4001024030700,咲耶,……なんとか、その方法を見つけたくてね,...I want to find some way we can do that.
-4001024030710,霧子,…………,"...... "
+4001024030710,霧子,…………,...... 
 4001024030720,摩美々,恋鐘たちって、このこと知ってるのー,Does Kogane and Mitsumine know about this?
 4001024030730,咲耶,"いや……私も聞いたばかりなんだ
 本当のことかどうかもはっきりとはしない","No... I've only heard about the rumors.
@@ -191,7 +191,7 @@ I don't even know if they're true or not."
 負担をかけるのも気が引けて……","And I'd like to avoid adding to their burdens while
 all the preparations for their drama and stage
 performance is on the rise."
-4001024030750,霧子,……,"...... "
+4001024030750,霧子,……,...... 
 4001024030760,恋鐘,頭よくなるお弁当～,A bento that makes you smart～
 4001024030770,霧子,"……
 きっと……恋鐘ちゃんたちも……","...
@@ -199,15 +199,15 @@ I'm sure... Kogane-chan and Yuika-chan are..."
 4001024030780,霧子,"わたしたちのこと……
 気にしてる……","...thinking about...
 us too... "
-4001024030790,摩美々,……,"...... "
+4001024030790,摩美々,……,...... 
 4001024030800,摩美々,"……はぁ
 なんでうちってこんなに全員お節介なのー……","Haaa...
 Why is everyone in our group such a busybody...?"
-4001024030810,咲耶,……,"...... "
+4001024030810,咲耶,……,...... 
 4001024030820,摩美々,"……じゃー、調べるー？
 数字とってる番組のことー","...Welp, should we go look it up...?
 ...the kind of shows that get high ratings?"
-4001024030830,咲耶,──摩美々……,"──Mamimi... "
+4001024030830,咲耶,──摩美々……,──Mamimi... 
 4001024030840,霧子,"やる……
 やりたい……摩美々ちゃん……！","Let's do it... 
 I want to do it... Mamimi-chan...!"
@@ -242,5 +242,5 @@ dessert to sweeten the deal."
 4001024030950,摩美々,"『最強落ちないマスカラブランド
 《グッドラフ》の提供でお届けします！』","[...brought to you by ""Goodlaugh""...
 The strongest mascara brand that won't rub off.]"
-info,game_event_communications/400102403.json,
-Translator,"Rinka, Lewdacriz",
+info,game_event_communications/400102403.json,,
+Translator,"Rinka, Lewdacriz",,

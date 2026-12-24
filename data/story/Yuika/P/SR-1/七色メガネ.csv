@@ -37,7 +37,7 @@ For now, let's just go wherever our whims take us!"
 これをかけとけば、猫ちゃん２匹連れ歩けちゃうわけ！",Precisely! Aren't they fun～? If I wear these it's like I'm taking two kitties wherever I go!
 2007003010130,結華,"でもって、これといつものメガネだったら、
 違う感じに見える気がしない？","However, if these were the glasses I wore every day... Wouldn't I give off a totally different impression?"
-0000000000000,プロデューサー,そうだな、確かに珍しい,"I guess you would. It'd certainly be unusual. "
+0000000000000,プロデューサー,そうだな、確かに珍しい,I guess you would. It'd certainly be unusual. 
 2007003010140,結華,おわかりいただけたようで何よりです,So pleased that you understand.
 0000000000000,プロデューサー,右と左で色違いなのも、ポイントだったりするのか？,Is both sides being a different color also a major point?
 2007003010150,結華,"飲み込みが早いですねＰくん、いいですよ～
@@ -46,10 +46,8 @@ And you are correct! It's cute, right?"
 0000000000000,プロデューサー,ああ,Uh-huh.
 2007003010160,結華,"おや？　プロデューサーもこれ気に入っちゃった？
 かけてみちゃう？",Oho? Seems like you're quite a fan of these! Wanna try them on?
-0000000000000,プロデューサー,お、俺はいいよ,"Uh, I'll pass.
-"
-2007003010170,結華,あらら、ざーんねん。おそろいにできると思ったのになぁ,"Awww, that's too bad. I thought we could get matching pairs.
-"
+0000000000000,プロデューサー,お、俺はいいよ,"Uh, I'll pass."
+2007003010170,結華,あらら、ざーんねん。おそろいにできると思ったのになぁ,"Awww, that's too bad. I thought we could get matching pairs."
 2007003010180,結華,"……あっ、じゃあそっちのメガネは？
 なかなか似合いそうじゃない？","...Oh, what about those then? I bet that pair would look real good on you!"
 0000000000000,プロデューサー,いや、ちょっと、待ってくれ結華……！,"Hey, Yuika, wait a second!"
@@ -71,5 +69,5 @@ Producer, you always act so serious!"
 You'll have until next time to complete it."
 2007003010230,結華,"三峰に１番似合うと思うメガネはどれか、
 プロデューサーなりに考えといて！",I want you to go and figure out what glasses you think will suit Mitsumine best!
-info,produce_events/200700301.json,
-Translator,,
+info,produce_events/200700301.json,,
+Translator,,,

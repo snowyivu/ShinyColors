@@ -104,7 +104,7 @@ a girl like Fuyu... can become an idol?"
 4001033080290,愛依,"それも、今日みたいにみんながすげーって言ってくれる
 ちょーすごいアイドル！","And also, like what everyone was saying today, 
 a super amazing idol!"
-4001033080291,一同,わたしたちは──……,"We will──... "
+4001033080291,一同,わたしたちは──……,We will──... 
 select,,……なれたよ,... You've become them.
 0000000000000,プロデューサー,……なれた──,... You've become them──
 0000000000000,プロデューサー,"そして、これからもっと
@@ -145,5 +145,5 @@ We'll leave you behind, you know～?"
 なれるんだから","Even if we don't rush... 
 We'll become them."
 4001033080410,冬優子,『これがストレイライト』って胸を張れるアイドルにね,"Idols we can proudly say, ""This is Straylight"", about."
-info,game_event_communications/400103308.json,
-Translator,Rinka,
+info,game_event_communications/400103308.json,,
+Translator,Rinka,,

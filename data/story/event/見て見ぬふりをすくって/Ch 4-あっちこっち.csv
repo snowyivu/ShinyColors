@@ -62,7 +62,7 @@ Sakuyaaaa～!"
 4001034050250,恋鐘,東口ばい！,The East Exit!
 4001034050260,摩美々,西口ー,West Exiiit.
 4001034050270,咲耶,……南口だね,...At the South Exit.
-4001034050280,霧子,北口……,"North Exit... "
+4001034050280,霧子,北口……,North Exit... 
 4001034050290,結華,ちなみに三峰は中央口でーす……,"By the way, Mitsumine's at the Central Exiiit... "
 4001034050300,結華,"──スタッフさん！
 これはもうおっけーじゃないんですか！？","──Come on, you guys!
@@ -90,13 +90,13 @@ No way that's gonna happen here."
 4001034050410,摩美々,……ねえ、咲耶ぁ,"...Hey, Sakuya."
 4001034050420,咲耶,うん？　なんだい？,Hmm? What is it?
 4001034050430,摩美々,（……あんまり、気負ったりとか──……）,(Don't... take everything to heart──... )
-4001034050440,摩美々,……,"...... "
+4001034050440,摩美々,……,...... 
 4001034050450,摩美々,……今、楽しいー？,...Having fun right now?
 4001034050460,咲耶,えっ……？,Huh...?
 4001034050470,摩美々,"いろんなとこ行けるしー
 ロケ、楽しくないー？","We can go see lots of places and stuff.
 Isn't this a fun shoot?"
-4001034050480,咲耶,そ、そうだね……,"I-I guess so... "
+4001034050480,咲耶,そ、そうだね……,I-I guess so... 
 4001034050490,咲耶,"確かに、これ自体が観光のようで楽しくはあるよ
 今は摩美々も隣にいてくれるしね","I suppose this in of itself is much like sightseeing.
 And it's become a lot more enjoyable now that
@@ -113,9 +113,9 @@ You're both over there～!?"
 4001034050550,結華,"さくやんまみみん、見えてる～？
 やっほー！","Sakuyan, Mamimin, you see us～?
 Yoohoo!"
-4001034050560,霧子,やっほー……,"Yoohoo... "
+4001034050560,霧子,やっほー……,Yoohoo... 
 4001034050570,咲耶,どうやら私たちが少数派のようだ,It appears that we are in the minority this time.
-4001034050580,摩美々,……,"...... "
+4001034050580,摩美々,……,...... 
 4001034050590,摩美々,"えー……
 ほんと空気読んでほしいんだケドー","Ehh...
 Y'know, I wish you'd read the mood better."
@@ -125,14 +125,14 @@ Y'know, I wish you'd read the mood better."
 だんだん合うようになってきたじゃん？","But you see, the five of us were all split up at first,
 but aren't we starting to come together now?"
 4001034050630,結華,絶対もう一息だって！,We're definitely just one step away!
-4001034050640,霧子,うん……,"Yes... "
+4001034050640,霧子,うん……,Yes... 
 4001034050650,霧子,"次は……
 会えるね……","Next time...
 we'll meet... "
 4001034050660,咲耶,"ああ、もちろんさ霧子
 今度こそ再会しよう","Yes, of course, Kiriko.
 We'll reunite for sure next round."
-4001034050670,摩美々,…………,"...... "
+4001034050670,摩美々,…………,...... 
 4001034050680,摩美々,……まぁ、ぼちぼちやってればそのうち揃うと思うしー,"...Well, I guess we'll gather eventually if we just keep
 at it."
 4001034050690,摩美々,気楽に気楽にー,Just take it nice and easy.
@@ -166,5 +166,5 @@ Yeah... "
 0000000000000,プロデューサー,"……はは
 なかなか苦戦しちゃってるな……","Haha...
 This is quite the predicament..."
-info,game_event_communications/400103405.json,
-Translator,"Lewdacriz, Rinka",
+info,game_event_communications/400103405.json,,
+Translator,"Lewdacriz, Rinka",,

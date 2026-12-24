@@ -74,12 +74,11 @@ I'll be going."
 0000000000000,スカウトマン,ああっ、ちょっと……！,"Aahh, wait...!"
 1020005020220,透,知ってる？,Do you know?
 1020005020230,透,何を望んでるか,What she wants.
-1020005020240,透,どうなりたいか,"What she wants to be.
-"
+1020005020240,透,どうなりたいか,"What she wants to be."
 1020005020250,透,でも、知ってる,"But, I know."
 1020005020260,透,それは────,That is────
 1020005020270,透,ねぇ──,Heey──
 1020005020280,透,どうすれば、飛べる？,What do I do... to fly?
 1020005020290,透,……,......
-info,produce_events/102000502.json,
-Translator,OrangeKabocha,
+info,produce_events/102000502.json,,
+Translator,OrangeKabocha,,

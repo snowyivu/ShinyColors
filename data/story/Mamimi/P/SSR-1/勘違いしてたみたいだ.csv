@@ -2,7 +2,7 @@ id,name,text,trans
 0000000000000,プロデューサー,"摩美々、お疲れ様
 今日のライブも良かったぞ！","Well done, Mamimi.
 You put up another great live!"
-2005004040010,摩美々,はいー……,"Thanks. "
+2005004040010,摩美々,はいー……,Thanks. 
 2005004040020,摩美々,……あの、私がさっきつけてたピアス……知りませんか？,"Say, I can't find the earring I was wearing.\nDo you have any idea where it could be?"
 0000000000000,プロデューサー,"ステージでしてた金のピアスか？　俺は見てないけど……
 失くしたのか？　だったら俺も探すよ","The gold one you were wearing on stage? I haven't seen it though. Did you lose it? In that case, I'll help you find it."
@@ -166,5 +166,5 @@ To have something you can't easily let go."
 2005004040340,摩美々,"…………
 ……そーですね……本当に","......
 ... Yeah... It sure is."
-info,produce_events/200500404.json,
-Translator,,
+info,produce_events/200500404.json,,
+Translator,,,

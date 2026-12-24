@@ -11,8 +11,7 @@ How about we do it over lunch?"
 Sanma-men."
 0000000000000,プロデューサー,"ああ、この間食べたやつか
 あの田舎の駅で","Ohh, like the one we had the other day?
-At that rural train station.
-"
+At that rural train station."
 2020011110030,透,"うん、忘れられなくて……
 美味しかったから、めっちゃ","Yeah... It was unforgettably delicious...
 Very."
@@ -21,8 +20,7 @@ Very."
 I'll find a place that has it, then."
 2020011110040,透,"店によって違う？
 味","Does it change depending on the store?
-The flavour.
-"
+The flavour."
 0000000000000,プロデューサー,ああ、どうかな……,Ahh... I wonder about that...
 0000000000000,プロデューサー,ははっ,Haha.
 2020011110050,透,え……何？,Eh... What's up?
@@ -58,20 +56,17 @@ be mine."
 2020011110120,透,そうなんだ……,I see...
 2020011110130,透,"遠回りして、戻ってきたんだね
 ハンカチも","It took a trip and came back too, huh.
-The handkerchief.
-"
+The handkerchief."
 0000000000000,プロデューサー,"はは、うん
 あてもなく、旅に出てたのかもな","Haha, right.
-A journey with an unwritten destination.
-"
+A journey with an unwritten destination."
 2020011110140,透,"ねー、今度さ
 また行こうよ、どっか","Hey, why don't we do that again next time?
 Going somewhere."
 2020011110150,透,あてもなく,An unwritten destination.
 0000000000000,プロデューサー,"透、相当楽しかったみたいだな
 あてもない旅","Seems like you enjoyed it. 
-Going on a journey with an unwritten destination.
-"
+Going on a journey with an unwritten destination."
 2020011110160,透,"うん
 じゃあ、地図に指さしたとこ","Yeah.
 Okay, then I'll point on a map."
@@ -98,5 +93,5 @@ Let's go there. To the sea."
 But, let's do that on a job."
 0000000000000,プロデューサー,海だって、どこまでだって連れてくからさ,"The seas can bring you anywhere too, after all."
 2020011110230,透,……うん,...Yeah.
-info,produce_events/202001111.json,
-Translator,OrangeKabocha,
+info,produce_events/202001111.json,,
+Translator,OrangeKabocha,,

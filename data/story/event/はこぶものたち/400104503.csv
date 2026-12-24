@@ -78,11 +78,11 @@ Thank you... Of course, I don't want you to push yourself too hard."
 0000000000000,プロデューサー,"何か、希望があったりするかなって
 落ち着いてるなら、そういうことを考えるいい機会だから","But since things are a little slow right now,
 it's a good time to think about what kinds of jobs you'd like to do."
-4001045030200,灯織,なるほど……,"I see...... "
+4001045030200,灯織,なるほど……,I see...... 
 4001045030210,灯織,"……すみません、何かこれがっていうのは
 すぐには────","... Sorry, I don't think I can come up with any
 specific ideas so quickly──"
-4001045030220,灯織,あ……,"Ah... "
+4001045030220,灯織,あ……,Ah... 
 4001045030230,灯織,もしかして、真乃とめぐるのことですか,Is this about Mano and Meguru?
 0000000000000,プロデューサー,え？,Eh?
 4001045030240,灯織,"……っ
@@ -151,7 +151,7 @@ Free delivery campaign, for your first order!""... "
 I want you to let me know."
 0000000000000,プロデューサー,応援されたい時は、ためらわないでくれ,Please don't hesitate to tell me when you need to be supported.
 0000000000000,off,オン！,On!
-4001045030370,灯織,……,"...... "
+4001045030370,灯織,……,...... 
 0000000000000,プロデューサー,────俺も少し、探してみるから,────I'm going to keep looking too.
 4001045030380,灯織,……はい,... Yeah.
 0000000000000,デザイナー,"────はーい、その感じでじっとして
@@ -199,7 +199,7 @@ Don't move, don't move!"
 えへへー……","Ah.
 Eheheh... "
 4001045030460,真乃,────練習、おしまい……,"───Practice, over... "
-4001045030470,真乃,……,"...... "
+4001045030470,真乃,……,...... 
 4001045030480,真乃,"灯織ちゃんは、打ち合わせ
 めぐるちゃんは、採寸……","Hiori-chan, is at a meeting.
 Meguru-chan, has a fitting... "
@@ -264,7 +264,7 @@ If it's alright with you, I was hoping we could have a little chat───"
 ──────"
 0000000000000,アカウント５,"『ダメ今月
 単価やばいし、へんなクレーム多いし』","""This month's no good. The pay per delivery is terrible, and there are too many weird complaints."""
-4001045030570,灯織,……,"...... "
+4001045030570,灯織,……,...... 
 0000000000000,アカウント６,"『ピンクの帽子の配達員最低なんだけど
 歩道めっちゃスピード出してるし子どもの前で信号無視』","""Those pink hat delivery guys are the worst.
 They speed on sidewalks and run red lights in front of children."""
@@ -281,5 +281,5 @@ It's been a while, this is from 283Pro...!"
 0000000000000,プロデューサー,"ははは、最近いかがですー？　……ええ
 いえ、またちょっとお伺いできればと────","Hahaha, how have things been lately? ... I see.
 No, I was just thinking of paying you another visit soon────"
-info,game_event_communications/400104503.json,
-Translator,Rinka,
+info,game_event_communications/400104503.json,,
+Translator,Rinka,,

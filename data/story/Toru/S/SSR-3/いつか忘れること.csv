@@ -6,8 +6,7 @@ id,name,text,trans
 0000000000000,オウム,ピース・オブ・エイト！,PIECES OF EIGHT!
 3020006030020,透,"────
 ──────────","────
-──────────
-"
+──────────"
 3020006030030,透,"──────…………
 ……あー","──────...
 ...Ahh."
@@ -25,8 +24,7 @@ Try saying it. Sal-mon～!"
 0000000000000,オウム,イケタライクネ！,"LET'S GO, GO!"
 3020006030070,小糸,"じゃあ、梅は……！
 ウ、メ……！","How about “plum”...!
-Pl-um...!
-"
+Pl-um...!"
 0000000000000,オウム,アハ～！,AHA～!
 0000000000000,オウム,シャケ～！,SALMON～!
 3020006030080,円香,素直じゃない,What a dishonest bird.
@@ -52,18 +50,15 @@ and remembering things from the past."
 3020006030190,透,え、んー,Eh? Hm.
 3020006030200,透,"なんか、忘れてるんだけどさ
 起きたら","I kinda forget them, you know.
-When I wake up.
-"
+When I wake up."
 3020006030210,透,でも,"But,"
 3020006030220,透,"昔読んだことある本と
 雰囲気が似てる","It reminded me of a book I read in the past.
-It had a similar feeling to it.
-"
+It had a similar feeling to it."
 3020006030230,小糸,そ、そうなんだ……,I-Is that so...
 3020006030240,小糸,"た、楽しい感じ？
 ……悲しい感じ？","W-Was it a fun one?
-...Or a sad one?
-"
+...Or a sad one?"
 3020006030250,透,んー……,Hm...
 3020006030260,透,"楽しい感じ
 どっちかいうと","A fun one.
@@ -91,27 +86,22 @@ for the sake of it."
 小糸ちゃん","You wanna see it, Koito-chan?"
 3020006030400,小糸,"……！
 え……う……","...!
-Eh...Uh...
-"
+Eh...Uh..."
 3020006030410,小糸,"そういうのが……
 ほ、ほんとにあるんだったら……","If it really exists...
-T-Then...
-"
+T-Then..."
 3020006030420,雛菜,勝ってないからね～,We didn't win afterall～
 3020006030430,小糸,そ、そうだね…………,T-That's true...
 3020006030440,透,────じゃ、お別れ会終了ー,"────Kay, farewell meeting is over."
 3020006030450,透,"色々ありがと
 鳥","Thanks a bunch,
-bird.
-"
+bird."
 3020006030460,透,"みなさんも
 またご縁がありましたら","And everyone too.
-Till we meet again someday.
-"
+Till we meet again someday."
 3020006030470,円香,"今度は
 まともな言葉、覚えてきて","Next time,
-maybe learn some better words.
-"
+maybe learn some better words."
 3020006030480,雛菜,シャケ、忘れないでね～？,"Don't forget “Salmon”, okay～?"
 3020006030490,小糸,ば、ばいばい、オウムさん,"B-Bye bye, Mr. Parrot!"
 0000000000000,オウム,"アー……
@@ -121,8 +111,7 @@ HM..."
 3020006030510,透,…………,...
 3020006030520,透,"そういえば
 聞きそびれたんだよね、おまえに","That reminds me,
-I forgot to ask you about that.
-"
+I forgot to ask you about that."
 3020006030530,透,────…………,────...
 3020006030540,透,"……あ、知ってる？
 『ピース・オブ・エイト』って言葉","...Ah, do you know what this means?
@@ -141,9 +130,8 @@ I don't know."
 What's that～"
 3020006030600,透,"…………
 なんなんだっけ、それ","...
-What was it again?
-"
+What was it again?"
 3020006030610,透,"知ってる気は
 するんだけど","I feel like I know it, though."
-info,produce_events/302000603.json,
-Translator,OrangeKabocha,
+info,produce_events/302000603.json,,
+Translator,OrangeKabocha,,
