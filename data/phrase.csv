@@ -67,31 +67,27 @@ mypageCommunication.producerComment,さて、仕事も一段落したし、\n少
 mypageCommunication.idolComment,だ〜れだ？,Who～ is it?
 gasha.popTicketDesc.ticketName,%{ticketName}を,%{ticketName}
 gasha.popTicketDesc.quantity,消費してガシャを%{quantity}回引きます。\rよろしいですか？,Consumes and pulls %{quantity} times。\r\nIs this okay?
-extraCampaign.result.idConfirmationDialog.notices.1,このコードは当選者を識別するためのコードなので\r第三者に知られないようにしてください,This code is used to identify the winning candidate. \r\nPlease do not give it out to a third party. 
-extraCampaign.result.idConfirmationDialog.notices.2,以下のフォームで住所情報入力まで完了してください\r入力されない場合、参加権が無効となりますのでご注意ください,以下のフォームで住所情報入力まで完了してください\r入力されない場合、参加権が無効となりますのでご注意ください
+extraCampaign.result.idConfirmationDialog.notices.1,このコードは当選者を識別するためのコードなので\r第三者に知られないようにしてください,"This code is used to identify the winning candidate. \r\nPlease do not give it out to a third party. "
 extraCampaign.result.rewardState.expired.a,入力期間は\r終了しました,The input period\r\nhas ended.
 extraCampaign.result.rewardState.expired.b,受け取り期間は\r終了しました,The acceptance period\r\nhas ended.
 extraCampaign.result.announcementDialog.title,特別応募キャンペーン当選結果,Special Entry Campaign Winning Results
 extraCampaign.result.announcementDialog.description,当選発表のお知らせ\r\r%{campaignName}\rの結果が確認できます,You can check the results of the \r\n%{campaignName}\r\nSpecial Entry Campaign here.
 extraCampaign.result.announcementDialog.notice,特設ページには\rホーム左下ミニバナーからも遷移できます,You can also go to the banner\r\nfrom the panel on the home screen
-errorDialog.checkin.requireJoin,チェックイン機能を使用するには\nenzaにログインする必要があります,You must log in to enza\r\n to use the check-in feature. 
-errorDialog.checkin.geolocationDenied,ブラウザによって位置情報の取得が\nブロックされています,Your browser is blocking\r\naccess to location information. 
-errorDialog.checkin.geolocationUnAvailable,位置情報が取得できません\nデバイスの位置情報サービスをONにするか\n電波状況をご確認ください,位置情報が取得できません\nデバイスの位置情報サービスをONにするか\n電波状況をご確認ください
+errorDialog.checkin.requireJoin,チェックイン機能を使用するには\nenzaにログインする必要があります,"You must log in to enza\r\n to use the check-in feature. "
+errorDialog.checkin.geolocationDenied,ブラウザによって位置情報の取得が\nブロックされています,"Your browser is blocking\r\naccess to location information. "
 errorDialog.checkin.title,チェックイン失敗,Check-in Failed
-errorDialog.checkin.outOfRange,%{placeName}\nから離れすぎています\nチェックイン範囲に近づくか\n電波状況をご確認ください,%{placeName}\nから離れすぎています\nチェックイン範囲に近づくか\n電波状況をご確認ください
 errorDialog.checkin.alreadyCheckIn,このチェックインスポットには\nすでにチェックイン済みです,You have already checked in\nat this spot.
 errorDialog.checkin.notice,以下のFAQをご確認のうえ\n再度チェックインをお試しください,Please check the following FAQ\nand try again.
 errorDialog.checkin.invalid,有効期限外です,Expired
 errorDialog.invalidProduct,該当の商品が存在しないため、\n購入することができません。,"If the item no longer exists,\r\nit cannot be added to your cart."
 selectablePresentRewardPop.title,アイテム獲得,Item Gained
-selectablePresentRewardPop.text,以下のアイテムがプレゼントBOXに送られました,Items sent to the present box. 
+selectablePresentRewardPop.text,以下のアイテムがプレゼントBOXに送られました,"Items sent to the present box. "
 checkin.successDialog.title,チェックイン成功,Check-in Success
 checkin.successDialog.message,チェックインに成功しました\n\n報酬アイテムはプレゼントBOXに\n送られました,Check-in has successfully completed\n\nRewards Items have been\nsent to your Present Box.
-checkin.attention,※ チェックイン機能はインターネットに接続できる環境でご利用ください。\n※ チェックイン機能は周囲の環境(測位場所・天候)や、お客様の通信状況、通信機器等によっては\n  正しく動作しない場合がございます。予めご了承ください。\n※「チェックインスポット」には有効期間やチェックイン可能な回数などの制限がございます。\n  詳細は「チェックインスポット」ごとに記載されている情報をご参照ください。\n※ お客様の位置情報を外部ツールで書き換える行為など、弊社が不適切と判断した行為は、利用規約に\n  抵触する行為として適切な処理を行う場合がございます。\n※ 許可なく立ち入ってはいけない場所や建物には入らないようご注意ください。\n※「チェックインスポット」に設定されている店舗やイベント会場への直接のお問い合わせは\n  ご遠慮いただきますようお願いいたします。\n※ チェックインには「お客様の位置情報」を使用します。取得したお客様の情報は弊社が別途定める\n  個人情報保護方針(プライバシーポリシー)に従い管理いたします。\n※ チェックイン機能に関するお問い合わせは以下のFAQページよりお願いいたします。\n,※ チェックイン機能はインターネットに接続できる環境でご利用ください。\n※ チェックイン機能は周囲の環境(測位場所・天候)や、お客様の通信状況、通信機器等によっては\n  正しく動作しない場合がございます。予めご了承ください。\n※「チェックインスポット」には有効期間やチェックイン可能な回数などの制限がございます。\n  詳細は「チェックインスポット」ごとに記載されている情報をご参照ください。\n※ お客様の位置情報を外部ツールで書き換える行為など、弊社が不適切と判断した行為は、利用規約に\n  抵触する行為として適切な処理を行う場合がございます。\n※ 許可なく立ち入ってはいけない場所や建物には入らないようご注意ください。\n※「チェックインスポット」に設定されている店舗やイベント会場への直接のお問い合わせは\n  ご遠慮いただきますようお願いいたします。\n※ チェックインには「お客様の位置情報」を使用します。取得したお客様の情報は弊社が別途定める\n  個人情報保護方針(プライバシーポリシー)に従い管理いたします。\n※ チェックイン機能に関するお問い合わせは以下のFAQページよりお願いいたします。\n
 availableInform.title,アイテム有効期限のお知らせ,Item Expiration Notice
-availableInform.description,アイテムの有効期限が                 となっております\n有効期限が過ぎますと\n%{contentName}の\n使用ができなくなります,Expiring on                                \r\n%{contentName} will no longer be\r\n available after the\r\nexpiration date. 
+availableInform.description,アイテムの有効期限が                 となっております\n有効期限が過ぎますと\n%{contentName}の\n使用ができなくなります,"Expiring on                                \r\n%{contentName} will no longer be\r\n available after the\r\nexpiration date. "
 availableInform.remainTime,あと%{remainTime},%{remainTime} left
-achievementRewardDialog.message,以下のアイテムがプレゼントBOXに送られました,Items sent to the present box. 
+achievementRewardDialog.message,以下のアイテムがプレゼントBOXに送られました,"Items sent to the present box. "
 achievementRewardDialog.rewardNameNum,%{name} x %{num},%{name} x %{num}
 beginnerMission.headerTitle,初心者ミッション,Beginner Mission
 beginnerMission.detailPopTitle,初心者ミッション詳細,Beginner Mission Details
@@ -160,7 +156,7 @@ common.useItemToReleaseSomething,%{itemName}を使用して\r%{releasedThingName
 common.commu,コミュ,Commu
 common.voice,ボイス,Voice
 common.nicknameChangedForRanking.title,ご案内,Tips
-common.nicknameChangedForRanking.message,ランキング上の表示は\r次回集計時に反映されます,Your display name will reflect\r\nin Rankings after the next update. 
+common.nicknameChangedForRanking.message,ランキング上の表示は\r次回集計時に反映されます,"Your display name will reflect\r\nin Rankings after the next update. "
 common.recoveryItem,回復アイテム,Recovery Item
 common.enhancementItem,トレーニングチケット,Training Ticket
 common.gashaTicket,ガシャチケット,Gacha Ticket
@@ -206,7 +202,7 @@ concert.passiveSkillDetailListDialog.emptyMessage,効果情報はありません
 concert.statusEffect.leftTurn,残り%{leftTurn}ターン,%{leftTurn} turns left
 concert.statusEffect.remainTimes,残り%{remainTimes}回,%{remainTimes} times left
 concert.statusEffect.noStatusEffectMessage,効果情報はありません,No status effects
-concertResult.entryNumber,エントリーNo.%{number}, Entry No.%{number}
+concertResult.entryNumber,エントリーNo.%{number}," Entry No.%{number}"
 concertResult.statusUp.message,+%{upPoint},+%{upPoint}
 copyright.title,コピーライト,Copyright
 copyright.holders.bne.title,権利表記,Copyright Notice
@@ -219,15 +215,15 @@ deck.autoSelectDialog.title,おまかせ編成,Recommended Setup
 deck.autoSelectDialog.noUserIdol,おまかせ編成を使用するには\nプロデュースアイドルを設定してください,Please select a Produce Idol\nto use the Recommended Setup feature
 deck.autoSelectDialog.description,設定中のプロデュースアイドルによって編成内容を判別します\n編成の方針を選択してください,This will recommend a team based on your\nchosen Produce Idol. Please choose the settings to\nuse for recommendation.
 deck.autoSelectSuccessDialog.title,おまかせ編成,Recommended Setup
-deck.autoSelectSuccessDialog.advice1.beforeType,今回のユニットは,Strong 
+deck.autoSelectSuccessDialog.advice1.beforeType,今回のユニットは,"Strong "
 deck.autoSelectSuccessDialog.advice1.afterType,が得意なメンバーで,-type members
 deck.autoSelectSuccessDialog.advice1.nextLine,編成されています！,have been assigned!
-deck.autoSelectSuccessDialog.advice2.beforeType,プロデュース中は,We recommend focusing on 
+deck.autoSelectSuccessDialog.advice2.beforeType,プロデュース中は,"We recommend focusing on "
 deck.autoSelectSuccessDialog.advice2.afterType,を重点的に,　lessons
 deck.autoSelectSuccessDialog.advice2.nextLine,レッスンするといいですよ♪,while Producing♪
-deck.autoSelectSuccessDialog.description,サポートアイドルを%{type}編成で設定しました,A setup using %{type} support idols. 
+deck.autoSelectSuccessDialog.description,サポートアイドルを%{type}編成で設定しました,"A setup using %{type} support idols. "
 deck.deckNumber,ユニット%{deckNumber},Unit %{deckNumber}
-deck.memberShortageNotice,アイドルがセットされていないので\rスタートできません,Not all idols have been set.\r\n Cannot start. 
+deck.memberShortageNotice,アイドルがセットされていないので\rスタートできません,"Not all idols have been set.\r\n Cannot start. "
 deck.swapCharacterWarning,ユニット内の同一のアイドルが外れてしまいますが\r本当によろしいですか？,This idol already in the unit will be removed. \r\n Is this okay?
 deck.title.confirm,確認,Confirm
 deck.title.deckModify,ユニット名編集,Edit Unit Name
@@ -240,51 +236,39 @@ ending.headerTitle.endingCEOReport,社長からの評価,President's Report
 ending.headerTitle.fesIdolBirth,フェスアイドル誕生,Create Fes Idol
 ending.fesIdolCheckPop.title,フェスアイドル確認,Confirm Fes Idol
 ending.fesIdolCheckPop.comment,フェスアイドルの誕生を行います。\rよろしいですか？,This will create the Fes Idol.\r\nAre you sure?
-ending.fesIdolCheckPop.warning,残りの所持SPは失われます。,The remaining SP will be lost. 
+ending.fesIdolCheckPop.warning,残りの所持SPは失われます。,"The remaining SP will be lost. "
 ending.fesIdolRewardPop.title,プロデュースクリア報酬,Produce Clear Rewards
 ending.fesIdolRewardPop.comment,下記アイテムを入手しました,Received the following items
-ending.fesIdolRewardPop.maxMessage,所持枠を超えているものはプレゼント\rボックスに送られました,Items over the max capacity have\r\nbeen sent to the present box. 
+ending.fesIdolRewardPop.maxMessage,所持枠を超えているものはプレゼント\rボックスに送られました,"Items over the max capacity have\r\nbeen sent to the present box. "
 ending.fesIdolRewardPop.itemNameNum,%{type} ×%{num},%{type} ×%{num}
-ending.presidentComment,ご苦労だったな\r次回も頑張ってもらうぞ！\r期待しているからな,You worked hard. \r\nKeep doing your best!\r\nI expect great things. 
-ending.totalFan.idolName,【%{name}】累計ファン人数,【%{name}】total fan count 
+ending.presidentComment,ご苦労だったな\r次回も頑張ってもらうぞ！\r期待しているからな,"You worked hard. \r\nKeep doing your best!\r\nI expect great things. "
+ending.totalFan.idolName,【%{name}】累計ファン人数,"【%{name}】total fan count "
 ending.reward.multipleNum,×%{num},×%{num}
-ending.possessionCountOverExSkillRewardPop.title,所持上限に達しています,You've reached the cap. 
+ending.possessionCountOverExSkillRewardPop.title,所持上限に達しています,"You've reached the cap. "
 ending.possessionCountOverExSkillRewardPop.exSkillName,%{idolType}【%{idolName}専用】\n%{skillName},%{idolType}【%{idolName} Only】\n%{skillName}
 ending.possessionCountOverExSkillRewardPop.idolType.produce,プロデュース,Produce
 ending.possessionCountOverExSkillRewardPop.idolType.support,サポート,Support
-error.pageNotFound,Page Not Found\n指定されたページは見つかりませんでした。,Page Not Found. \r\n The specified page was not found. 
+error.pageNotFound,Page Not Found\n指定されたページは見つかりませんでした。,"Page Not Found. \r\n The specified page was not found. "
 error.invalidOperation,無効な操作です。,Invalid Operation
 errorDialog.announceTitle,ご案内,Warning
 errorDialog.errorTitle,エラー,Error
 errorDialog.confirmTitle,確認,Confirm
-errorDialog.updateNativeAppVersionTitle,最新バージョン確認,Please get the latest version. 
+errorDialog.updateNativeAppVersionTitle,最新バージョン確認,"Please get the latest version. "
 errorDialog.fesResumeTitle,フェス再開,Resume Fes
-errorDialog.updateVersion,バージョンが更新されました。,The version has been updated. 
+errorDialog.updateVersion,バージョンが更新されました。,"The version has been updated. "
 errorDialog.updateNativeAppVersion,アプリのバージョンアップが必要です。\nストアから最新バージョンを\nダウンロードしてください。,The App needs to be updated.\nPlease download the latest version\nfrom the App Store.
-errorDialog.invalidSession,セッション更新の必要があります。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode},セッション更新の必要があります。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode}
 errorDialog.produceDuplicate,進行中のプロデュースがあるので\n開始できませんでした。\n一度プロデュースを終了してから始めてください。,"Couldn't begin Produce Run,\nProduction already in progress.\nPlease finish your run and try again."
-errorDialog.fesSeason,フェスのシーズンが切り替わりました。,The Fes season has changed. 
-errorDialog.fesMatchRivalsError,進行していたフェスはすでに終了しました。\n再開することができませんでした。,The Fes in progress has already ended.\n\rCould not resume. 
-errorDialog.forbidden,アクセスは許可されていません。,Access Forbidden. 
-errorDialog.fullDownloadErrorForNative,リソースの読み込みに失敗しました。\nネットワーク環境をご確認ください。,Failed to load resources.\r\nPlease check your network. 
-errorDialog.simpleOther,エラーが発生しました。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。,エラーが発生しました。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。
-errorDialog.other,エラーが発生しました。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode},エラーが発生しました。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode}
+errorDialog.fesSeason,フェスのシーズンが切り替わりました。,"The Fes season has changed. "
+errorDialog.fesMatchRivalsError,進行していたフェスはすでに終了しました。\n再開することができませんでした。,"The Fes in progress has already ended.\n\rCould not resume. "
+errorDialog.forbidden,アクセスは許可されていません。,"Access Forbidden. "
+errorDialog.fullDownloadErrorForNative,リソースの読み込みに失敗しました。\nネットワーク環境をご確認ください。,"Failed to load resources.\r\nPlease check your network. "
 errorDialog.timeout,通信中にエラーが発生しました。\n時間をおいてもう一度お試しください。,A communication error has occurred. \r\nPlease wait a short while before trying again.
 errorDialog.resourceDownloadError,通信中にエラーが発生しました。\nネットワーク環境をご確認の上\nもう一度お試しください。,A communication error has occurred. \r\nPlease check your network signal and try again.
-errorDialog.unavailableGasha,ガシャのラインナップが更新されました。,The available Gachas have been updated. 
+errorDialog.unavailableGasha,ガシャのラインナップが更新されました。,"The available Gachas have been updated. "
 errorDialog.resourceLoadFailed,リソースの読み込みに失敗しました。\n通信環境をご確認の上、再読み込みをお試しください。,"Failed to load resources.\r\nPlease verify your connection, and\r\ntry reloading."
-errorDialog.sdkLoginLoadFailed,認証に失敗しました。\n通信環境をご確認の上、ページの再読み込みをお試しください。\n何度も発生する場合はブラウザキャッシュクリアをお試しください。\n\nゲストメンバーの方はデータ消失の恐れがあります。\nenza にメンバー登録する事で中断データの復帰が可能になります。\nenza メンバー登録の上、キャッシュクリアをお試しください。\n,認証に失敗しました。\n通信環境をご確認の上、ページの再読み込みをお試しください。\n何度も発生する場合はブラウザキャッシュクリアをお試しください。\n\nゲストメンバーの方はデータ消失の恐れがあります。\nenza にメンバー登録する事で中断データの復帰が可能になります。\nenza メンバー登録の上、キャッシュクリアをお試しください。\n
-errorDialog.sdkLoginLoadFailedIOS10,認証に失敗しました。\n通信環境をご確認の上、ページの再読み込みをお試しください。\n何度も発生する場合はブラウザキャッシュクリアをお試しください。\n\niOS11.0未満の動作環境でご利用頂いた場合、\n正常に動作しない恐れがございます。\nお手数ですがOSのアップデートをお試しください。\n,認証に失敗しました。\n通信環境をご確認の上、ページの再読み込みをお試しください。\n何度も発生する場合はブラウザキャッシュクリアをお試しください。\n\niOS11.0未満の動作環境でご利用頂いた場合、\n正常に動作しない恐れがございます。\nお手数ですがOSのアップデートをお試しください。\n
-errorDialog.sdkLoginLoadFailedApp,認証に失敗しました。\n通信環境をご確認の上、再読み込みをお試しください。\n何度も発生する場合は時間をおいてお試しください。\n,認証に失敗しました。\n通信環境をご確認の上、再読み込みをお試しください。\n何度も発生する場合は時間をおいてお試しください。\n
 errorDialog.staminaLimitOver,スタミナが500を超える為、\nアイテムを使用できませんでした。\n営業やプロデュースでスタミナを消費してください。,Item could not be used\r\n since Stamina exceeds 500.\r\n Please spend Stamina in Jobs or Production.
-errorDialog.unsubscribedApp,退会済みのアカウントが検出されました。\nアプリケーションの再インストールをお試しください。,退会済みのアカウントが検出されました。\nアプリケーションの再インストールをお試しください。
-errorDialog.unsubscribed,退会済みのアカウントが検出されました。\nタイトルへ戻ります。\n何度も発生する場合は\nクッキーの削除をお試しください。,退会済みのアカウントが検出されました。\nタイトルへ戻ります。\n何度も発生する場合は\nクッキーの削除をお試しください。
-errorDialog.accountFreezeShort,調査の為、一時的にご利用を制限しております。\n対応が完了次第制限解除いたしますので\nしばらくお待ち下さい。\nお客様にはご迷惑をお掛けいたしますが\nご協力をお願いいたします。,調査の為、一時的にご利用を制限しております。\n対応が完了次第制限解除いたしますので\nしばらくお待ち下さい。\nお客様にはご迷惑をお掛けいたしますが\nご協力をお願いいたします。
-errorDialog.earthPaymentFailure,プラットフォームの決済処理が\n正常に行われませんでした。\n再度時間をおいてお試しください。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode},プラットフォームの決済処理が\n正常に行われませんでした。\n再度時間をおいてお試しください。\n\n何度も発生する場合は\nゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode}
-errorDialog.earthPaymentFailureFatal,プラットフォームの決済処理が\n正常に行われませんでした。ゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode},プラットフォームの決済処理が\n正常に行われませんでした。ゲーム内の「お知らせ」→「お問い合わせ」より\nお問い合わせください。\n\nお問い合わせID: %{requestId}\nエラーコード: %{errorCode}
-errorDialog.sceneMaintenance,本機能は、一時的にご利用を制限しております。\n対応が完了次第制限解除いたしますので\nしばらくお待ち下さい。\nお客様にはご迷惑をお掛けいたしますが\nご協力をお願いいたします。,本機能は、一時的にご利用を制限しております。\n対応が完了次第制限解除いたしますので\nしばらくお待ち下さい。\nお客様にはご迷惑をお掛けいたしますが\nご協力をお願いいたします。
-errorDialog.playMovie,動画再生に失敗しました。,Video Playback Failed. 
-errorDialog.businessIsNotFinished,営業が完了していません。\n少し時間を置いてから再度完了してください。,The job is not complete. \r\nPlease wait a minute and try again. 
+errorDialog.playMovie,動画再生に失敗しました。,"Video Playback Failed. "
+errorDialog.businessIsNotFinished,営業が完了していません。\n少し時間を置いてから再度完了してください。,"The job is not complete. \r\nPlease wait a minute and try again. "
 errorDialog.purchaseErrorTitle,購入エラー,Purchase Error
 errorDialog.purchaseError,ご購入の処理中に\nエラーが発生したため、ご購入が\n正しく終了されませんでした。,There was an error processing your order.\r\nYour order could not be completed.
 errorDialog.purchaseDeferredTitle,制限,Restriction
@@ -299,8 +283,8 @@ evolutionItem,特訓はづきさん,Evolution Hazuki
 exchangeItem.costumeTicket.original,衣装交換チケット,Outfit Ticket
 exchangeItem.costumeTicket.simple,チケット,Ticket
 exchangeItem.communicationRelease.original,アルバムの鍵,Album Key
-exchangeItem.businessMotivationItem.original,差し入れアイテム,Handmade Goods 
-exchangeItem.businessMotivationItem.simple,差し入れアイテム,Handmade Goods 
+exchangeItem.businessMotivationItem.original,差し入れアイテム,"Handmade Goods "
+exchangeItem.businessMotivationItem.simple,差し入れアイテム,"Handmade Goods "
 gameEventPoint,イベントpt,Event Pt
 idolPortal.staffComment1,あ、プロデューサーさん、アイドル達に会いに来てくれたんですね,"Ah, Producer-san, you came to meet the idols. "
 idolPortal.staffComment2,みんながプロデューサーさんを待っていますよ～,"Everyone's been waiting for you, Producer-san～"
@@ -315,7 +299,7 @@ evolution.confirm.comment,選択した対象を消費して、特訓をします
 evolution.complete.title,特訓結果,Evolve Result
 evolution.complete.comment,特訓が完了しました！,Evolution Complete!
 evolution.costumeRelease.first,最大まで特訓したことによって\n,"By evolving to the maximum,\r\n"
-evolution.costumeRelease.second,の衣装に\n変更可能になりました！, 's costume\r\nhas been unlocked!
+evolution.costumeRelease.second,の衣装に\n変更可能になりました！," 's costume\r\nhas been unlocked!"
 fes.top.title,フェス,FES
 fes.top.scoreTitle,現在のスコア,Current Score
 fes.top.rankingTitle,グレード内順位/,Grade Pos
@@ -333,16 +317,16 @@ fes.ready.description,テンション決定後は前の画面には戻れませ�
 fes.resumeDialog.title,フェス再開,Resume Fes
 fes.resumeDialog.text,進行中のフェスがあります。\nフェスを再開しますか？,There is a Fes in progress.\r\nWould you like to resume?
 fes.terminateDialog.title,フェス終了,End Fes
-fes.terminateDialog.text,進行中のフェスを終了します。,End the Fes in progress. 
-fes.terminateDialog.textWarning,フェス参加権は返却されません,Fes Entries will not be refunded. 
+fes.terminateDialog.text,進行中のフェスを終了します。,"End the Fes in progress. "
+fes.terminateDialog.textWarning,フェス参加権は返却されません,"Fes Entries will not be refunded. "
 fes.fesDeck.title,フェスユニット編成,Organize Fes Unit
 fes.fesDeck.invalidFesDeckNotice.title,確認,Confirm
-fes.fesDeck.invalidFesDeckNotice.message,フェスユニットに空きがあるため\n編成を終了できません,There is an empty slot in the Unit.\r\nCould not finish setup. 
+fes.fesDeck.invalidFesDeckNotice.message,フェスユニットに空きがあるため\n編成を終了できません,"There is an empty slot in the Unit.\r\nCould not finish setup. "
 fes.fesDeckView.title,確認,Confirm
-fes.fesDeckView.message,このアイドルは既に移籍済みのため\n詳細を確認できませんでした,This idol has already been transferred. \r\nCould not view details. 
+fes.fesDeckView.message,このアイドルは既に移籍済みのため\n詳細を確認できませんでした,"This idol has already been transferred. \r\nCould not view details. "
 fes.fesIdolSelect.title,%{positionName}選択,Select %{positionName}
 fes.fesIdolSelect.confirmationTitle,%{positionName}入替,Replace %{positionName}
-fes.skillChange.description,ライブスキルを\n2つ選択してください,Please select\n2 Live Skills. 
+fes.skillChange.description,ライブスキルを\n2つ選択してください,"Please select\n2 Live Skills. "
 fes.fesPositionName.vocal,ボーカル,Vocal
 fes.fesPositionName.dance,ダンス,Dance
 fes.fesPositionName.visual,ビジュアル,Visual
@@ -354,7 +338,7 @@ fes.pauseSkillTitle.visual,ビジュアル担当,Visual Position
 fes.pauseSkillTitle.leader,リーダー,Leader
 fes.pauseSkillTitle.center,センター,Center
 fes.orderText,%{order}位,Rk %{order}
-fes.result.changedSeasonMessage,グレードフェスのシーズンが切り替わったため、\n今回のスコアはグレードに反映されません。,Since the Grade Fes season has changed\r\n This score will not be reflected in the current season. 
+fes.result.changedSeasonMessage,グレードフェスのシーズンが切り替わったため、\n今回のスコアはグレードに反映されません。,"Since the Grade Fes season has changed\r\n This score will not be reflected in the current season. "
 fes.result.match.title,LV%{level} グレードフェス,Grade Fes LV%{level}
 fes.result.match.bonusTitle,ボーナス,Bonus
 fes.result.rehearsal.title,フェスリハーサル,Fes Rehearsal
@@ -378,7 +362,7 @@ fes.fesGradeEvaluationReward.itemNameNum,%{type} ×%{num},%{type} ×%{num}
 fes.fesGradeEvaluationReward.comment.newRecord,初めてのグレードLv%{gradeId}到達、おめでとうございます\rミッション報酬も忘れずに受け取ってくださいね♪,"Congratulations on reaching Grade Lv%{gradeId},\r\nDon't forget to grab your mission reward♪"
 fes.fesGradeEvaluationReward.comment.gradeUp,グレードアップです\rプロデューサーさん、良い調子ですね♪,Your grade went up. \r\nNice job Producer♪
 fes.fesGradeEvaluationReward.comment.gradeKeep,グレードキープですl今回も頑張りましょう\r私も応援していますね♪,"You kept your grade, good luck this time. \r\nI'll be rooting for you♪"
-fes.fesGradeEvaluationReward.comment.gradeDown,今回はLv%{gradeId}のグレードになります\r引き続き、グレードアップを目指していきましょうね,You're now Grade Lv%{gradeId}\r\nLet's aim for a Grade Up this time. 
+fes.fesGradeEvaluationReward.comment.gradeDown,今回はLv%{gradeId}のグレードになります\r引き続き、グレードアップを目指していきましょうね,"You're now Grade Lv%{gradeId}\r\nLet's aim for a Grade Up this time. "
 fes.ranking.score,%{score}pt,%{score}pt
 fes.ranking.emptyNotice,現在ランキング集計中です,Current Rank
 fes.ranking.updateIntervalWarning,※最新のランキング反映までに時間がかかる場合があります,※Latest rankings may take some time to update
@@ -408,34 +392,34 @@ gameEvent.resumeSpecialCommunicationsDialog.message,進行中のシナリオが�
 gameEvent.boxGasha.acquiredItemRatio,%{acquiredItemCount}/%{originItemCount},%{acquiredItemCount}/%{originItemCount}
 gameEvent.boxGasha.noCheckItem,チェック中のアイテムは\rありません,There are no items being tracked.
 gameEvent.boxGasha.lastBox,最後のボックスです,Last Box
-gameEvent.boxGasha.completedComment,%{boxName}のアイテムは\rすべて引き終わりました\r次のボックスへ移動してください,All items from %{boxName}\r\nhave been received\r\nPlease move to next box. 
+gameEvent.boxGasha.completedComment,%{boxName}のアイテムは\rすべて引き終わりました\r次のボックスへ移動してください,"All items from %{boxName}\r\nhave been received\r\nPlease move to next box. "
 gameEvent.boxGasha.checkItemDialog.title.change,ボックス詳細,Box Details
 gameEvent.boxGasha.checkItemDialog.title.confirm,チェック中のアイテム確認,Confirm Tracked Item
 gameEvent.boxGasha.checkItemDialog.text.change,チェック中のアイテムはイベントTOPで残り状況を確認できます,You can track items in this box at the top of the event
-gameEvent.boxGasha.checkItemDialog.text.lastChange,最後のボックスです。アイテム数は無制限となります,Final Box. Items are unlimited. 
+gameEvent.boxGasha.checkItemDialog.text.lastChange,最後のボックスです。アイテム数は無制限となります,"Final Box. Items are unlimited. "
 gameEvent.boxGasha.checkItemDialog.text.confirm,チェック中のアイテムが残っています。ボックス移動しますか？,There are still items left in this box. Move to the next box?
 gameEvent.boxGasha.checkItemDialog.text.notAcquired,未獲得,Not Acquired
 gameEvent.boxGasha.nextBoxDialog.title,ボックス移動確認,Confirm Box Change
 gameEvent.boxGasha.nextBoxDialog.hasNoRemainingItemsText,次のボックスに移動します,Move to the Next Box
 gameEvent.boxGasha.nextBoxDialog.hasRemainingItemsText,チェックしたアイテムを獲得していません\r次のボックスに移動しますか？,You haven't recieved the tracked items. \r\n Move to the next box?
-gameEvent.boxGasha.nextBoxDialog.caution,移動した場合、ボックスの中身を\r戻すことはできません,Unclaimed items in this box\r\ncannot be acquired later. 
+gameEvent.boxGasha.nextBoxDialog.caution,移動した場合、ボックスの中身を\r戻すことはできません,"Unclaimed items in this box\r\ncannot be acquired later. "
 gameEvent.boxGasha.nextBoxDialog.check,移動を有効にする,Finish Box
 gameEvent.boxGasha.rewardDialogTitle,結果,Result
 gameEvent.boxGasha.tabBoxName,ボックス,Box
 unitBonusBanner.schedule,%{closeAt}まで,Until %{closeAt}
 idolList.filterTitle,絞り込み,Filter
-idolList.sortTitle,並び替え,Sort 
+idolList.sortTitle,並び替え,"Sort "
 idolList.emptyMessage,所持しているアイドルがいません。,No idols owned.
-idolList.evolutionEmptyMessage,特訓可能なアイドルがいません。,No idols can be evolved. 
+idolList.evolutionEmptyMessage,特訓可能なアイドルがいません。,"No idols can be evolved. "
 idolList.memorialPieceStatus.pieceNum,＋%{num},＋%{num}
 idolList.leaveEditModeDialog.title,確認,Confirm
 idolList.leaveEditModeDialog.text,まだ%{editType}は確定していません\r選択状態を解除して移動しますか？,%{editType} has not been confirmed.\r\nDo you wish to deselect and exit?
 idolList.leaveEditModeDialog.tradeMoney,移籍,Transfer
 idolList.leaveEditModeDialog.tradeMemorialPiece,変換,Exchange
 gasha.closeAt,%{closeAt}まで,Until %{closeAt}
-gasha.redrawGashaNotice,確定するまで何度でも\n引き直すことができます,You can reroll infinitely\r\nuntil you confirm a roll. 
+gasha.redrawGashaNotice,確定するまで何度でも\n引き直すことができます,"You can reroll infinitely\r\nuntil you confirm a roll. "
 gasha.resultMessage,既に加入済みのアイドルは控室に送られます。,Idols you already have will be sent to the Waiting Room.
-gasha.tweetLayerMessage,ツイートしたいアイドルを選択してください,Please select the idol you wish to Tweet. 
+gasha.tweetLayerMessage,ツイートしたいアイドルを選択してください,"Please select the idol you wish to Tweet. "
 gasha.gashaText,%{quantity}回引く,%{quantity} pulls
 gasha.popTicketDesc,%{ticketName}を\r消費してガシャを%{quantity}回引きます。\rよろしいですか？,This will consume %{ticketName}\rand pull %{quantity} times.\rAre you sure?
 gasha.popJewelDesc,フェザージュエルを%{price}個消費して\rガシャを%{quantity}回引きます。\rよろしいですか？,This will consume %{price} Feather Jewels.\r\nGacha will be drawn %{quantity} times.\r\nAre you sure?
@@ -662,8 +646,8 @@ idolDetail.totalFan.idolName,【%{name}】累計ファン人数,【%{name}】Tot
 idolDetail.produceDeck.detailPop.title,プロデュースデッキアイドル詳細,Produce Idol Deck Details
 idolDetail.produceDeck.detailPop.noSkillName,未設定,Empty
 idolDetail.canNotTradeDialog.title,確認,Confirm
-idolDetail.canNotTradeDialog.isLocked,保護中のため移籍できません,Cannot transfer a locked idol. 
-idolDetail.canNotTradeDialog.isFesIdol,選択中のユニットにセット中のため移籍できません,Cannot transfer an idol currently in a unit. 
+idolDetail.canNotTradeDialog.isLocked,保護中のため移籍できません,"Cannot transfer a locked idol. "
+idolDetail.canNotTradeDialog.isFesIdol,選択中のユニットにセット中のため移籍できません,"Cannot transfer an idol currently in a unit. "
 idolDetail.tradeConfirmDialog.title,移籍確認,Confirm Transfer
 idolDetail.tradeConfirmDialog.comment.default,このフェスアイドルとはお別れすることになります。\r 移籍を確定してよろしいですか？,Parting with a fes idol.\r\nProceed with transfer?
 idolDetail.tradeConfirmDialog.comment.fesUnitMember,ユニットにセット中のアイドルとお別れすることになります。\r移籍を行うと、自動的にユニットから外れます。\r移籍を確定してもよろしいですか？,"Parting with an idol currently set in a unit.\rWhen transferred, the idol will be removed from the unit.\rAre you sure you wish to transfer?"
@@ -703,33 +687,20 @@ item.itemConfirm.warningMessage,%{itemName}の所持数が足りません,Not en
 item.itemResult.title,アイテム使用結果,Item Use Effect
 item.itemResult.effect,%{itemName}を使用して\r%{valueName}を%{gainValue}回復しました,Restored %{gainValue} %{valueName}\r\nusing %{itemName}
 item.fesTicketRecoverPop.title,フェス参加権回復,Recover Fes Entries
-item.maxStamina,スタミナがMAXのため、これ以上回復できません。,Stamina could not be recovered\r\n Since it is already at Max. 
+item.maxStamina,スタミナがMAXのため、これ以上回復できません。,"Stamina could not be recovered\r\n Since it is already at Max. "
 item.maxFesTicket,参加権がMAXのため、これ以上回復できません。,Entries can't be recovered since they are already at max.
-item.expiredItem,期限を過ぎたため、使用できません。,This cannot be used as it has expired. 
-item.recoveryItem.type.produce.valueName,スタミナ,Stamina 
+item.expiredItem,期限を過ぎたため、使用できません。,"This cannot be used as it has expired. "
+item.recoveryItem.type.produce.valueName,スタミナ,"Stamina "
 item.recoveryItem.type.fes.valueName,参加権,Entry
 jewel,フェザージュエル,Feather Jewels
 musicSelect.recommendTitle,おまかせ,Recommend
-musicSelect.recommendDescription,編成しているアイドルによって、ライブ中に流れる楽曲が変化します。\n同じユニットのアイドルを3人以上編成した状態でライブを行うと、\nそのユニット専用の楽曲が再生されます。\n\nまた、ユニット編成内で2人以上が特別な衣装を着用しているとライブ楽曲が\n固定されます。\n\n※詳細はヘルプ内「ライブ ＞ ライブ中の楽曲」よりご確認ください。,編成しているアイドルによって、ライブ中に流れる楽曲が変化します。\n同じユニットのアイドルを3人以上編成した状態でライブを行うと、\nそのユニット専用の楽曲が再生されます。\n\nまた、ユニット編成内で2人以上が特別な衣装を着用しているとライブ楽曲が\n固定されます。\n\n※詳細はヘルプ内「ライブ ＞ ライブ中の楽曲」よりご確認ください。
 musicSelect.salesLinkConfirmDialog.title,確認,Confirm
-musicSelect.salesLinkConfirmDialog.message,外部サイトへ接続します。\n楽曲配信情報サイトに移動してもよろしいですか？,外部サイトへ接続します。\n楽曲配信情報サイトに移動してもよろしいですか？
-native.specifiedCommercialTransaction.title,特定商取引法に基づく表示,特定商取引法に基づく表示
-native.specifiedCommercialTransaction.message1,本サービス内で提供するコンテンツに関する取引条件は\n下記のとおりです。\n\n■販売業者\n株式会社バンダイナムコエンターテインメント\n〒108-0014　東京都港区芝5-37-8\n\n■代表者\n代表取締役　　大下　聡\n\n■お問い合わせ先\n【バンダイナムコエンターテインメント サポートセンター】,本サービス内で提供するコンテンツに関する取引条件は\n下記のとおりです。\n\n■販売業者\n株式会社バンダイナムコエンターテインメント\n〒108-0014　東京都港区芝5-37-8\n\n■代表者\n代表取締役　　大下　聡\n\n■お問い合わせ先\n【バンダイナムコエンターテインメント サポートセンター】
 native.specifiedCommercialTransaction.messageMailAddress.beforeAddress,メールアドレス：,Mail Address:
 native.specifiedCommercialTransaction.messageMailAddress.address,idolmaster_sc_ip@net.bandai.co.jp,idolmaster_sc_ip@net.bandai.co.jp
-native.specifiedCommercialTransaction.message2,受付時間：10：00−17：00\n（土日祝日および弊社休業日を除く）\n弊社電話番号はお客様からのご要望に基づき遅滞なく電子メールにて通知いたします。\n弊社電話番号が必要なお客様は上記メールアドレスからお申し出ください。\n\n■商品の販売価格\nコンテンツごとに表示されます。\n\n■代金のお支払方法,受付時間：10：00−17：00\n（土日祝日および弊社休業日を除く）\n弊社電話番号はお客様からのご要望に基づき遅滞なく電子メールにて通知いたします。\n弊社電話番号が必要なお客様は上記メールアドレスからお申し出ください。\n\n■商品の販売価格\nコンテンツごとに表示されます。\n\n■代金のお支払方法
-native.specifiedCommercialTransaction.messageTermsOfPayment,弊社が別途定める決済方法によるお支払いとなります。,弊社が別途定める決済方法によるお支払いとなります。
-native.specifiedCommercialTransaction.message3,\n■代金のお支払時期\nコンテンツ購入時となります。\n\n■商品の引渡時期\nコンテンツは、お支払手続き完了後、直ちに提供いたします。\n\n■返品について\n商品の性質上、返品はお受けできません。\n\n■不具合について\nコンテンツの利用に支障をきたす瑕疵が発生した場合、当該瑕疵の修補または代替品の提供をいたします。\n\n■動作環境,\n■代金のお支払時期\nコンテンツ購入時となります。\n\n■商品の引渡時期\nコンテンツは、お支払手続き完了後、直ちに提供いたします。\n\n■返品について\n商品の性質上、返品はお受けできません。\n\n■不具合について\nコンテンツの利用に支障をきたす瑕疵が発生した場合、当該瑕疵の修補または代替品の提供をいたします。\n\n■動作環境
-native.specifiedCommercialTransaction.messageSystemRequirements.beforeLink,本サービスは必ず,本サービスは必ず
 native.specifiedCommercialTransaction.messageSystemRequirements.link,こちら,Here
-native.specifiedCommercialTransaction.messageSystemRequirements.afterLink,に記載の動作環境でご利用ください。,に記載の動作環境でご利用ください。
-native.specifiedCommercialTransaction.message4,なお、動作環境でご利用の場合も、お客様のご利用状況やご利用端末特有の要因により、本サービスが正常に動作しないことがあります。\n\n本サービスはインターネットに接続できる環境でご利用ください。なお、通信料はお客様のご負担となります。\n\n                                                                            以上,なお、動作環境でご利用の場合も、お客様のご利用状況やご利用端末特有の要因により、本サービスが正常に動作しないことがあります。\n\n本サービスはインターネットに接続できる環境でご利用ください。なお、通信料はお客様のご負担となります。\n\n                                                                            以上
 platformMenu.title,インフォメーション,Information
 popJoinRecommend.textInvitation,招待機能を利用するには、enzaメンバー登録が必要です。,"To use Invites, you must be an enza member."
-popJoinRecommend.textTicketEntry,チケット応募にはenzaに登録する必要があります。,チケット応募にはenzaに登録する必要があります。
 popPaymentLimitation.title,年齢別購入限度額,Age Purchase Limit
-popPaymentLimitation.description,アプリ専用通貨等の購入には\n年齢別に限度額が設定されています。,アプリ専用通貨等の購入には\n年齢別に限度額が設定されています。
-popPaymentLimitation.limitations,16歳未満　：　1ヶ月5、400円まで\r16歳～19歳　：　1ヶ月21、600円まで\r20歳以上　：　限度なし,16歳未満　：　1ヶ月5、400円まで\r16歳～19歳　：　1ヶ月21、600円まで\r20歳以上　：　限度なし
 present.headerTitle,プレゼント,Present
 present.noPresent.present,受け取れるプレゼントはありません,There are no presents to accept
 present.noPresent.history,受け取り済みのプレゼントはありません,You have not received any presents
@@ -755,7 +726,7 @@ filterPop.filter.friendship,絆,Bonds
 filterPop.filter.recoveryStamina,体力,Stamina
 filterPop.filter.recoveryTension,テンション,Tension
 filterPop.filter.avoidTrouble,トラブル,Trouble
-filterPop.filter.changeTrend,流行,Trend 
+filterPop.filter.changeTrend,流行,"Trend "
 filterPop.filter.navigation,ナビゲート,Navigate
 filterPop.filter.supportIdolsLottery,サポート,Support
 filterPop.filter.memoryPointUp,思い出,Memory
@@ -831,7 +802,6 @@ profile.pfRecommend,名前を変更するには、データ連携が必要です
 profile.error.ngWord,\n禁止ワードが含まれています,\r\nBanned word detected.
 profile.error.wordLength,\n入力文字数が不正です,\r\nNot enough characters.
 profile.commentEditDialog.title,自己紹介編集,Edit Introduction
-profile.commentEditDialog.commentDefault,よろしくお願いします,よろしくお願いします
 profile.commentEditDialog.textLengthCount,%{count}/20,%{count}/20
 profile.options.showUserName,プロデューサーネーム,Producer Name
 profile.options.showUserTitle,称号,Title
@@ -866,10 +836,6 @@ shop.shopItem.freeJewel,無償ジュエル,Free Jewel
 shop.shopItem.piece,ピース,Piece
 shop.shopItem.priceLabel,必要%{currencyName},%{currencyName} Req.
 shop.shopItem.disableText.lack,%{currencyName}不足,No %{currencyName}
-shop.salesItemText.2106,お一人様1つ限定！\n「1st Anniversary 10連ガシャチケット×1」に「SR特訓はづきさん（プロデュース）×1」と「ゴールドトレーニングチケット×20」がついてくる特別なパッケージです！,お一人様1つ限定！\n「1st Anniversary 10連ガシャチケット×1」に「SR特訓はづきさん（プロデュース）×1」と「ゴールドトレーニングチケット×20」がついてくる特別なパッケージです！
-shop.salesItemText.2107,お一人様1つ限定！\n「ユニット別10連ガシャチケット×3」や「SSR特訓はづきさん（プロデュース）×1」「SSR特訓はづきさん（サポート）×1」などが入った特別なパッケージです！,お一人様1つ限定！\n「ユニット別10連ガシャチケット×3」や「SSR特訓はづきさん（プロデュース）×1」「SSR特訓はづきさん（サポート）×1」などが入った特別なパッケージです！
-shop.salesItemText.2108,お一人様1つ限定！\n「10連ガシャチケット×1」に、好きなSSRアイドルを１人選べる「セレクションチケット」がついた、特別なパッケージです！,お一人様1つ限定！\n「10連ガシャチケット×1」に、好きなSSRアイドルを１人選べる「セレクションチケット」がついた、特別なパッケージです！
-shop.salesItemText.2109,お一人様1つ限定！\n「10連ガシャチケット×1」に、選択した好きなユニットからSSRアイドルを確率で獲得できる「ユニット別SSR確定ガシャチケット×1」がついた、特別なパッケージです！,お一人様1つ限定！\n「10連ガシャチケット×1」に、選択した好きなユニットからSSRアイドルを確率で獲得できる「ユニット別SSR確定ガシャチケット×1」がついた、特別なパッケージです！
 shop.salesItemDialog.remainingText1,あと,Remain
 shop.salesItemDialog.remainingText2,で販売終了,At end of sale
 shop.purchaseConfirmation.title,購入確認,Confirm Purchase
@@ -879,7 +845,7 @@ shop.purchaseConfirmation.notice.convertMerchandise,解放済みのコミュは�
 shop.purchaseConfirmation.notice.jewelMerchandise,無償フェザージュエルから先に消費されます,Free Feather Jewels will be consumed first
 shop.exchangeConfirmation.title,交換確認,Exchange Confirmation
 shop.exchangeConfirmation.message,%{exchangeItemName}を消費して\n以下のアイテムと交換しますか？,Exchange %{exchangeItemName}\r\nfor this item？
-shop.banaCoinShopNotice,バナコイン決済とクレジットカードかんたん決済が使用できます,BanaCoins and Credit Cards can be used. 
+shop.banaCoinShopNotice,バナコイン決済とクレジットカードかんたん決済が使用できます,"BanaCoins and Credit Cards can be used. "
 shop.purchaseError.purchaseCountOver,購入上限を超えています,Purchase limit exceeded
 shop.purchaseError.possessionCountOver,所持上限を超えています,Owned limit exceeded
 shop.purchaseError.moneyShortage,マニーが足りません,Not enough Money
@@ -907,11 +873,11 @@ skillBord.deleteSkillConfirmationTitle,スキル入れ替え確認,Confirm Skill
 skillBord.acquiredMessage,既に習得済みのスキルです。\r\n\r\nスキルポイントを消費せず、\r\nパネルの解放のみを行います。,This is a skill you have already learned.\r\n\r\nYou can unlock this skill\r\nwithout spending SP
 skillBord.produceAreaSkillList.title,%{produceTitle} 限定スキル,%{produceTitle} exclusive skill
 skin,衣装,Outfit
-skinExchange.headerTitle,衣装ショップ,Outfit Shop 
+skinExchange.headerTitle,衣装ショップ,"Outfit Shop "
 skinExchange.noMerchandiseNotice,交換できる衣装がありません。,There are no exchangeable outfits.
 skinExchange.shop.possessionMarkCaption,所持数,No. Owned
-skinDetail.plainOnlyNotice,衣装変更対象は私服衣装のみとなり、ライブ衣装は変更されません。,"This costume only changes the regular outfit, live outfit is not affected."
-skinDetail.concertOnlyNotice,衣装変更対象はライブ衣装のみとなり、私服衣装は変更されません。,"This costume only changes the live outfit, regular outfit is not affected."
+skinDetail.plainOnlyNotice,衣装変更対象は私服衣装のみとなり、\rライブ衣装は変更されません。,"This costume only changes the regular outfit,\r\nlive outfit is not affected."
+skinDetail.concertOnlyNotice,衣装変更対象はライブ衣装のみとなり、\r私服衣装は変更されません。,"This costume only changes the live outfit,\r\nregular outfit is not affected."
 skinKind.plain,私服衣装,Regular Outfit
 skinKind.concert,ライブ衣装,Live Outfit
 specialCommunication.confirmationTitle,スペシャルコミュ再生確認,Confirm Special Commu Playback
@@ -957,7 +923,7 @@ twitter.PINCodeDialog.textBoxDefaultComment,PINコード入力,Input PIN Code
 twitter.alreadyAuthenticatedDialog.title,確認,Confirm
 twitter.alreadyAuthenticatedDialog.description,既に連携済みです,Already linked
 twitter.authenticateFailedDialog.title,エラー,Error
-twitter.authenticateFailedDialog.description,PINコードの認証に失敗しました\n再度PINコードを取得してください,PIN Code authentication failed.\r\nPlease try getting the PIN Code again. 
+twitter.authenticateFailedDialog.description,PINコードの認証に失敗しました\n再度PINコードを取得してください,"PIN Code authentication failed.\r\nPlease try getting the PIN Code again. "
 twitter.illustrationSelectDialog.title,イラスト選択,Illustration Selection
 twitter.illustrationSelectDialog.description,どちらのイラストを使用しますか？,Which Illustration would you like to use?
 twitter.illustrationSelectDialog.illustrationType.card,私服衣装,Regular Outfit
@@ -965,13 +931,7 @@ twitter.illustrationSelectDialog.illustrationType.fesCard,ライブ衣装,Live O
 twitter.postDialog.title,Twitter投稿,Twitter Post
 twitter.postDialog.authenticatingAccount,%{screenName} で認証中,Authenticating with %{screenName}
 twitter.postDialog.textBoxDefaultComment,テキスト入力,Input Text
-twitter.postDialog.description,イラストと上記の文章を含めてTwitterに投稿されます,イラストと上記の文章を含めてTwitterに投稿されます
-twitter.postDialog.businessCardDescription,各種画像と上記の文章を含めてTwitterに投稿されます,各種画像と上記の文章を含めてTwitterに投稿されます
 twitter.postDialog.textLengthCount,%{count}/140,%{count}/140
-twitter.postDialog.staticComment.favoriteIdol,魅力たっぷりのアイドルをプロデュースしてみよう！担当はこのアイドル！,魅力たっぷりのアイドルをプロデュースしてみよう！担当はこのアイドル！
-twitter.postDialog.staticComment.gashaResult,%{idolName}\nに出会ったよ！とっても素敵なアイドル！,%{idolName}\nに出会ったよ！とっても素敵なアイドル！
-twitter.postDialog.staticComment.businessCard,よろしくお願いします。\n#シャニマス名刺,よろしくお願いします。\n#シャニマス名刺
-twitter.postDialog.staticHashTag,#シャニマス #idolmaster,#シャニマス #idolmaster
 twitter.tweetSuccessDialog.title,投稿完了,Complete Post
 twitter.tweetSuccessDialog.description,投稿が完了しました,Post has been completed.
 twitter.tweetFailedDialog.title,エラー,Error
@@ -984,8 +944,8 @@ workActivityTop.motivationLevel,モチベーションボーナス %{motivationLe
 workActivityTop.createItemTitle,お手製差し入れ作成,Create Handmade Goods
 workActivityTop.createItemResultTitle,作成結果,Creation Result
 workActivityTop.purchaseSlotDescription,営業枠を１つ解放します\nよろしいですか？,This will unlock one job slot\n\r Are you sure?
-workActivityTop.purchaseBilledOnlyNotice,有償フェザージュエルでのみ購入可能,Available only with Paid Jewels. 
-workActivityTop.possessedJewelShortMessage,所持フェザージュエルが不足しています,Not enough Feather Jewels. 
+workActivityTop.purchaseBilledOnlyNotice,有償フェザージュエルでのみ購入可能,"Available only with Paid Jewels. "
+workActivityTop.possessedJewelShortMessage,所持フェザージュエルが不足しています,"Not enough Feather Jewels. "
 workActivityReady.startDialogTitle,営業開始確認,Confirm Job Start
 workActivityReady.motivationLevel,モチベーションボーナス %{motivationLevel},Motivation Bonus %{motivationLevel}
 workActivityReady.motivationBonusDetail,獲得経験値とファン数が%{bonusRate}倍,%{bonusRate}x Experience and Fan gain
@@ -1002,11 +962,10 @@ individualRanking.popup.rewardBorder,%{start}位,%{start} Rank
 individualRanking.popup.rewardBorderRange,%{start}位〜%{end}位,%{start} Rank〜%{end} Rank
 individualRanking.popup.itemNameNum,%{type} ×%{num},%{type} ×%{num}
 individualRanking.accumulatedPresentListPop.title,累計ファン数達成報酬一覧,Total Fan Count Reward List
-individualRanking.accumulatedPresentListPop.needFan,%{fan} 人,%{fan} 
+individualRanking.accumulatedPresentListPop.needFan,%{fan} 人,"%{fan} "
 individualRanking.accumulatedPresentGetPopup.title,累計ファン数達成報酬,Total Fan Count Reward
 individualRanking.accumulatedPresentGetPopup.text,以下のアイテムがプレゼントBOXに送られました,Rewards sent to the Gift Box
 individualRanking.characterRankingOutOfTermPop.title,集計期間外,Outside Result Period
-individualRanking.characterRankingOutOfTermPop.text,現在は\n「%{name}」\nのランキング集計期間外です\n\n集計期間外にプロデュースや営業を達成しても\nイベントランキングのファン数には加算されません,現在は\n「%{name}」\nのランキング集計期間外です\n\n集計期間外にプロデュースや営業を達成しても\nイベントランキングのファン数には加算されません
 staffItemPointSimple,シール,Sticker
 trust.rewardPop.innerLabel,信頼度はすべてのプロデュースアイドルで共通となります。,Trust Level is shared among all Produce Idol cards.
 trust.rewardPop.level,信頼度\rLv.%{level},Trust\r\nLv.%{level}
@@ -1032,7 +991,7 @@ gasha.ssrText,SSR,SSR
 gasha.srText,SR,SR
 gasha.rText,R,R
 gasha.scoutGasha.ticketCount,x%{count},x%{count}
-header.eventShop,イベントショップ,Event Shop 
+header.eventShop,イベントショップ,"Event Shop "
 mission.missionCountMessage,%{clearedMissionLen}/%{missionLen},%{clearedMissionLen}/%{missionLen}
 mission.gaugeNumberMessage,%{progress}/%{progressMax},%{progress}/%{progressMax}
 option.volumeTitle.bgm,BGM,BGM
@@ -1074,7 +1033,6 @@ shop.purchasableText.noLimit,%{purchasedNum}/  ー,%{purchasedNum}/  ー
 shop.purchasableText.noLimitShort,/  ー,/  ー
 training.levelLabel,Lv.,Lv.
 training.selectedNum,x%{num},x%{num}
-trend.txtFan,%{count}人,%{count}人
 tutorial.skipPop.warning2,TIPS,TIPS
 twitter.postDialog.staticURL,https://go.enza.fun/IddpjY,https://go.enza.fun/IddpjY
 workActivityResult.totalFan.count,%{count}人,%{count}
@@ -1102,10 +1060,8 @@ gasha.campaignGashaSubtitleIdol,キャンペーンガシャの提供アイドル
 gasha.stepupTimes.step3,%{times}連ガシャ,%{times} Step Gacha
 gasha.stepupTimes.step4,%{times}連,Step %{times}
 idolPieceSimple,ピース,Piece
-invitation.tweetComments.text,アイドルマスターシャイニーカラーズ\rこの招待リンクからゲームを始めると１回ガシャチケットもらえる！,アイドルマスターシャイニーカラーズ\rこの招待リンクからゲームを始めると１回ガシャチケットもらえる！
 invitation.tweetComments.hashTag,シャニマス、idolmaster,"シャニマス,idolmaster"
 billedJewel,有償フェザージュエル,Paid Feather Jewel
-shop.salesItemText.2137,お一人様1つ限定！\n「初夏の晴れやか記念10連ガシャチケット×1」に「初夏の晴れやか記念P-SRアイドル確定ガシャチケット×1」がついたお得なパッケージです！,お一人様1つ限定！\n「初夏の晴れやか記念10連ガシャチケット×1」に「初夏の晴れやか記念P-SRアイドル確定ガシャチケット×1」がついたお得なパッケージです！
 shop.exchangeCount,交換数,Exchange #
 shop.purchaseCount,購入数,Buy #
 shop.exchangeLimit,交換上限,Limit
@@ -1116,7 +1072,7 @@ shop.purchasedCountLabelText.gameEvent.fes_event_point,フェスP,FesP
 shop.purchasedCountLabelText.gameEvent.box_event_point,ボックスP,BoxP
 shop.purchasedCountLabelText.gameEvent.ranking_event_point,ランキングP,RankingP
 shop.smallTabTitles.money.gashaTicket,ガシャチケット,Gacha Ticket
-shop.smallTabTitles.money.produceItem,プロデュースアイテム,Produce Item 
+shop.smallTabTitles.money.produceItem,プロデュースアイテム,"Produce Item "
 shop.smallTabTitles.money.enhancementItem,トレーニングチケット,Training Ticket
 shop.smallTabTitles.money.recoveryItem,回復アイテム,Recovery Item
 shop.smallTabTitles.money.others,その他,Other
@@ -1136,14 +1092,14 @@ raidConcert.sharedPassiveSkillDialog.title,発動中のパッシブスキル,Pas
 raidConcert.chain.appealCommentRegExp,(?:[a-zA-Z＆]+[0-9.～〜最大]+倍|思い出)アピール,(?:[a-zA-Z＆]+[0-9.～〜Max]+X|Memory)Appeal
 raidConcert.chain.unsupportedSkill,チェイン対象外,Can't be Chained
 raidTop.announce.defaultMessages.opening,ステージを選んでコラボフェスに参加してください,Please select a stage to participate in a Collab Fes.
-raidTop.announce.defaultMessages.closed,コラボフェス期間は終了しました,The Collab Fes period has ended. 
+raidTop.announce.defaultMessages.closed,コラボフェス期間は終了しました,"The Collab Fes period has ended. "
 raidTop.header.closeDate,開催期間 %{closeAt}まで,Open until %{closeAt}
-raidTop.passShortageDialog.title,コラボフェスパス,Collab Fes Pass 
+raidTop.passShortageDialog.title,コラボフェスパス,"Collab Fes Pass "
 raidTop.passShortageDialog.text,コラボフェスパスが不足しています,Not enough Collab Fes passes
 raidTop.resumeDialog.title,コラボフェス,Collab Fes
 raidTop.resumeDialog.text,進行中のフェスがあります。\nフェスを再開しますか？,A Fes is in progress.\r\nRestart Fes?
 raidTop.terminateDialog.title,コラボフェス,Collab Fes
-raidTop.terminateDialog.text,進行中のフェスを終了します。,End the Fes in progress. 
+raidTop.terminateDialog.text,進行中のフェスを終了します。,"End the Fes in progress. "
 raidTop.terminateDialog.textWarning,コラボフェスパスは返却されません,Collab Fes Pass could not be returned.
 raidTop.guestedConcertHistoryDialog.title,活躍速報,Activity Report
 raidTop.guestedConcertHistoryDialog.description,以下のライブで活躍しました,Participated in these Lives
@@ -1183,133 +1139,39 @@ characterBirthday.characterBirthdayListPop.month,月,Month
 characterBirthday.characterBirthdayListPop.title,誕生日確認,Confirm Birthday
 characterBirthday.givePresentDialog.text,自然回復の上限を超えて回復でき、\n誕生日ミニコミュが解放されます,"You can store above the max limit,\nand the birthday mini commu will be unlocked."
 characterBirthday.specialCommunicationDialog.txtNotice,「あとで再生」を選んだ場合、\n期間中誕生日特設ページで再度この確認が表示されます。,"If you select 「Play Later」,\nthis popup will appear again on the\nbirthday page."
-errorDialog.closedText,期間は終了しました,This has ended. 
+errorDialog.closedText,期間は終了しました,"This has ended. "
 errorDialog.eventClosedTitle,イベント期間外,Event Over
 errorDialog.expiredProduceItem,アイテムの使用期限が終了したため\n持ち込むことができませんでした\n\n再度アイテムを選択し直してください,"This item has expired,\nso it could not be selected.\nPlease select items again."
 errorDialog.shopClosedTitle,購入期間外,Shop Closed
 extraCampaign.application.announceTime,yyyy/mm/dd HH:MM,yyyy/mm/dd HH:MM
 extraCampaign.application.announceTimeLabel,当選発表,Results
 extraCampaign.application.applicationAgreementDialog.body.heading,「アイドルマスター シャイニーカラーズ」\rリアルステージイベント『283プロダクション プロデューサー感謝祭』\rステージ観覧応募について,"About ""THE IDOLM@STER Shiny Colors"" Real Stage Event ""283 Production Thanksgiving Festival"" Viewing Application"
-extraCampaign.application.applicationAgreementDialog.body.inquiry.descriptions.after,なお、抽選結果に関する個別のお問い合わせにはお答えしかねます。,なお、抽選結果に関する個別のお問い合わせにはお答えしかねます。
-extraCampaign.application.applicationAgreementDialog.body.inquiry.descriptions.before,下記よりお問い合わせください。,下記よりお問い合わせください。
 extraCampaign.application.applicationAgreementDialog.body.inquiry.title,お問い合わせ,Inquiry
-extraCampaign.application.applicationAgreementDialog.body.items.1.descriptions.1,・リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』ステージ観覧応募（以下、本応募企画といいます）は株式会社バンダイナムコエンターテインメント（以下、当社といいます）が配信するenza対応ゲーム「アイドルマスター シャイニーカラーズ」（以下、本ゲームといいます）に関連して、以下に掲げる応募条件を満たして応募していただいたお客様の内、抽選で1、515名様を、リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』（以下、本イベントといいます）へご招待する応募企画となります。,・リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』ステージ観覧応募（以下、本応募企画といいます）は株式会社バンダイナムコエンターテインメント（以下、当社といいます）が配信するenza対応ゲーム「アイドルマスター シャイニーカラーズ」（以下、本ゲームといいます）に関連して、以下に掲げる応募条件を満たして応募していただいたお客様の内、抽選で1、515名様を、リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』（以下、本イベントといいます）へご招待する応募企画となります。
-extraCampaign.application.applicationAgreementDialog.body.items.1.descriptions.2,・本応募企画は当社が実施するものであり、本ゲームを配信するストアの運営会社はその実施に関与していません。,・本応募企画は当社が実施するものであり、本ゲームを配信するストアの運営会社はその実施に関与していません。
-extraCampaign.application.applicationAgreementDialog.body.items.1.descriptions.3,・本イベントの性質上、本応募企画終了時点で満12歳に満たないお客様はご応募することが出来ません。予めご了承ください。,・本イベントの性質上、本応募企画終了時点で満12歳に満たないお客様はご応募することが出来ません。予めご了承ください。
 extraCampaign.application.applicationAgreementDialog.body.items.1.title,概要,Summary
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.1,A賞：リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』観覧席へのご招待：1、515名様,A賞：リアルステージイベント『283プロダクション プロデューサー感謝祭 ～1.5 Anniversary Festival!!～』観覧席へのご招待：1、515名様
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.2,※本イベントの概要は以下となります。,※本イベントの概要は以下となります。
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.3,日時：2019年10月27日（日）開場17:00 / 開演18:00 （予定）,日時：2019年10月27日（日）開場17:00 / 開演18:00 （予定）
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.4,場所：森のホール21（松戸市文化会館）,場所：森のホール21（松戸市文化会館）
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.5,※その他、詳細な本イベントの実施概要は本ゲーム内より遷移できる本イベント特設ページか、本イベント特設サイトをご確認ください。\r,※その他、詳細な本イベントの実施概要は本ゲーム内より遷移できる本イベント特設ページか、本イベント特設サイトをご確認ください。\r
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.6,B賞：ゲーム内アイテム『1.5 Anniversary P-SSRセレクションチケット×１』：100名様,B賞：ゲーム内アイテム『1.5 Anniversary P-SSRセレクションチケット×１』：100名様
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.7,※A賞とB賞は重複して当選いたしません。,※A賞とB賞は重複して当選いたしません。
-extraCampaign.application.applicationAgreementDialog.body.items.2.descriptions.8,※A賞とB賞どちらも応募していた場合でも、A賞に当選した時点でB賞の当選資格を失いますのでご了承ください。,※A賞とB賞どちらも応募していた場合でも、A賞に当選した時点でB賞の当選資格を失いますのでご了承ください。
 extraCampaign.application.applicationAgreementDialog.body.items.2.title,プレゼントの内容,Present's Contents
-extraCampaign.application.applicationAgreementDialog.body.items.3.descriptions.1,2019年7月31日(水)15：00～2019年8月31日(土)23：59まで,2019年7月31日(水)15：00～2019年8月31日(土)23：59まで
-extraCampaign.application.applicationAgreementDialog.body.items.3.descriptions.2,※応募期間終了後、応募先の変更はできませんのでご了承ください。,※応募期間終了後、応募先の変更はできませんのでご了承ください。
 extraCampaign.application.applicationAgreementDialog.body.items.3.title,応募期間,Entry Period
 extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.1,■応募資格,■ Qualification Requirement
 extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.10,■応募口数について,■ About Number of Entries
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.11,・本応募企画において応募可能な応募口数は、本ゲーム内にて2019年7月31日(水)15:00～2019年8月31日(土)14：59まで開催される本イベント特設ページでの配布、および対象のアイテムパックに付属する応募券の累計獲得数に応じて変動いたします。,・本応募企画において応募可能な応募口数は、本ゲーム内にて2019年7月31日(水)15:00～2019年8月31日(土)14：59まで開催される本イベント特設ページでの配布、および対象のアイテムパックに付属する応募券の累計獲得数に応じて変動いたします。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.12,・応募券1枚につきA賞もしくはB賞に1口ご応募いただけます。,・応募券1枚につきA賞もしくはB賞に1口ご応募いただけます。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.13,・応募券の獲得方法等、詳細事項は本ゲーム内におけるお知らせをご確認ください。,・応募券の獲得方法等、詳細事項は本ゲーム内におけるお知らせをご確認ください。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.14,・応募券の獲得数および応募口数は、本ゲーム内マイページより遷移いただける本イベント特設ページよりご確認いただけます。,・応募券の獲得数および応募口数は、本ゲーム内マイページより遷移いただける本イベント特設ページよりご確認いただけます。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.2,本応募企画は以下に掲げる要件を満たすお客様のみ応募可能です。,本応募企画は以下に掲げる要件を満たすお客様のみ応募可能です。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.3,・本応募企画終了時点で日本国内に在住されていること。,・本応募企画終了時点で日本国内に在住されていること。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.4,・本規約記載の各事項にご同意いただけること。\r,・本規約記載の各事項にご同意いただけること。\r
 extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.5,■応募方法,■Application Process
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.6,①、本ゲーム内において、本ゲーム内マイページより遷移できる本イベント特設ページから受取もしくは対象のアイテムパックの購入により「1.5 Anniversary特別応募券（以下、応募券といいます）」を入手いただき、特設ページよりA賞もしくはB賞にご応募ください。ご応募先は、お持ちの応募券1枚ごとにそれぞれお選びいただけます。お客様が任意で選択をしない限り、応募券はA賞に設定されておりますので、B賞を希望される場合は必ずご自身でご応募先を変更していただくようお願いいたします。\r,①、本ゲーム内において、本ゲーム内マイページより遷移できる本イベント特設ページから受取もしくは対象のアイテムパックの購入により「1.5 Anniversary特別応募券（以下、応募券といいます）」を入手いただき、特設ページよりA賞もしくはB賞にご応募ください。ご応募先は、お持ちの応募券1枚ごとにそれぞれお選びいただけます。お客様が任意で選択をしない限り、応募券はA賞に設定されておりますので、B賞を希望される場合は必ずご自身でご応募先を変更していただくようお願いいたします。\r
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.7,②、2019年8月31日（土）23：59の応募締め切り時点で、お持ちの応募券それぞれに設定されている応募先に、自動的に応募されます。,②、2019年8月31日（土）23：59の応募締め切り時点で、お持ちの応募券それぞれに設定されている応募先に、自動的に応募されます。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.8,※①において応募される際、後述する基準にしたがい、応募可能な口数が変動いたします。,※①において応募される際、後述する基準にしたがい、応募可能な口数が変動いたします。
-extraCampaign.application.applicationAgreementDialog.body.items.4.descriptions.9,※②の応募完了時、応募規約に同意したものとみなします。\r,※②の応募完了時、応募規約に同意したものとみなします。\r
 extraCampaign.application.applicationAgreementDialog.body.items.4.title,応募について,Regarding the Application
 extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.1,■応募・当選について,■About the Application and Selection
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.10,・当選された権利の譲渡や転売等は禁止いたします。譲渡・転売等を目的とした応募であると判明した場合、又はお客様が応募に際し、不正行為等を行ったと弊社が判断した場合、当該応募は抽選対象外となります。また、当選発表後に当選した権利の譲渡、転売等が発覚した場合、当選は無効とし、当日のご入場をお断りさせていただきます。予めご了承ください。,・当選された権利の譲渡や転売等は禁止いたします。譲渡・転売等を目的とした応募であると判明した場合、又はお客様が応募に際し、不正行為等を行ったと弊社が判断した場合、当該応募は抽選対象外となります。また、当選発表後に当選した権利の譲渡、転売等が発覚した場合、当選は無効とし、当日のご入場をお断りさせていただきます。予めご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.11,・応募に際してのパケット料金などの通信料はお客様のご負担となります。,・応募に際してのパケット料金などの通信料はお客様のご負担となります。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.12,・本応募企画は、予告なく変更または終了する場合がございます。\r,・本応募企画は、予告なく変更または終了する場合がございます。\r
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.13,■当選後の本イベントへの参加権利確定に関する諸注意,■当選後の本イベントへの参加権利確定に関する諸注意
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.14,・ご当選されたお客様は、本イベントへの参加権確定のため、当選通知より遷移できるバンダイナムコIDお客様情報入力フォームより、本イベント入場時のご本人様確認に用いる情報（以下、お客様情報といいます）の登録が必要となります。登録期限までに登録いただけない場合、お客様の当選資格は無効となり、本イベントにご参加いただくことはできません。,・ご当選されたお客様は、本イベントへの参加権確定のため、当選通知より遷移できるバンダイナムコIDお客様情報入力フォームより、本イベント入場時のご本人様確認に用いる情報（以下、お客様情報といいます）の登録が必要となります。登録期限までに登録いただけない場合、お客様の当選資格は無効となり、本イベントにご参加いただくことはできません。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.15,・なお、上記入力フォームよりお客様情報を入力される際には、ご自身名義のメールアドレスを用いて「バンダイナムコID」及び「Side-876 倶楽部」への会員登録を行っていただく必要がございます。,・なお、上記入力フォームよりお客様情報を入力される際には、ご自身名義のメールアドレスを用いて「バンダイナムコID」及び「Side-876 倶楽部」への会員登録を行っていただく必要がございます。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.16,・「バンダイナムコID」及び「Side-876 倶楽部」へは無料で会員登録いただけます。,・「バンダイナムコID」及び「Side-876 倶楽部」へは無料で会員登録いただけます。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.17,・既に「バンダイナムコID」及び「Side-876 倶楽部」への会員登録を行っているお客様は、再度会員登録を実施いただく必要はございません。,・既に「バンダイナムコID」及び「Side-876 倶楽部」への会員登録を行っているお客様は、再度会員登録を実施いただく必要はございません。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.18,・お客様情報をご登録いただいた後、「バンダイナムコID」及び「Side-876 倶楽部」への会員登録の際にご登録いただいたメールアドレス宛に、本イベント当日のご本人様確認に用いるメール（以下、当日確認用メールといいます）をお送りします。,・お客様情報をご登録いただいた後、「バンダイナムコID」及び「Side-876 倶楽部」への会員登録の際にご登録いただいたメールアドレス宛に、本イベント当日のご本人様確認に用いるメール（以下、当日確認用メールといいます）をお送りします。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.19,・登録完了後にお客様情報を変更することはできません。,・登録完了後にお客様情報を変更することはできません。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.2,・お客様が未成年者の場合、法定代理人（親権者等）の同意を得てから本応募企画にご参加ください。,・お客様が未成年者の場合、法定代理人（親権者等）の同意を得てから本応募企画にご参加ください。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.20,・お客様情報の不備またはお客様の都合により当日確認用メールをお届けできない場合、本応募企画の当選は無効となりこの場合でも本イベントにご参加いただくことはできません。,・お客様情報の不備またはお客様の都合により当日確認用メールをお届けできない場合、本応募企画の当選は無効となりこの場合でも本イベントにご参加いただくことはできません。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.21,・ご登録のメールアドレスにて、ドメイン指定受信を設定されている場合、【@bnlc-e.jp】からの受信許可の設定をお願いいたします。,・ご登録のメールアドレスにて、ドメイン指定受信を設定されている場合、【@bnlc-e.jp】からの受信許可の設定をお願いいたします。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.22,・お客様のメールの設定によっては、迷惑メールフォルダに当選通知メールが受信される場合がございます。もし受信が確認できない場合など、迷惑メールフォルダも併せてご確認ください。,・お客様のメールの設定によっては、迷惑メールフォルダに当選通知メールが受信される場合がございます。もし受信が確認できない場合など、迷惑メールフォルダも併せてご確認ください。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.3,・本応募企画は日本国内に在住されているお客様を対象としています。,・本応募企画は日本国内に在住されているお客様を対象としています。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.4,・本応募企画のご当選者様発表は、抽選終了後、本イベント特設ページにて当選通知をお送りする形式で代えさせていただきます。,・本応募企画のご当選者様発表は、抽選終了後、本イベント特設ページにて当選通知をお送りする形式で代えさせていただきます。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.5,・当選通知は2019年9月上旬を予定しておりますが、都合により多少遅れる可能性がございます。予めご了承ください。,・当選通知は2019年9月上旬を予定しておりますが、都合により多少遅れる可能性がございます。予めご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.6,・本イベントの詳細事項につきましては、ゲーム内での当選通知後、お客様情報入力時に必要となる「バンダイナムコID」及び「Side-876 倶楽部」への会員登録の際にご登録いただいたメールアドレス宛に、メールにてお知らせさせていただきます。,・本イベントの詳細事項につきましては、ゲーム内での当選通知後、お客様情報入力時に必要となる「バンダイナムコID」及び「Side-876 倶楽部」への会員登録の際にご登録いただいたメールアドレス宛に、メールにてお知らせさせていただきます。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.7,・複数の本ゲームアカウントを利用して本応募企画に応募した場合、お客様は当選資格を失います。,・複数の本ゲームアカウントを利用して本応募企画に応募した場合、お客様は当選資格を失います。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.8,・ご登録内容に不備がある場合は、本応募企画へのご応募は無効となりますのでご注意ください。,・ご登録内容に不備がある場合は、本応募企画へのご応募は無効となりますのでご注意ください。
-extraCampaign.application.applicationAgreementDialog.body.items.5.descriptions.9,・当選通知が届いた場合でも、本イベントへのご入場時、本応募規約への違反等の事由により、応募資格を満たさないことが確認された場合、入場をお断りさせていただく場合がございます。,・当選通知が届いた場合でも、本イベントへのご入場時、本応募規約への違反等の事由により、応募資格を満たさないことが確認された場合、入場をお断りさせていただく場合がございます。
-extraCampaign.application.applicationAgreementDialog.body.items.5.title,本応募企画に関する注意事項,本応募企画に関する注意事項
 extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.1,■イベント当日の本人確認について,■About Confirming Identity at the day of Event
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.10,運転免許証 / パスポート / 顔写真付きマイナンバーカード / 顔写真付き住民基本台帳カード / 顔写真付き学生証 / 顔写真付き社員証 / 顔写真付き健康保険被保険者証 / その他公的機関が発行した顔写真付き身分証明書,運転免許証 / パスポート / 顔写真付きマイナンバーカード / 顔写真付き住民基本台帳カード / 顔写真付き学生証 / 顔写真付き社員証 / 顔写真付き健康保険被保険者証 / その他公的機関が発行した顔写真付き身分証明書
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.11,・お名前が確認できる身分証明書に該当する書類は以下のいずれかになります。,・お名前が確認できる身分証明書に該当する書類は以下のいずれかになります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.12,学生証 / 社員証 / 住民基本台帳カード / 健康保険被保険者証 / 住民票の写し / 母子健康手帳 / 年金手帳,学生証 / 社員証 / 住民基本台帳カード / 健康保険被保険者証 / 住民票の写し / 母子健康手帳 / 年金手帳
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.13,・コピーした身分証明書、有効期限切れの身分証明書、クレジットカード、定期券、診察券、ポイントカード、公共料金払込票、マイナンバー通知カード等は有効な身分証明書には該当しません。\r,・コピーした身分証明書、有効期限切れの身分証明書、クレジットカード、定期券、診察券、ポイントカード、公共料金払込票、マイナンバー通知カード等は有効な身分証明書には該当しません。\r
 extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.14,■その他イベントについて,■Regarding Other Events
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.15,・本イベントにおきましては、フラワースタンド等の祝花を受け付けさせていただく予定です。詳細は追ってご案内いたします。,・本イベントにおきましては、フラワースタンド等の祝花を受け付けさせていただく予定です。詳細は追ってご案内いたします。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.16,・座席は当日確認用メールにてご案内いたします。,・座席は当日確認用メールにてご案内いたします。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.17,・座席の指定はできません。また、座席位置は会場内からランダムに抽選させていただきます。,・座席の指定はできません。また、座席位置は会場内からランダムに抽選させていただきます。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.18,・イベント会場の都合上、座席によってはご着席いただいた状態でご観覧いただきます。予めご了承ください。,・イベント会場の都合上、座席によってはご着席いただいた状態でご観覧いただきます。予めご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.19,・座席位置によっては一部見えづらい場所もございます。予めご了承ください。,・座席位置によっては一部見えづらい場所もございます。予めご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.2,本イベント当日は受付の混雑が予想されるため、開場時間前に本人確認を実施致します。当選されたお客様ごとに受付時間が異なりますのでご注意ください。受付時間および受付場所については当日確認用メールをご確認ください。,本イベント当日は受付の混雑が予想されるため、開場時間前に本人確認を実施致します。当選されたお客様ごとに受付時間が異なりますのでご注意ください。受付時間および受付場所については当日確認用メールをご確認ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.20,・座席位置によって、見切れの度合いは異なりますのでご注意ください。,・座席位置によって、見切れの度合いは異なりますのでご注意ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.21,・イベント会場までの交通費、宿泊費その他のイベント参加にかかる費用は、お客様の自己負担となります。,・イベント会場までの交通費、宿泊費その他のイベント参加にかかる費用は、お客様の自己負担となります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.22,・イベントの前日及び深夜からのご来場はご遠慮ください。,・イベントの前日及び深夜からのご来場はご遠慮ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.23,・会場には駐車、駐輪を行えるスペースはございません。ご来場の際は公共の交通機関をご利用ください。,・会場には駐車、駐輪を行えるスペースはございません。ご来場の際は公共の交通機関をご利用ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.24,・会場および会場近辺には喫煙所はございませんのでご了承ください。,・会場および会場近辺には喫煙所はございませんのでご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.25,・会場内外で発生した事故、盗難その他のトラブル等について、弊社は一切責任を負いません。,・会場内外で発生した事故、盗難その他のトラブル等について、弊社は一切責任を負いません。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.26,・お客様が法令違反行為、第三者の権利を侵害する行為、その他弊社が不適当と判断する行為をした場合には、イベント参加の取消、会場からの排除、その他の弊社が適切と判断する対応をすることがあります。,・お客様が法令違反行為、第三者の権利を侵害する行為、その他弊社が不適当と判断する行為をした場合には、イベント参加の取消、会場からの排除、その他の弊社が適切と判断する対応をすることがあります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.27,・イベント会場において、無許可での撮影または録音はかたくお断りいたします。,・イベント会場において、無許可での撮影または録音はかたくお断りいたします。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.28,・弊社が運営するサイトや各種報道媒体を通じて公開されるイベント映像または画像に、イベントに参加したお客様の肖像が映り込む場合があります。,・弊社が運営するサイトや各種報道媒体を通じて公開されるイベント映像または画像に、イベントに参加したお客様の肖像が映り込む場合があります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.29,・イベント当日の物販はございません。,・イベント当日の物販はございません。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.3,開場前受付：13:00～14:00／15:00～16:00（予定）,開場前受付：13:00～14:00／15:00～16:00（予定）
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.30,・イベントを予告なく変更または中止する場合があります。,・イベントを予告なく変更または中止する場合があります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.4,当選されたお客様は本イベント当日、以下を必ずお持ちください。,当選されたお客様は本イベント当日、以下を必ずお持ちください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.5,※万が一、ご持参いただけない場合は、観覧席エリアへのご入場をお断りさせていただきます。予めご了承ください。,※万が一、ご持参いただけない場合は、観覧席エリアへのご入場をお断りさせていただきます。予めご了承ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.6,【当日ご持参いただきたいもの】,【当日ご持参いただきたいもの】
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.7,ご本人様確認のため､当日確認用メール及びお名前が確認できる身分証明書(顔写真付きの身分証明書であれば1点、お持ちでない場合は、お名前が確認できる身分証明書2点のご提示をいただきます)を本イベント受付にて確認させていただきますので必ずご持参ください。,ご本人様確認のため､当日確認用メール及びお名前が確認できる身分証明書(顔写真付きの身分証明書であれば1点、お持ちでない場合は、お名前が確認できる身分証明書2点のご提示をいただきます)を本イベント受付にて確認させていただきますので必ずご持参ください。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.8,なお、顔写真付きの身分証明書内のお写真とご当選者様の容姿が著しく異なる場合、ご入場いただけない場合がございます。,なお、顔写真付きの身分証明書内のお写真とご当選者様の容姿が著しく異なる場合、ご入場いただけない場合がございます。
-extraCampaign.application.applicationAgreementDialog.body.items.6.descriptions.9,・顔写真付きの身分証明書に該当する書類は以下のいずれかになります。,・顔写真付きの身分証明書に該当する書類は以下のいずれかになります。
-extraCampaign.application.applicationAgreementDialog.body.items.6.title,本イベントに関する注意事項,本イベントに関する注意事項
 extraCampaign.application.applicationAgreementDialog.title,応募規約,Entry Agreement
-extraCampaign.application.applyErrorDialog.text,応募期間が終了しているため\r応募できませんでした,応募期間が終了しているため\r応募できませんでした
 extraCampaign.application.applyErrorDialog.title,応募エラー,Entry Error
-extraCampaign.application.applyResultDialog.comment,応募券の使用先設定を保存しました\r\r抽選は応募期間終了時点での内容で処理されます,応募券の使用先設定を保存しました\r\r抽選は応募期間終了時点での内容で処理されます
-extraCampaign.application.applyResultDialog.notice,応募期間中はいつでも\r何度でも応募先を変更することができます,応募期間中はいつでも\r何度でも応募先を変更することができます
 extraCampaign.application.applyResultDialog.title,応募設定完了,Application Complete
 extraCampaign.application.applyTimeLimit,yyyy/mm/dd HH:MMまで,yyyy/mm/dd HH:MM
 extraCampaign.application.applyTimeLimitLabel,応募期間,Application Period
-extraCampaign.application.heading,応募券の使用先を選んでください,応募券の使用先を選んでください
-extraCampaign.application.notice,必ず応募規約をお読みいただき\r内容に同意した上でご応募ください,必ず応募規約をお読みいただき\r内容に同意した上でご応募ください
 extraCampaign.application.possessionTicketCountLabel,獲得数,Tickets
-extraCampaign.application.receivTimeOverNotice,受け取り期間終了,受け取り期間終了
-extraCampaign.application.receiveTicketsErrorDialog.text,受取期間が終了しているため\r応募券を受け取れませんでした,受取期間が終了しているため\r応募券を受け取れませんでした
-extraCampaign.application.receiveTicketsErrorDialog.title,応募券受け取りエラー,応募券受け取りエラー
-extraCampaign.application.receiveTicketsResultDialog.text,%{ticketName}を\r%{ticketCount}枚獲得しました,%{ticketName}を\r%{ticketCount}枚獲得しました
-extraCampaign.application.receiveTicketsResultDialog.title,応募券受け取り,応募券受け取り
 extraCampaign.application.receiveTimeLimit,yyyy/mm/dd HH:MMまで,yyyy/mm/dd HH:MM
 extraCampaign.application.receiveTimeLimitLabel,受取期間,Receive Period
 extraCampaign.application.receivedNotice,受け取り済,Received
 extraCampaign.application.ticketCountUnit,枚,x
-extraCampaign.application.warnings.1,A賞およびB賞に応募し、A賞に当選した場合、B賞の抽選は行われません。,A賞およびB賞に応募し、A賞に当選した場合、B賞の抽選は行われません。
-extraCampaign.application.warnings.2,応募先は応募期間中何度でも変更できますが、応募期間終了時に選択していた応募先に自動的に応募されます。なお、応募完了時、応募規約に同意したものとみなされます。,応募先は応募期間中何度でも変更できますが、応募期間終了時に選択していた応募先に自動的に応募されます。なお、応募完了時、応募規約に同意したものとみなされます。
 extraCampaign.result.appliedTicketArea.rewardTitles.1,A賞,Prize A
 extraCampaign.result.appliedTicketArea.rewardTitles.2,B賞,Prize B
 extraCampaign.result.appliedTicketArea.ticketNum,%{ticketNum}枚,#%{ticketNum}
 extraCampaign.result.appliedTicketArea.title,応募総数,Entry Count
-extraCampaign.result.idConfirmationDialog.description,個人情報の入力には上記のコードが必須となります,個人情報の入力には上記のコードが必須となります
-extraCampaign.result.idConfirmationDialog.notice,このIDは当選者を識別するためのIDなので\r第三者に知られないようにしてください,このIDは当選者を識別するためのIDなので\r第三者に知られないようにしてください
-extraCampaign.result.idConfirmationDialog.title,イベント参加用シリアルコード,イベント参加用シリアルコード
-extraCampaign.result.receiveRewardResultDialog.text,%{name}を\r%{num}枚獲得しました,%{name}を\r%{num}枚獲得しました
 extraCampaign.result.receiveRewardResultDialog.title,アイテム受け取り,Receive Items
-extraCampaign.result.rewardA.notice,期限までに個人情報の入力が完了していない場合、当選が無効となります,期限までに個人情報の入力が完了していない場合、当選が無効となります
 extraCampaign.result.rewardState.lose,非当選,No Prize
 extraCampaign.result.rewardState.received,受け取り済,Received
 extraCampaign.result.rewardState.unapplied,未応募,Not Applied
@@ -1361,8 +1223,6 @@ shop.monthLimit,%{limit}/月,%{limit}/Month
 shop.packageDialog.itemNameAndNum,%{name} × %{num},%{name} × %{num}
 shop.packageDialog.noticeLimitText,【有効期限】%{expireDate},【Expires】%{expireDate}
 shop.smallTabTitles.money.all,ALL,ALL
-skinDetail.concertOnlyNotice,衣装変更対象はライブ衣装のみとなり、\r私服衣装は変更されません。,"This costume only changes the live outfit,\r\nregular outfit is not affected."
-skinDetail.plainOnlyNotice,衣装変更対象は私服衣装のみとなり、\rライブ衣装は変更されません。,"This costume only changes the regular outfit,\r\nlive outfit is not affected."
 training.resultTitleSuper,トレーニング超成功,ULTRA Training Success
 training.successType.great,大成功,Great Success
 training.successType.super,超成功,ULTRA Success
@@ -1389,24 +1249,8 @@ beginnerMission.clearedAlert.title,初心者ミッション達成,Cleared Beginn
 beginnerMission.clearedAlert.text,以下のミッションを達成しました\n初心者ミッションページで報酬を受け取りましょう,Completed this mission - Receive\nyour rewards on the Beginner Missions page
 beginnerMission.clearedAlert.reward,%{rewardName} ×%{num},%{rewardName} ×%{num}
 countUpCampaign.unit.fes_raid_laps,周,wk
-countUpCampaign.countUpText,%{unit}で%{title}達成,%{unit}で%{title}達成
-countUpCampaign.clearedFooterText.fes_raid_laps,コラボフェスの到達周数でボーナスをGET!,コラボフェスの到達周数でボーナスをGET!
 countUpCampaign.clearedFooterText.fan,プロデューサーズカップの累計獲得ファン数でボーナスをGET!,Get bonuses for the total number of fans you have obtained in the Producers' Cup!
-countUpCampaign.closeAt,集計期間: %{closeAt} まで,集計期間: %{closeAt} まで
 countUpCampaign.lastChallengeTitle,前回のチャレンジ結果,Previous Challenge Results
-countUpCampaign.pCupAttention,休憩時間中のプロデュースなどで獲得したファン数も集計対象に含まれます,休憩時間中のプロデュースなどで獲得したファン数も集計対象に含まれます
-countUpCampaign.fanCount,約%{count}億,約%{count}億
-fortuneResultTweet.text1.normal,今日の運勢は・・・【%{rankName}】！素敵な1日になりそう！\n\n,今日の運勢は・・・【%{rankName}】！素敵な1日になりそう！\n\n
-fortuneResultTweet.text1.special,今日の運勢は・・・【%{rankName}】！最高の運勢で、特別な1日になりそう！\n\n,今日の運勢は・・・【%{rankName}】！最高の運勢で、特別な1日になりそう！\n\n
-fortuneResultTweet.text2,新年特別企画,新年特別企画
-fortuneResultTweet.hashTag,シャニマスおみくじ,シャニマスおみくじ
-fortuneResultTweet.text3,開催中！\nゲームにログインしておみくじを引こう！\n,開催中！\nゲームにログインしておみくじを引こう！\n
-fortuneEffectPop.title,ご利益内容,ご利益内容
-fortuneEffectPop.fesMoneyComment,おみくじのご利益により、フェスリハーサルや\nグレードフェスで「獲得マニーアップ」が発生!\nあと%{times}回有効！！,おみくじのご利益により、フェスリハーサルや\nグレードフェスで「獲得マニーアップ」が発生!\nあと%{times}回有効！！
-fortuneEffectPop.friendshipComment,おみくじのご利益により、プロデュース開始時に\nサポートアイドルの「絆アップ」が発生！\nあと%{times}回有効！！,おみくじのご利益により、プロデュース開始時に\nサポートアイドルの「絆アップ」が発生！\nあと%{times}回有効！！
-fortuneEffectPop.businessMotivationComment,おみくじのご利益により、営業で\n「モチベーションボーナスアップ」が発生！\nあと%{times}回有効！！,おみくじのご利益により、営業で\n「モチベーションボーナスアップ」が発生！\nあと%{times}回有効！！
-fortuneEffectPop.trainingSuccessComment,おみくじのご利益により、トレーニングすると\n一定確率で「大成功」が発生！\nあと%{times}回有効！！,おみくじのご利益により、トレーニングすると\n一定確率で「大成功」が発生！\nあと%{times}回有効！！
-fortuneEffectPop.specialComment,「モチベーションボーナスアップ」「絆アップ」\n「獲得マニーアップ」「トレーニング大成功」が発生！\nそれぞれ%{times}回有効！,「モチベーションボーナスアップ」「絆アップ」\n「獲得マニーアップ」「トレーニング大成功」が発生！\nそれぞれ%{times}回有効！
 common.remainingText,あと,Left
 common.remainingMinutes,あと%{minutes}分,%{minutes}m
 common.remainingHours,あと%{hours}時間%{minutes}分,%{hours}h %{minutes}m
@@ -1415,10 +1259,7 @@ errorDialog.campaignClosedTitle,キャンペーン期間外,Campaign Closed
 evolution.confirm.maxStaffComment,最大特訓はづきさんを消費して、特訓をします\nよろしいですか？,The Maximum Hazuki will be spent and evolution will be raised to max.\nIs this okay?
 evolution.confirm.notice,特訓はづきさんが含まれています\n本当によろしいですか？,An evolution Hazuki is included.\nAre you really sure?
 evolution.confirm.checkDescription,特訓を有効にする,Allow evolution
-evolution.confirm.maxStaffNotice,1回以上特訓しているアイドルが選択されています\n特訓を開始した場合、余剰分の特訓回数は消失します,1回以上特訓しているアイドルが選択されています\n特訓を開始した場合、余剰分の特訓回数は消失します
 evolution.confirm.maxStaffNoticeLevel,Lv.2以上のサポートアイドルが選択されています\n特訓を開始した場合、余剰分のExpは消失します,"A support idol of Lv.2 or higher has been selected.\nIf you start training, any excess Exp will be lost."
-evolution.normalInvalidBlockText,%{name}は\n他のアイドルや特訓はづきさんと\n一緒に使用することはできません,%{name}は\n他のアイドルや特訓はづきさんと\n一緒に使用することはできません
-evolution.featuredInvalidBlockText,アイドルまたは他の特訓はづきさんと\n一緒に使用することはできません,アイドルまたは他の特訓はづきさんと\n一緒に使用することはできません
 evolution.featuredTrainingResultComment,%{name}の\n使用により、レベルが最大になりました,"Using %{name},\rthe maximum level has been reached."
 fes.difficultySelect.fesMatchMessage,グレードフェスの難易度を選択してください,Please choose the Grade Fes difficulty.
 gameEvent.presentEventSchedule.label.open,開催期間,Avail Time
@@ -1440,11 +1281,9 @@ mission.eventEnded,イベント終了,Event Over
 option.homeContent.title.touch,コミュニケーションタッチ判定,Decide Communication Touch
 option.homeContent.title.idolPrank,アイドルからのイタズラ,Idol Prank
 option.homeContent.prank.unreleased,未解放,Unavailable
-option.homeContent.prank.sealed,設定可能なアイドルがいません\n「2019ハロウィンのおかし」を使用すると\nイタズラ機能が解放されます,設定可能なアイドルがいません\n「2019ハロウィンのおかし」を使用すると\nイタズラ機能が解放されます
 option.pushNotificationContentTitle.businessFinish,営業完了通知,Job Complete Notice
 option.pushNotificationContentTitle.recoveredFesTicket,フェス参加権回復通知,Fes Point Full Notice
 option.pushNotificationContentTitle.recoveredStamina,スタミナ回復通知,Stamina Full Notice
-option.pushNotificationDescription,プラットフォームでの通知設定がブロックされている場合、オプション内での\nプッシュ通知がONであっても通知は送られません\nSafariおよびiOSブラウザではプッシュ通知は送られません,プラットフォームでの通知設定がブロックされている場合、オプション内での\nプッシュ通知がONであっても通知は送られません\nSafariおよびiOSブラウザではプッシュ通知は送られません
 idolDetail.fromGashaNoticeWithIdolRoad,最大特訓時、アイドルロード未進行の状態を表示しています。,"When fully evolved, Idol Road's unprogressed state will be displayed."
 item.limitNumSimple,最大所持数:,Max Amount:
 item.evolutionNotice,アイドルや他の特訓はづきさんと一緒に使うことはできません,Cannot be used with other idols or evolution Hazukis.
@@ -1660,7 +1499,6 @@ beginnerMission.completeRewardPop.title,%{title}コンプリート,%{title} Comp
 beginnerMission.completeRewardPop.description,%{title}をすべて達成した報酬として\n以下の報酬を獲得しました,"As a reward for completing all %{title},\nyou receive the following rewards:"
 characterAlbum.idolEffectPop.title,演出再生,Playback
 characterAlbum.idolEffectPop.message,再生する演出を選んでください,Please select what you wish to replay.
-common.reserveNum,控室%{reserveNum},控室%{reserveNum}
 deck.deckNameEdit.defaultName,ユニット%{deckNumber},Unit %{deckNumber}
 deck.deckNameEdit.dialog.title,ユニット名変更,Edit Unit Name
 deck.deckNameEdit.dialog.description,ユニット%{deckNumber}の名前を変更できます,Unit %{deckNumber}'s name can be renamed.
@@ -2039,8 +1877,6 @@ produceAction.clearBonusDialog.message,「%{name}」\n\n効果\n「%{comment}」
 produceAction.clearBonusDialog.passiveMessage,%{name}\n\n%{comment}\nを解放,%{name}\n\n%{comment}\nUnlocked
 produceAction.reservedAuditionDialog.title,予約確認,Reservation Confirm
 produceAction.reservedAuditionDialog.message,予約した「オーディション/ライブ」があります\n確認しますか？,Confirm your「Audition/Live」\nReservation?
-produceEvents.header,発生コミュ一覧,
-produceEvents.eventsDialogTitle,発生イベントコミュ,
 growthPoints.vocalGrowthPoint,歌唱力,Vocal
 growthPoints.danceGrowthPoint,安定感,Stability
 growthPoints.visualGrowthPoint,表現力,Expressiveness
@@ -2196,7 +2032,6 @@ jointFes.facility.noBonus,ボーナス無し,No bonus
 jointFes.facility.noBonusMessage,発動中のボーナスがありません,No active bonus.
 jointFes.stageSelect.title,ステージ選択,Select Stage
 jointFes.stageInfoPop.title,ステージ詳細,Stage Details
-jointFes.stageInfoPop.produceAreaSuffix,編,
 jointFes.ranking.rankingEndAt,%{dateTime} まで,Until %{dateTime}
 jointFes.ranking.announceRankingType.stage,ステージ\n順位,Stage\nRank
 jointFes.ranking.announceRankingType.group,グループ\n順位,Group\nRank
@@ -2218,15 +2053,11 @@ jointFesConcert.scoreInfo.term,第%{termNumber}ターム,Term #%{termNumber}
 jointFesConcert.scoreInfo.termLastScore,第%{termNumber}ターム最終スコア,Term #%{termNumber} Final Score
 jointFesConcert.scoreInfo.result,最終結果,Final Results
 jointFesConcert.scoreInfo.skillEmptyText,発動スキル無し,No Active Skills
-jointFesConcert.scoreInfo.tapToScrollMessage,▲タームをタッチで該当のタームまでスクロールします▲,
-jointFesConcert.scoreDetailLabel.appealPoint,アピール値変換後ポイント,
 jointFesConcert.scoreDetailLabel.stageLevel,ステージLv,Stage Lv
 jointFesConcert.scoreDetailLabel.musicRate,楽曲補性,Music Aptitude
 jointFesConcert.scoreDetailLabel.musicStyleRate,楽曲スタイル適性,Music Style Aptitude
 jointFesConcert.scoreDetailLabel.performanceRate,パフォーマンス適性,Performance Aptitude
 jointFesConcert.scoreDetailLabel.mentalRate,メンタル値補正,Mental Value Effect
-jointFesConcert.scoreDetailLabel.fightSkillRate,発動スキルポイント補正,
-jointFesConcert.scoreDetailLabel.fightSkillPoint,発動スキルポイント加算,
 jointFesConcert.bonusScoreLabel.badAppeal,ライブスキル発動（bad）×%{count},Live Skill Activation（bad）×%{count}
 jointFesConcert.bonusScoreLabel.normalAppeal,ライブスキル発動（normal）×%{count},Live Skill Activation（normal）×%{count}
 jointFesConcert.bonusScoreLabel.goodAppeal,ライブスキル発動（good）×%{count},Live Skill Activation（good）×%{count}
@@ -2245,13 +2076,11 @@ musicSelect.mvReleaseAttention,アナザーverは特訓4回目で解放されま
 photoMotionDialog.title,ポーズ指定,Select Pose
 photoMotionDialog.message,アイドルに呼びかけてポーズを取ってもらうことができます,Call out to your Idols and have them pose.
 photoBootFailDialog.title,カメラの許可,Camera Permission
-filterPop.filter.individualityExpressionRateUp,発現確率,
 filterPop.filter.individualityDefiniteExpression,ノウハウ,Know-How
 filterPop.filter.individualityInheritanceRateUp,継承確率,Inherit Rate
 photo.option.bg,背景,BG
 photo.option.effect,エフェクト,Effect
 photo.option.frame,フレーム,Frame
-produceReady.produceAreaAttension.title,注意事項,
 shop.purchasedCountLabelText.gameEvent.training_event_point,育成P,Train Pt
 shop.purchasedCountLabelText.gameEvent.joint_fes_event_point,マッチライブP,Match Live Pt
 shop.purchaseResult.expansionMessage,%{item}の所持上限を解放しました,%{item}'s owned limit has been increased.
@@ -2317,9 +2146,6 @@ idolList.knowHowResultDialog.comment.delete,以下のノウハウが削除され
 idolList.knowHowResultDialog.comment.add,以下のノウハウが発現しました！,The following Know-How has been added!
 idolList.knowHowUneditablePop.redrawImpossibleToProduce,プロデュースに使用している為、\nリロードは行えません,"Currently in use for Producing,\nit cannot be rerolled."
 idolList.knowHowUneditablePop.deleteImpossibleToProduce,プロデュースに使用している為、\n削除は行えません,"Currently in use for Producing,\nit cannot be deleted."
-filter.cautions.knowHowLevelCount,チェックしたレベルのノウハウを指定した個数持つノウハウブックが絞り込まれます,チェックしたレベルのノウハウを指定した個数持つノウハウブックが絞り込まれます
-filter.cautions.individualityDetail,条件を満たしているノウハウを持つノウハウブックが絞り込まれます,条件を満たしているノウハウを持つノウハウブックが絞り込まれます
-filter.cautions.knowHowBookMark,ノウハウブック一覧の詳細から好きなマークを設定できます,ノウハウブック一覧の詳細から好きなマークを設定できます
 filter.texts.inspirations.vocal,Vo.,Vo.
 filter.texts.inspirations.visual,Vi.,Vi.
 filter.texts.inspirations.dance,Da.,Da.
@@ -2396,16 +2222,11 @@ autoPlay.skipLimitPop.comment,本日はこれ以上\nスキップチケットを
 autoPlay.skipLimitPop.notice1,スキップチケットは1日%{availableCount}回までしか使用できません,Skip Tickets can only be used %{availableCount} per day.
 autoPlay.skipLimitPop.notice2,使用回数は毎朝5時にリセットされます,The amount of times is reset every day at 05:00 JST.
 survey.questionOrder,設問 %{order},Question %{order}
-survey.confirmTitle,アンケート回答確認,アンケート回答確認
 survey.answerNoticeOnce,回答は一度しかできません,You can only respond once.
 survey.answerNoticeDaily,回答は1日1度しかできません,You can only respond once a day.
 survey.answeredTitle,回答完了,Survey Complete
 survey.answeredMessage,アンケートに回答しました,The survey has been completed.
-survey.aggregatingMessage,集計中です,集計中です
-survey.aggregatedMessage,回答は締め切りました 結果はお知らせをご確認ください,回答は締め切りました 結果はお知らせをご確認ください
 pickupContents.expiredPop.title,確認,Confirm
-pickupContents.expiredPop.announceClosedText,該当の詳細の期限は終了しました,該当の詳細の期限は終了しました
-pickupContents.expiredPop.contentClosedText,該当のコンテンツの期限は終了しました,該当のコンテンツの期限は終了しました
 limitedFesTop.closeText,期間終了,End of Period
 limitedFesTop.closeDate,%{closeAt}まで,Closes at %{closeAt}
 limitedFesTop.pyramid.self,自分,You
@@ -2427,7 +2248,6 @@ limitedFesTop.receiveRewardDialog.labelLeague,・リーグ報酬,・League Rewar
 limitedFesTop.receiveRewardDialog.labelRanking,・ランキング報酬,・Ranking Rewards
 limitedFesTop.resumeDialog.title,フェス再開,Resume Fes
 limitedFesTop.resumeDialog.text,進行中のフェスがあります。\nフェスを再開しますか？,There's a Fes in progress.\nResume current Fes?
-limitedFesTop.resultAnnounce.period,yyyy年 m月  マスターズフェス,yyyy年 m月  マスターズフェス
 limitedFesTop.resultAnnounce.staffComment.first,１位獲得、おめでとうございます～♪\nずっと努力を続けてきたからこその結果ですね～\nさすがです、プロデューサーさん,"Congratulations on getting first～♪\nThis is the result of your efforts～\nAmazing job, Producer-san!"
 limitedFesTop.resultAnnounce.staffComment.higher,１位まであともう少しでしたね～……\n次のフェスではさらに上を目指せるように、\n私もサポート頑張りますので～,You were so close to first～...\nI'll do my best to keep supporting you\nso you can aim even higher next Fes～
 limitedFesTop.resultAnnounce.staffComment.middle,お疲れ様でした\nプロデューサーさんなら、次はもっと上を目指せます\n一緒に頑張っていきましょうね～,"Good work out there.\nI'm sure you can aim even higher, Producer.\nLet's work hard together～"
@@ -2458,9 +2278,7 @@ limitedFesResult.rankingValue,%{value}位,Rk %{value}
 limitedFesResult.scoreValue,%{value}pt,%{value}pt
 limitedFesResult.totalValue,%{value}人,%{value} fans
 limitedFesResult.requiredScore,リーグ昇格まで,Required Score for League Promotion
-limitedFesResult.totalScoreNotice,※%{name}はスコアの上位%{selectedScoresNum}個がファン支持数になります,※%{name}はスコアの上位%{selectedScoresNum}個がファン支持数になります
 limitedFesUserLogPop.title,スコア履歴,Score History
-limitedFesUserLogPop.notice,フェーズ%{fesLimitedPhaseOrder}はスコアの上位%{selectedScoresNum}個がファン支持数になります,フェーズ%{fesLimitedPhaseOrder}はスコアの上位%{selectedScoresNum}個がファン支持数になります
 limitedFesUserLogPop.emptyNotice,プレイ履歴がありません,No Play History
 limitedFesPhaseResultPop.title,各フェーズ結果,Phase Results
 unusedIdolFoilPop.title,未適用フォイル,Unapplied Foil
@@ -2479,17 +2297,13 @@ useAlmightyFoilItem.useResultPop.message,以下のアイドルのフォイル化
 useAlmightyFoilItem.notice,%{itemName}%{num}個で1人フォイル化できます,%{num} %{itemName} pieces will let you foil one card.
 parallelSceneMenuPop.title,サブ画面メニュー,Sub Screen Menu
 parallelSceneLayoutPop.title,コミュ並列閲覧,Commu Parallel Browsing
-parallelSceneLayoutPop.text,画面レイアウトを選択してください,Select a Screen Layout
-parallelSceneLayoutPop.notice,サブ画面はアルバムのみ開くことができます,The Album can only be read on the Sub Screen.
-parallelSceneLayoutPop.descriptions.left,左:サブ画面 右:メイン画面,L: Sub R: Main
-parallelSceneLayoutPop.descriptions.top,上:サブ画面 下:メイン画面,U: Sub D: Main
-parallelSceneLayoutPop.descriptions.right,左:メイン画面 右:サブ画面,L: Main R: Sub
-parallelSceneLayoutPop.descriptions.bottom,上:メイン画面 下:サブ画面,U: Main D: Sub
+parallelSceneLayoutPop.text,画面レイアウトを選択してください,Select a screen layout
+parallelSceneLayoutPop.notice,サブ画面はアルバムのみ開くことができます,Sub Screen can only view the Album
+parallelSceneLayoutPop.descriptions.left,左:サブ画面 右:メイン画面,Left: Sub Right: Main
+parallelSceneLayoutPop.descriptions.top,上:サブ画面 下:メイン画面,Top: Sub Bottom: Main
+parallelSceneLayoutPop.descriptions.right,左:メイン画面 右:サブ画面,Left: Main Right: Sub
+parallelSceneLayoutPop.descriptions.bottom,上:メイン画面 下:サブ画面,Top: Main Bottom: Sub
 parallelSceneNoticePop.title,コミュ並列閲覧,Commu Parallel Browsing
-parallelSceneNoticePop.comment1,画面の分割を開始します,画面の分割を開始します
-parallelSceneNoticePop.comment2,ブラウザを閉じるとサブ画面も閉じられます,ブラウザを閉じるとサブ画面も閉じられます
-parallelSceneNoticePop.comment3,メイン画面とサブ画面の音量は別で設定できます,メイン画面とサブ画面の音量は別で設定できます
-daifugo.communicationPointLimitText,上限は毎週月曜%{resetTime}にリセット,上限は毎週月曜%{resetTime}にリセット
 daifugo.courseDetailPopupTitle,ルール詳細,Rule Details
 daifugo.gameRecordPopupTitle,プレイ記録,Play Record
 daifugo.idolSelectPop.title,アイドル選択,Select Idol
@@ -2505,22 +2319,16 @@ daifugo.retireConfirmPopup.title,破棄確認,Confirm Retire
 daifugo.retireConfirmPopup.message,ゲームを破棄しますか？,Would you like to retire?
 daifugo.cardEffect.straight,階段,Straight
 daifugo.cardEffect.revolution,革命,Revolution
-daifugo.cardEffect.same_suit,マークしばり,マークしばり
 daifugo.cardEffect.eight_flow,8切り,8 Flow
 daifugo.cardEffect.eleven_back,11バック,11 Back
-daifugo.cardEffect.spade_three_return,スペ3返し,スペ3返し
-daifugo.cardEffect.forbidden_finish,禁止あがり,禁止あがり
-daifugo.exchangeCards.choiceMessage,%{role}に渡すカードを%{num}枚選択してください,%{role}に渡すカードを%{num}枚選択してください
-daifugo.exchangeCards.receiveMessage,%{role}からカードを%{num}枚受け取りました,%{role}からカードを%{num}枚受け取りました
 daifugo.role.great_rich_man,大富豪,Tycoon
 daifugo.role.rich_man,富豪,Rich
 daifugo.role.poor_man,貧民,Poor
 daifugo.role.great_poor_man,大貧民,Beggar
 characterProfile.unlockText,コミュニケーションレベル%{level}で解放,Unlocked at Communication Lv. %{level}
-miniGame.tutorial.comment1,アイドルのみなさんの情報には目を通しておいてくださいね\nまずはプロフィールをお渡しします～ ,"Please take a look at the info about the idols.\nFirst, here are their profiles～ "
+miniGame.tutorial.comment1,"アイドルのみなさんの情報には目を通しておいてくださいね\nまずはプロフィールをお渡しします～ ","Please take a look at the info about the idols.\nFirst, here are their profiles～ "
 fes.specialFesSelect.consumeButtonComment,チケットを     消費します,Use Ticket
 fes.specialFesSelect.consumeComment,まとめて消費は、消費分の報酬を獲得可能！,"If used in bulk, you can earn rewards for the amount used!"
-fes.deck.memoryChargeSkillDisableNotice,※思い出チャージの効果を持つアイドル\nを編成することで有効となります。\n\n※思い出チャージを持つアイドルは、センターポジション担当と同じユニットの必要があります。,※思い出チャージの効果を持つアイドル\nを編成することで有効となります。\n\n※思い出チャージを持つアイドルは、センターポジション担当と同じユニットの必要があります。
 fes.resumeConflictionDialog.text,進行中のグレードフェスまたはマスターズフェスが\nある為、編成を変更できません,Cannot change Lineup currently due to\nGrade Fes or Masters Fes still in progress.
 fes.fesDeck.mysterySongTitle,？？？？？,？？？？？
 fes.pauseSkillTitle.generateSkill,生成スキル,Generated Skill
@@ -2537,15 +2345,8 @@ gameEvent.presentEvent.selectEventDialog.title,クリスマス特設ページ,Sp
 gameEvent.ranking,%{value}位,Rk %{value}
 gameEvent.characterVoteEvent.confirmDialogTitle,投票確認,Confirm Vote
 gameEvent.characterVoteEvent.successDialogTitle,投票完了,Completed voting.
-gameEvent.characterVoteEvent.successDialogShortText,上記のアイドルへ%{voteNum}枚投票しました,上記のアイドルへ%{voteNum}枚投票しました
-gameEvent.characterVoteEvent.successDialogText,%{name}へ\n%{voteNum}枚投票しました,%{name}へ\n%{voteNum}枚投票しました
-gameEvent.characterVoteEvent.limitIdolVoteDialogTitle,アイドル投票終了間近！,アイドル投票終了間近！
 gameEvent.characterVoteEvent.limitIdolVoteDialogTicketQuantity,%{quantity}枚,%{quantity} pieces
-gameEvent.characterVoteEvent.limitSituationVoteDialogTitle,シチュエーション回答終了間近！,シチュエーション回答終了間近！
 gameEvent.characterVoteEvent.voteNum,%{num}票,%{num} votes
-gameEvent.characterVoteEvent.top.replyPeriodEnds,回答期間は終了しました,回答期間は終了しました
-gameEvent.characterVoteEvent.top.alreadyAnswered,すでに回答済みです,すでに回答済みです
-gameEvent.characterVoteEvent.top.badgeText,%{date}から投票開始予定！,%{date}から投票開始予定！
 gameEvent.characterVoteEvent.ticketUnpossessedPop.title,確認,Confirm
 gameEvent.characterVoteEvent.ticketUnpossessedPop.text,投票券が足りません,Not enough Voting Tickets.
 gameEvent.characterVoteEvent.historyPop.title,投票履歴,Voting History
@@ -2565,24 +2366,14 @@ gameEvent.tapCounterEvent.maxLevel,最大Lv,Max Lv.
 gameEvent.tapCounterEvent.helperLevelText,Lv.%{level}/%{maxLevel},Lv.%{level}/%{maxLevel}
 gameEvent.tapCounterEvent.pointInformationPopTitle,記録,Record
 gameEvent.tapCounterEvent.levelInformationPopTitle,レベル効果,Level Effects
-gameEvent.tapCounterEvent.pointByTap,つっつきの%{nameOfPointByTap}%{num},つっつきの%{nameOfPointByTap}%{num}
-gameEvent.tapCounterEvent.supporterBonus,すけっとのポイント%{num}倍,すけっとのポイント%{num}倍
-gameEvent.tapCounterEvent.pointByTapBonus,つっつきの%{nameOfPointByTap}%{num}倍,つっつきの%{nameOfPointByTap}%{num}倍
 gameEvent.tapCounterEvent.endingLabel,エンディング%{num},Ending %{num}
 gameEvent.tapCounterEvent.nameOfPointByTap.50041,めざまし力,Waking Power
 gameEvent.tapCounterEvent.nameOfPointByTap.50042,収穫力,Harvest Power
 gasha.againGashaResultTitle,ガシャ%{count}回目,Gacha %{count} times
-gasha.againGashaResultExpireNotice,有効期限が切れたため最後に引いたガシャが確定されました,有効期限が切れたため最後に引いたガシャが確定されました
-gasha.popAgainGashaFixConfirmFirst.comment,本ガシャはあと%{remainCount}回引き直しすることが可能です,本ガシャはあと%{remainCount}回引き直しすることが可能です
 gasha.popAgainGashaFixConfirmFirst.notice,このガシャ結果を確定してもよろしいですか？,Confirm the results of this gacha?
 gasha.popAgainGashaFixConfirmFirst.notice2,結果を確定すると引き直すことはできません,"Once confirmed, results cannot be rerolled."
 gasha.popAgainGashaFixConfirmSecond.comment,選択した内容で確定します\nよろしいですか？,Confirm your selection?
-gasha.popAgainGashaFixConfirmSecond.notice,確定すると選択していないガシャ結果は消滅します,確定すると選択していないガシャ結果は消滅します
-gasha.popAgainGashaRedrawConfirmFirst.comment,引き直し前のガシャ結果も残り、\n引き直し後に好きなガシャ結果を選べます\nガシャを引き直しますか？,引き直し前のガシャ結果も残り、\n引き直し後に好きなガシャ結果を選べます\nガシャを引き直しますか？
-gasha.popAgainGashaRedrawConfirmSecond.comment,今回（%{drawCount}回目）のガシャ結果は残ります\n前回（%{prev}回目）のガシャ結果は消滅します\nガシャを引き直しますか？,今回（%{drawCount}回目）のガシャ結果は残ります\n前回（%{prev}回目）のガシャ結果は消滅します\nガシャを引き直しますか？
 gasha.popAgainGashaRedrawConfirmSecond.checkComment,引き直しを有効にする,Enable Reroll
-gasha.popAgainGashaUnsettled.comment,%{gashaName}\nの結果を確定していません\nガシャ結果へ移動します,%{gashaName}\nの結果を確定していません\nガシャ結果へ移動します
-gasha.popAgainGashaUnsettledTerm.comment,%{gashaName}\nの販売期間が終了しました\n確定したガシャ結果へ移動します,%{gashaName}\nの販売期間が終了しました\n確定したガシャ結果へ移動します
 gasha.popAgainGashaUnsettledTerm.notice,引き直しはできません,Reroll not possible.
 gasha.stepSubtitle,通常ガシャ提供割合,Regular Gacha Drop Rate
 gasha.stepSubtitleIdol,通常ガシャの提供アイドル一覧,List of Idols in Regular Gacha
@@ -2641,17 +2432,13 @@ item.itemConfirm.notice.fes_limited,自然回復の上限を超えて回復で�
 item.recoveryItem.type.fes.resultConsumeItem,以下のアイテム,Items listed below
 jointFes.stageSelect.stageLevel,Lv.%{level},Lv.%{level}
 jointFes.retireAttention.titleStart,ライブ開始,Live Start
-jointFes.retireAttention.message1,マッチライブ以外の進行中のフェスがあります\nマッチライブを%{method}するには、,マッチライブ以外の進行中のフェスがあります\nマッチライブを%{method}するには、
 jointFes.retireAttention.message2,現在進行中の,On-going
 jointFes.retireAttention.message3,フェスを終了する必要があります,Must retire from Fes.
-jointFes.retireAttention.message4,フェスを終了してマッチライブを%{method}しますか？,フェスを終了してマッチライブを%{method}しますか？
 jointFes.retireAttention.method.skip,スキップ,Skip
 jointFes.retireAttention.method.start,開始,Start
 jointFes.areaUnlock.gradeName,グレードLv.%{grade},Grade Lv.%{grade}
 jointFesConcert.fesTicketReturnMessage,敗北したため使用したフェス参加権を返却しました,Returned Fes Entry Tickets used due to defeat.
 musicSelect.playMvDialog.confirm,MVを再生しますか？,Would you like to play the MV?
-photoBootFailDialog.messages.default,フォトモードを使用するためには\nカメラの使用、および端末内の写真への\nアクセスを許可する必要があります,フォトモードを使用するためには\nカメラの使用、および端末内の写真への\nアクセスを許可する必要があります
-photoBootFailDialog.messages.toHelp,フォトモードを使用するためには\nカメラの使用、および端末内の写真への\nアクセスを許可する必要があります\n\nヘルプを参照してカメラの使用を\n許可してください,フォトモードを使用するためには\nカメラの使用、および端末内の写真への\nアクセスを許可する必要があります\n\nヘルプを参照してカメラの使用を\n許可してください
 produceHeader.concertSeason.wing,W.I.N.G.,W.I.N.G.
 produceHeader.concertSeason.grad,G.R.A.D.,G.R.A.D.
 produceItemPreparation.isAutoProduceRestricted,このアイテムはオートプロデュースに\n持ち込むことができません,This Item cannot be used in Auto-Produce.
@@ -2674,15 +2461,6 @@ workActivityTop.deletedAbandonedBusinessPop.text,営業が破棄されました\
 workActivityReady.canNotWorkIdolDialog.title,営業確認,Confirm Job
 workActivityReady.canNotWorkIdolDialog.text,%{idolName}\n\nに営業させることはできません,%{idolName}\n\ncannot be selected for work.
 workActivityTalkAndCommu.categories.clear,CLEAR,CLEAR
-parallelSceneMenuPop.title,サブ画面メニュー,Sub Screen Menu
-parallelSceneLayoutPop.title,コミュ並列閲覧,Commu Parallel Browsing
-parallelSceneLayoutPop.text,画面レイアウトを選択してください,Select a screen layout
-parallelSceneLayoutPop.notice,サブ画面はアルバムのみ開くことができます,Sub Screen can only view the Album
-parallelSceneLayoutPop.descriptions.left,左:サブ画面 右:メイン画面,Left: Sub Right: Main
-parallelSceneLayoutPop.descriptions.top,上:サブ画面 下:メイン画面,Top: Sub Bottom: Main
-parallelSceneLayoutPop.descriptions.right,左:メイン画面 右:サブ画面,Left: Main Right: Sub
-parallelSceneLayoutPop.descriptions.bottom,上:メイン画面 下:サブ画面,Top: Main Bottom: Sub
-parallelSceneNoticePop.title,コミュ並列閲覧,Commu Parallel Browsing
 parallelSceneNoticePop.comment1,画面の分割を開始します,Beginning Screen Split
 parallelSceneNoticePop.comment2,ブラウザを閉じるとサブ画面も閉じられます,Closing your browser also closes the sub screen.
 parallelSceneNoticePop.comment3,メイン画面とサブ画面の音量は別で設定できます,The size of the main and sub screen can be set seperately.
@@ -2713,8 +2491,6 @@ idolList.expressSameIndividualityDialog.title,確認,Confirm
 idolList.expressSameIndividualityDialog.text,同一のノウハウは発現できません,The same Know-How cannot be transferred.
 header.knowHowBookPackingDetail,ノウハウブック詳細,Know-How Book Details
 header.produceInvitation,勧誘,Recruit
-header.produceTemporaryUnitCheck,チーム情報,チーム情報
-header.produceTemporaryUnitEdit,チーム編集,チーム編集
 idolDetail.keywordEffectsDialog.title,キーワード一覧,Keyword List
 common.skipTicket,スキップチケット,Skip Ticket
 common.voteTicket,投票券,Voting Ticket
@@ -2725,33 +2501,24 @@ common.almightyFoil,フォイル化アイテム,Foil Item
 common.fesHonorIdolNickNameWord,キャッチコピー,Catchphrase
 common.fesHonorProducerComment,プロデューサーコメント,Producer Comment
 common.linkSkillName,リンクアピール,Link Appeal
-commonMenu.accountUncreated.title,アカウント削除,アカウント削除
 commonMenu.accountUncreated.text,アカウントが作成されていません,No account has been created.
 deck.deckNameEdit.dialog.target,ユニット名,Unit Name
 deck.knowHowBookPresetNameEdit.defaultName,プリセット%{presetNum},Unit %{presetNum}
 deck.knowHowBookPresetNameEdit.dialog.title,プリセット名変更,Rename Preset
 deck.knowHowBookPresetNameEdit.dialog.target,プリセット名,Preset Name
 deck.knowHowBookPresetNameEdit.dialog.description,プリセット%{presetNum}の名前を変更できます,Rename Preset %{presetNum} here.
-deck.positionInvalid,編成不可,編成不可
 deck.knowHowBookPreset.listPop.title,ノウハウブックプリセット,Know-How Book Preset
-deck.knowHowBookPreset.listPop.notice,「プロデュースアイドル」および「サポートアイドル」と\n同じアイドルのノウハウブックは呼び出せません,「プロデュースアイドル」および「サポートアイドル」と\n同じアイドルのノウハウブックは呼び出せません
 deck.knowHowBookPreset.listPop.presetLabel,プリセット%{presetNum},Preset %{presetNum}
 deck.knowHowBookPreset.listPop.emptyNotice,保存されたプリセットがありません,No saved presets.
 deck.knowHowBookPreset.overwriteConfirmationPop.title,プリセット上書き確認,Confirm Overwrite Preset
 deck.knowHowBookPreset.overwriteConfirmationPop.comment,プリセットを上書きしますか？,Overwrite this preset?
 deck.knowHowBookPreset.overwriteConfirmationPop.notice,プリセットの名前は引き継がれます,Preset has been overwritten.
 deck.knowHowBookPreset.presetEditCompletePop.title,ノウハウブックプリセット,Know-How Book Preset
-deck.knowHowBookPreset.presetEditCompletePop.comment,プリセットを更新しました,プリセットを更新しました
-deck.knowHowBookHistory.title,ノウハウブック設定履歴,ノウハウブック設定履歴
-deck.knowHowBookHistory.emptyNotice,ノウハウブックの履歴がありません,ノウハウブックの履歴がありません
-deck.knowHowBookHistory.knowHowBookUnselectedNotice,ノウハウブックを選択すると\n詳細が確認できます,ノウハウブックを選択すると\n詳細が確認できます
 ending.checkSkillChangesRemainPop.title,フェスアイドル誕生確認,Create Fes Idol
 ending.checkSkillChangesRemainPop.comment,スキルが変更可能です\n\nスキルを変更せずに\nフェスアイドルを誕生させますか?,Skill(s) available to change.\n\nCreate a Fes Idol\nwithout changing any skills?
 ending.skillChangePop.title,スキル変更,Change Skill
 ending.skillChangePop.changedSuccessComment,スキル変更しました,Skill(s) have changed
 ending.skillChangePop.changedComment,スキル変更済みです,Skill(s) have changed
-errorDialog.screenshot.title,撮影失敗,撮影失敗
-errorDialog.screenshot.text,撮影、または保存に失敗しました,撮影、または保存に失敗しました
 eventPoint.characterQuestionAndAnswer.50042,ローズpt,Rose pts
 eventPoint.characterQuestionAndAnswer.50065,ローズpt,Rose pts
 exchangeItem.specialFesConcertTicket.original,フェスチケット,Fes Ticket
@@ -2760,8 +2527,6 @@ exchangeItem.deleteIndividuality.original,ノウハウブック編集アイテ�
 exchangeItem.deleteIndividuality.simple,ノウハウブック編集アイテム,Know-How Book Edit Items
 exchangeItem.redrawIndividuality.original,ノウハウブック編集アイテム,Know-How Book Edit Items
 exchangeItem.redrawIndividuality.simple,ノウハウブック編集アイテム,Know-How Book Edit Items
-evolution.parallelIdolLetterRelease.comment,アイドルからの手紙\n[%{idolName}]が\n解放されました,アイドルからの手紙\n[%{idolName}]が\n解放されました
-evolution.parallelIdolLetterVoiceRelease.comment,アイドルからの手紙(ボイス)\n[%{idolName}]が\n解放されました,アイドルからの手紙(ボイス)\n[%{idolName}]が\n解放されました
 evolution.reward.getIllustRelease,・特別イラスト,・Special Illustration
 twitter.illustrationSelectDialog.illustrationType.supportIdol,通常イラスト,Normal Illustration
 twitter.illustrationSelectDialog.illustrationType.illustRelease,特別イラスト,Special Illustration
@@ -2772,9 +2537,6 @@ producerDesk.producerLevel.expRange,%{min} 〜 %{max}Exp,%{min} 〜 %{max}Exp
 producerDesk.releaseCondition.halo,"say ""Halo""を解放する為には「W.I.N.G.編」で\nシーズン1をクリアし、フェスアイドルを\n誕生させる必要があります","To unlock ""say ""Halo"""",\nclear Season 1 in ""W.I.N.G.""\nand create a Fes Idol."
 autoPlay.releasedRequirementDescription.6th_produce_area,"『say ""Halo""』編でフェスアイドルを誕生させる","Create a Fes Idol in ""say ""Halo"""""
 daifugo.cardEffect.five_skip,5スキップ,5 Skip
-daifugo.cardEffect.seven_give,7渡し,7渡し
-daifugo.cardEffect.fall_from_great_rich_man,都落ち,都落ち
-daifugo.cardEffect.rise_from_great_poor_man,下剋上,下剋上
 shop.smallTabTitles.idolPiece.sparkle,煌,Sparkle
 filter.cautions.lessonCard,"say ""Halo""編の専用パラメータです","say ""Halo"" Exclusive Parameters"
 filter.texts.lessonCard.vocal,ボーカル,Vocal
@@ -2791,7 +2553,6 @@ bulkSelectResultPop.selectIdolNum,選択アイドル数,Nr. of Idols Selected
 bulkSelectResultPop.selectExist,条件に合致する\nフェスアイドルを選択しました,Selected a Fes Idol\nthat meets the criteria
 bulkSelectResultPop.selectNotExist,選択条件に合致する\nフェスアイドルがいませんでした,No Fes Idols\nthat meets the selected criteria
 countUpCampaign.specialPcupArticle.period,開催期間 : %{openAt} 〜 %{closeAt},Period: : %{openAt} 〜 %{closeAt}
-countUpCampaign.specialPcupArticle.clearedFooterText,達成おめでとうございます！,達成おめでとうございます！
 countUpCampaign.banner.completed,チャレンジ達成！,Challenge Completed!
 countUpCampaign.banner.gashaTicket.tail,10連,10 Pulls
 temp.supportEvent,サポートイベント,Support Event
@@ -2801,20 +2562,14 @@ concert.passiveSkillDetailListDialog.extendedSuffix,[延長],[Extend]
 concert.statusEffect.additionalEffectDetail.tag,[追加],[Extra]
 deck.swapSameURRarityWarning,URアイドルは1人のみ編成が可能になります\nユニット内のURアイドルが外れてしまいますが\n本当によろしいですか？,Only 1 UR Idol can be in the unit.\nThe UR Idol in the unit will be removed.\nAre you sure?
 deck.swapCharacterAndSameURRarityWarning,URアイドルは1人のみ編成が可能になります\nユニット内のURアイドルが外れてしまいます\nまたユニット内の同一のアイドルも外れてしまいます\n本当によろしいですか？,Only 1 UR Idol can be in the unit.\nThe UR Idol in the unit will be removed.\nThe same idol will also be removed.\nAre you sure?
-evolution.trustLimitNotUpdated.comment,[%{idolName}]の信頼度Lv.上限は、\nすでにマイコレ限定アイドル特訓回数によって\n上昇済みのため、上昇しませんでした,[%{idolName}]の信頼度Lv.上限は、\nすでにマイコレ限定アイドル特訓回数によって\n上昇済みのため、上昇しませんでした
 fes.skillChange.description.activeSkill,ライブスキルを\n2つ選択してください,Please select\n2 Live Skills
-fes.noSelectableQuickSkills,クイックスキルを所持しているアイドルが\nユニットに編成されていません,クイックスキルを所持しているアイドルが\nユニットに編成されていません
 fes.trophy.count,所持数 : %{count},Amount: %{count}
-fes.trophy.organizationPop.title,アイドル編成回数の確認,アイドル編成回数の確認
 fes.honor.editConfirmPopTitle,記事の送信,Submit Article
 fes.honor.editConfirmPopMessage,グレードフェスの記事を確定し\n善村記者に送信します,Finalize GradeFes article and\nsend it to reporter Yoshimura.
 fes.honor.editConfirmPopInformation,これ以降、記事の編集はできません,No longer able to edit the article.
 fes.honor.honorEditTimeLimit,yyyy/mm/dd HH:MM まで,yyyy/mm/dd HH:MM
 fes.honor.honorUserRankText,%{userRank}位獲得!,Reached %{userRank}!
 fes.honor.honorNicknameCommentNone,(なし),(none)
-fes.honor.honorCheckComment,いつもお世話になっております。\n敏腕通信社『週刊イチオシ』編集部の善村です。\n\nこの度のグレフェスでのご活躍を拝見いたしました！\nその素晴らしい活躍を記事にさせていただきたく、\n誠に勝手ながら紙面イメージをお送りいたします。\n\nぜひ内容をご確認いただき、ご意見をお聞かせください。\nご返信いただける期日は、以下の通りです,いつもお世話になっております。\n敏腕通信社『週刊イチオシ』編集部の善村です。\n\nこの度のグレフェスでのご活躍を拝見いたしました！\nその素晴らしい活躍を記事にさせていただきたく、\n誠に勝手ながら紙面イメージをお送りいたします。\n\nぜひ内容をご確認いただき、ご意見をお聞かせください。\nご返信いただける期日は、以下の通りです
-gameEvent.communicationsDialog.eventTopOnlyDesc,本イベントは\nイベントTOP画面からのみ\n遊ぶことができます,本イベントは\nイベントTOP画面からのみ\n遊ぶことができます
-gameEvent.adventureStoryEvent.50050.choiceConditionBalloon.characterLikeability,%{name}の好感度が「%{value}」以上で解放,%{name}の好感度が「%{value}」以上で解放
 gameEvent.adventureStoryEvent.50050.endingStoryListDialog.titleLabel,エンディング%{endingNumber},Ending %{endingNumber}
 gasha.ssrUpSubtitle,SSR以上確定提供割合,SSR or Higher Guaranteed
 gasha.ssrUpSubtitleIdol,SSR以上確定の提供アイドル一覧,List of SSR or higher Guaranteed Idols
@@ -2864,7 +2619,6 @@ produceAction.lessonCardListPopup.title,アドバイス確認,Confirm Advice
 produceAction.jointPracticeInfoDialog.title,チーム合同練習情報,Team Training Info
 produceAction.jointPracticeInfoDialog.resultNames.stamina,体力,Stamina
 produceAction.jointPracticeInfoDialog.resultNames.popularity,チーム知名度,Team Popularity
-produceAction.jointPracticeInfoDialog.resultNames.completeness,チーム完成度,チーム完成度
 produceAction.jointPracticeInfoDialog.resultNames.placeLevel,%{name}レベル,%{name}Level
 produceMain.supportSkillsDialog.produceTemporaryUnitMember,チームのアイドルです,The Idol's Team
 produceResult.redrawKnowHowBooksConfirmDialog.title,再抽選確認,Confirm Reroll
@@ -2875,32 +2629,22 @@ produceInvitation.exitConfirmPop.title,勧誘終了,End Recruit
 produceInvitation.exitConfirmPop.text,勧誘せずに終了しますか？,Do you want to quit without recruiting?
 produceInvitation.teamMemberMaxPop.title,チームメンバー上限,Team Member Limit
 produceInvitation.teamMemberMaxPop.text,チームメンバーが揃いました！\n\n他のアイドルを勧誘する場合は\nチーム情報を確認し、\nチームからアイドルを離脱させてください,"Team members all set!\n\nIf you want to recruit others,\ncheck Team Info and\nremove an idol from the team."
-produceInvitation.acquirableLessonCardTableDialog.title,獲得可能アドバイス一覧,獲得可能アドバイス一覧
-produceReady.idolRestrictionPop.text.specialCharacterOnly.produceIdol,上記アイドルは\n「%{title}」で\nプロデュースアイドルに選択できません,上記アイドルは\n「%{title}」で\nプロデュースアイドルに選択できません
-produceReady.idolRestrictionPop.text.specialCharacterOnly.supportIdol,上記アイドルは\n「%{title}」で\nサポートアイドルに選択できません,上記アイドルは\n「%{title}」で\nサポートアイドルに選択できません
 produceReady.autoProduceRestrictionPop.title,編成アイドル制限,Restricted Idol
-produceReady.autoProduceRestrictionPop.text,アイドルが参加できない\nプロデュースエリアが含まれています,アイドルが参加できない\nプロデュースエリアが含まれています
-produceReady.produceAreaAttension.settingText,『%{produceTitle}』編でプロデュース中に獲得した\nファン数は、プロデューサーズカップの,『%{produceTitle}』編でプロデュース中に獲得した\nファン数は、プロデューサーズカップの
 produceReady.produceAreaAttension.produceTitle.5th_produce_area,S.T.E.P.,S.T.E.P.
 produceReady.produceAreaAttension.produceTitle.6th_produce_area,"say ""Halo""","say ""Halo"""
 shop.shopItem.ticketExchangeShopTitle,アイドルを選ぶ,Select an Idol
-shop.packageDialog.itemNoticeText.presentEventItem,以下のアイテムで解放できるスペシャルコミュは各１つのみです\nすでにスペシャルコミュが解放済みの場合、同名アイテムは使用できません\n期間中のみリサイクルショップでリカバリーソーダ100と交換できます,以下のアイテムで解放できるスペシャルコミュは各１つのみです\nすでにスペシャルコミュが解放済みの場合、同名アイテムは使用できません\n期間中のみリサイクルショップでリカバリーソーダ100と交換できます
-shop.packageDialog.itemNoticeText.presentEventItemWithoutRecovery,以下のアイテムで解放できるスペシャルコミュは各１つのみです\nすでにスペシャルコミュが解放済みの場合、同名アイテムは使用できません,以下のアイテムで解放できるスペシャルコミュは各１つのみです\nすでにスペシャルコミュが解放済みの場合、同名アイテムは使用できません
 shop.purchasedCountLabelText.ticketExchangeShop,残アイドル数,Idols Left
 shop.purchasedCountLabelText.uncountable,購入数,Purchase Quantity
 shop.vipPoint.purchaseResultTitle,VIPポイント獲得,Earn VIP Points
 shop.vipPoint.soldOutPop.title,確認,Confirm
-shop.vipPoint.soldOutPop.text,VIPポイントは購入上限数に達しています,VIPポイントは購入上限数に達しています
 decorationEvent.confirmationTitle,再生確認,Confirm Unlock
 decorationEvent.decorationComment,%{idolName} の飾り付けコミュを\n解放しました\n\n再生しますか？,%{idolName}'s decoration commu\nhas been unlocked.\nPlay it?
 decorationEvent.donationComment,%{idolName} の差し入れコミュを\n解放しました\n\n再生しますか？,%{idolName}'s gift commu\nhas been unlocked.\nPlay it?
 decorationEvent.presentComment,%{idolName} のスペシャルコミュを\n解放しました\n\n再生しますか？,%{idolName}'s special commu\nhas been unlocked.\nPlay it?
-decorationEvent.characterSelectPop.itemNameText.decoration,【’24Xmas】飾り付け 所持数 :,【’24Xmas】Decor Owned:
-decorationEvent.characterSelectPop.itemNameText.present,【’24Xmas】プレゼント所持数:,【’24Xmas】Presents Owned:
-decorationEvent.characterSelectPop.itemNameTextValentine2025.decoration,【’25VD】差し入れ 所持数 :,【’25VD】Gifts Owned:
-decorationEvent.characterSelectPop.itemNameTextValentine2025.present,【’25VD】プレゼント所持数:,【’25VD】Presents Owned:
-twitter.personalLimitRateDialog.title,利用回数制限エラー,利用回数制限エラー
-twitter.personalLimitRateDialog.description,連携している外部サービスの利用回数制限を越えました\n\nしばらく時間をおいてから再度お試しください,連携している外部サービスの利用回数制限を越えました\n\nしばらく時間をおいてから再度お試しください
+decorationEvent.characterSelectPop.itemNameText.decoration,【’24Xmas】飾り付け 所持数 :,【'24Xmas】Decor Owned:
+decorationEvent.characterSelectPop.itemNameText.present,【’24Xmas】プレゼント所持数:,【'24Xmas】Presents Owned:
+decorationEvent.characterSelectPop.itemNameTextValentine2025.decoration,【’25VD】差し入れ 所持数 :,【'25VD】Gifts Owned:
+decorationEvent.characterSelectPop.itemNameTextValentine2025.present,【’25VD】プレゼント所持数:,【'25VD】Presents Owned:
 autoPlay.settingContentLabel,オート%{number},Auto %{number}
 daifugo.cardEffect.nine_reverse,9リバース,9 Reverse
 daifugo.cardEffect.ten_drop,10捨て,10 Drop
@@ -2914,7 +2658,6 @@ characterQuestionAndAnswer.voteClosedDialog.text,投票は締め切られてい�
 characterQuestionAndAnswer.giveGiftClosedDialog.title,イベント終了,Event Over
 characterQuestionAndAnswer.giveGiftClosedDialog.text,イベント期間は終了しています,The event has ended
 characterQuestionAndAnswer.answerReleaseClosedDialog.title,イベント終了,Event Over
-characterQuestionAndAnswer.answerReleaseClosedDialog.text,イベントは終了しています\n%{openAt}以降にアルバムの鍵で解放できます,イベントは終了しています\n%{openAt}以降にアルバムの鍵で解放できます
 characterQuestionAndAnswer.answerOpenDialog.title,回答解放,Unlock Answer
 characterQuestionAndAnswer.answerOpenDialog.text,%{currencyName}を消費して\n以下の質問の回答を解放しますか?,Spend %{currencyName} to unlock\nthe answer to the question?
 characterQuestionAndAnswer.answerOpenDialog.useItemText,以下のアイテムを使用して\n回答を解放しますか?,Unlock the answer by using the following item?
@@ -2923,16 +2666,12 @@ characterQuestionAndAnswer.answerReleaseFailureDialog.itemNoneText,%{itemName}�
 characterQuestionAndAnswer.answerReleaseFailureDialog.releasedText,すでに解放済みです,Already Unlocked
 characterQuestionAndAnswer.voteDialog.title,投票,Vote
 characterQuestionAndAnswer.voteDialog.text,%{name}に投票します,Vote for %{name}
-characterQuestionAndAnswer.voteDialog.unitNum,1票 %{unit}pt x,1票 %{unit}pt x
 characterQuestionAndAnswer.voteDialog.dailyLimitNun,%{remaining}票 / %{max}票,%{remaining} votes / %{max} votes
 characterQuestionAndAnswer.voteDialog.allVoteNum,%{num}票,%{num} votes
 characterQuestionAndAnswer.voteDialog.getGiftNotice,あと%{remaining}票で花束獲得(%{current}/%{max}),%{remaining} votes left until bouquet obtained (%{current}/%{max})
 characterQuestionAndAnswer.voteDialog.allGetGiftNotice,全ての花束を獲得しました,Obtained all bouquets
 characterQuestionAndAnswer.returnGiftDialog.title,報酬獲得,Earned Rewards
 characterQuestionAndAnswer.returnGiftDialog.message,%{name}\nを獲得しました,Obtained\n%{name}
-common.tenThousand,万,万
-common.oneHundredMillion,億,億
-common.oneTrillion,兆,兆
 eventPoint.characterQuestionAndAnswer.50052,ローズpt,Rose pts
 gameEvent.tapCounterEvent.effectNone,効果なし,No Effect
 gameEvent.tapCounterEvent.getOfflinePointPopTitle,イベント再開,Event Resume
@@ -2950,24 +2689,14 @@ gradeFesConcert.judgeAppealBonusHistoryDialog.turn,%{turn}ターン目に獲得,
 gradeFesConcert.skillAndTensionResetDialog.title,スキル、テンション再抽選,Reset Skills & Tension
 gradeFesConcert.skillAndTensionResetDialog.description,フェス参加権を1消費し、ライブスキル、パッシブスキル、アビリティ、\nテンション、アピール特別ボーナスを再抽選します,"Consume 1 Fes Entry and reroll Live Skills, Passive Skills,\nAbilities, Tension and Special Appeal bonuses."
 gradeFesConcert.skillAndTensionResetDialog.caution1,・同じライブスキル、パッシブスキル、アビリティ、テンション、\nアピール特別ボーナスが再度抽選される場合があります,"・Same Live Skill, Passive Skill, Ability, Tension,\nAppeal and Special Bonus may be drawn again."
-gradeFesConcert.skillAndTensionResetDialog.caution2,・再抽選により変更されたライブスキルは、\n使用済みライブスキルにはならず次の抽選候補に含まれます,・再抽選により変更されたライブスキルは、\n使用済みライブスキルにはならず次の抽選候補に含まれます
-gradeFesConcert.skillAndTensionResetDialog.caution3,・再抽選により変更されたパッシブスキル、アビリティの\n発動回数はリセットされます,・再抽選により変更されたパッシブスキル、アビリティの\n発動回数はリセットされます
-gradeFesConcert.skillAndTensionResetDialog.caution4,・再抽選ではCHANGEの効果は発揮しません,・再抽選ではCHANGEの効果は発揮しません
-gradeFesConcert.skillAndTensionResetDialog.noticeText,再抽選は1ターン目にのみ利用可能です\nライブスキル交換、クイックスキルの使用後は再抽選は行えません,再抽選は1ターン目にのみ利用可能です\nライブスキル交換、クイックスキルの使用後は再抽選は行えません
 gradeFesConcert.judgeAppealBonusDetailDialog.title,アピール特別ボーナス,Special Appeal Bonus
-gradeFesConcert.judgeAppealBonusDetailDialog.description,この審査員を対象にライブスキル、思い出アピールを\n使用することで以下の効果を獲得できます,この審査員を対象にライブスキル、思い出アピールを\n使用することで以下の効果を獲得できます
-gradeFesConcert.judgeAppealBonusDetailDialog.grantTurn,【出現ターン : %{value}】,【出現ターン : %{value}】
-gradeFesConcert.judgeAppealBonusDetailDialog.condition.score_higher,【条件 : 興味値%{value}%以上】,【条件 : 興味値%{value}%以上】
-gradeFesConcert.judgeAppealBonusDetailDialog.condition.score_lower,【条件 : 興味値%{value}%以下】,【条件 : 興味値%{value}%以下】
 gradeFesConcert.judgeAppealBonusDetailDialog.noConditionText,【条件 : なし】,【Cond.: None】
-gradeFesConcert.judgeAppealBonusDetailDialog.activationCount,【ボーナス出現回数 : %{value}】,【ボーナス出現回数 : %{value}】
 gradeFesConcert.judgeAppealBonusDetailDialog.noLimitActivationCountText,制限なし,No Limits
 gradeFesConcert.appealStatusText,%{name}のアピール状況,%{name}'s Appeal Status
 gradeFesReady.judgeDetailDialogTitle,審査員詳細,Judge Details
 filter.categories.idolState,アイドルの状態,Idol's State
 filter.texts.idolState.foil,フォイル化\nあり,Has\nFoil
 filter.texts.idolState.canAwake,メモリー\nブーストあり,Can\nMemory Boost
-characterAlbum.commu.awakeCommunicationReleasedConditionText,%{name}のメモリーブースト達成報酬で解放,%{name}のメモリーブースト達成報酬で解放
 characterAlbum.costumeDisplay.plain,私服衣装,Regular Outfit
 characterAlbum.costumeDisplay.concert,ライブ衣装,Live Outfit
 characterAlbum.costumeDisplay.expansion,特別衣装,Special Outfit
@@ -2975,27 +2704,12 @@ common.growthSkill.conditionSeparator,\[Lv.条件:(.*)\]$,\[Lv.Cond:(.*)\]$
 common.refrainSkill.name,リフレインアピール,Refrain Appeal
 common.refrainSkill.conditionSeparator,\[条件:(.*)\]$,\[Cond:(.*)\]$
 common.refrainSkill.refrainSkillCondition,[条件:%{condition}]\n%{title},[Cond:%{condition}]\n%{title}
-common.refrainSkill.notApplicableText, 「リフレインの効果の対象となるアピールがありません」, 「リフレインの効果の対象となるアピールがありません」
 extraCampaign.result.outerLinkConfirmationDialog.title,個人情報入力へ,Enter Personal Info
 extraCampaign.result.outerLinkConfirmationDialog.description,外部サイトに移動します,You will be redirected to an external site.
-extraCampaign.result.outerLinkConfirmationDialog.notices.1,以下のフォームで住所情報入力まで完了してください\n入力されない場合、参加権が無効となりますのでご注意ください,以下のフォームで住所情報入力まで完了してください\n入力されない場合、参加権が無効となりますのでご注意ください
 evolution.parallelIdolLetterRelease.idolComment,アイドルからの手紙\n[%{idolName}]が\n解放されました,Letter from Idol\n[%{idolName}] has\nbeen unlocked.
-evolution.parallelIdolLetterRelease.staffComment,特別な手紙\n[%{idolName}]が\n解放されました,特別な手紙\n[%{idolName}]が\n解放されました
-evolution.parallelIdolLetterVoiceRelease.idolComment,アイドルからの手紙(ボイス)\n[%{idolName}]が\n解放されました,アイドルからの手紙(ボイス)\n[%{idolName}]が\n解放されました
-evolution.parallelIdolLetterVoiceRelease.staffComment,特別な手紙(ボイス)\n[%{idolName}]が\n解放されました,特別な手紙(ボイス)\n[%{idolName}]が\n解放されました
-evolution.castingIdolScriptRelease.comment,[%{idolName}]の\n%{contentName}が解放されました,[%{idolName}]の\n%{contentName}が解放されました
-evolution.castingIdolScriptVoiceRelease.comment,[%{idolName}]の\n%{contentName}ボイスが解放されました,[%{idolName}]の\n%{contentName}ボイスが解放されました
-evolution.reward.getCostumeRelease,・特別衣装%{number},・特別衣装%{number}
 evolution.reward.getWhisperVoice,・ささやきボイス,・ASMR Voice
-evolution.infoToPlayWhisperVoice,ささやきボイスは\nサポートアイドル詳細で再生が可能です,ささやきボイスは\nサポートアイドル詳細で再生が可能です
 awakeIdol.confirm.title,メモリーブースト,Memory Boost
-awakeIdol.confirm.comment,メモリーチャームを消費して\n%{name}を\nメモリーブーストします,メモリーチャームを消費して\n%{name}を\nメモリーブーストします
-awakeIdol.confirm.notice1,メモリーチャームが不足しています,メモリーチャームが不足しています
-awakeIdol.confirm.notice2,前段階のメモリーブースト完了後、メモリーブーストが可能です,前段階のメモリーブースト完了後、メモリーブーストが可能です
 awakeIdol.awakeStepResultDialog.title,解放,Unlock
-awakeIdol.awakeStepResultDialog.header,%{name}を\n%{awakeStep}段階メモリーブーストしたため,%{name}を\n%{awakeStep}段階メモリーブーストしたため
-awakeIdol.awakeStepResultDialog.footer,が解放されました,が解放されました
-awakeIdol.awakeStepResultDialog.rewardSkill,メモリーブーストスキル%{releasedStep}段階目,メモリーブーストスキル%{releasedStep}段階目
 awakeIdol.awakeStepReward.skill_shorten,スキル解放,Unlock Skill
 awakeIdol.awakeStepReward.skill,メモリーブースト\nスキル解放,Memory Boost\nSkill Unlock
 awakeIdol.awakeStepReward.form_change,メモリースタイル,Memory Style
@@ -3006,30 +2720,14 @@ awakeIdol.characterAwakeRewardConditionDialog.rewardStatus,%{name}の基礎能�
 awakeIdol.characterAwakeRewardConditionDialog.rewardConditions.fes_idol_count_by_rank,%{name}の%{rank}ランク以上のフェスアイドルを\n%{conditionValue2}人誕生させる,Create %{conditionValue2} %{rank} Rank\nor higher Fes Idol for %{name}
 awakeIdol.characterAwakeRewardConditionDialog.rewardConditions.grade_fes_rank,グレードフェスでグレード%{conditionValue1}になる,Reach Rank %{conditionValue1} in Grade Fes
 awakeIdol.characterAwakeRewardConditionDialog.rewardConditions.trust_level,%{name}の信頼度Lv.%{conditionValue1}以上になる,Reach Trust Lv. %{conditionValue1} for %{name}
-awakeIdol.characterAwakeRewardObtainDialog.title,メモリーブースト達成報酬,メモリーブースト達成報酬
 fes.result.scoreDetail.appealPoint,アピールポイント,Appeal Points
 fes.deckMemberBonusStatus.awakeUnitBonus,メモリーブーストボーナス %{value}％,Memory Boost Bonus %{value}％
-gameEvent.hitAndBlowEvent.startGamePop.title,シナリオ再生確認,シナリオ再生確認
-gameEvent.hitAndBlowEvent.startGamePop.text,オープニング\n%{name}\nを再生しますか？,オープニング\n%{name}\nを再生しますか？
 gameEvent.hitAndBlowEvent.resumeGamePop.title,確認,Confirm
-gameEvent.hitAndBlowEvent.resumeGamePop.text,プレイ中のゲームがあります\n再開しますか？,プレイ中のゲームがあります\n再開しますか？
-gameEvent.hitAndBlowEvent.onReleaseCharacterPop.title,再生確認,再生確認
-gameEvent.hitAndBlowEvent.onReleaseCharacterPop.text,%{characterName}のコミュを\n解放しました\n\n再生しますか？,%{characterName}のコミュを\n解放しました\n\n再生しますか？
-gameEvent.hitAndBlowEvent.exchangeItemNotEnoughPop.title,アイテム確認,アイテム確認
-gameEvent.hitAndBlowEvent.exchangeItemNotEnoughPop.text,解放アイテムを所持していません\nショップで購入しますか？,解放アイテムを所持していません\nショップで購入しますか？
 gameEvent.hitAndBlowEvent.commuListPop.title,コミュ一覧,List of Commu
-gameEvent.hitAndBlowEvent.rewardReceivePop.title,報酬受け取り,報酬受け取り
-gameEvent.hitAndBlowEvent.rewardReceivePop.text,以下の報酬を受け取りました,以下の報酬を受け取りました
-gameEvent.hitAndBlowEvent.endingCommuUnlockPop.title,コミュ解放,コミュ解放
-gameEvent.hitAndBlowEvent.endingCommuUnlockPop.text,以下のコミュを解放しました\nコミュ一覧から再生可能です,以下のコミュを解放しました\nコミュ一覧から再生可能です
-gasha.scoutGasha.useConfirmation.multiDescription,セレクションチケットを消費して\n%{name}\nを%{exchangeNum}枚獲得します\nよろしいですか？,セレクションチケットを消費して\n%{name}\nを%{exchangeNum}枚獲得します\nよろしいですか？
-gasha.whisperVoiceIdolGetPop.title,ささやきボイス付きアイドル加入,ささやきボイス付きアイドル加入
-gasha.whisperVoiceIdolGetPop.text,%{idolName}\nが加入したため\n%{title}\nが解放されました\n\nサポートアイドル詳細で再生が可能です,%{idolName}\nが加入したため\n%{title}\nが解放されました\n\nサポートアイドル詳細で再生が可能です
 header.awakeIdolList,メモリーブーストアイドル選択,Select Idol to Memory Boost
 header.awakeIdolDetail,メモリーブースト,Memory Boost
 homeDeck.illustDescriptionLabelText.plain,私服衣装,Regular Outfit
 homeDeck.illustDescriptionLabelText.concert,ライブ衣装,Live Outfit
-homeDeck.illustDescriptionLabelText.idol_illust,特別イラスト  %{stage}/%{maxStage},特別イラスト  %{stage}/%{maxStage}
 homeDeck.illustDescriptionLabelText.picture_motion_plain,私服衣装,Regular Outfit
 homeDeck.illustDescriptionLabelText.picture_motion_concert,ライブ衣装,Live Outfit
 homeDeck.illustDescriptionLabelText.awake_concert,メモリースタイル,Memory Style
@@ -3037,10 +2735,7 @@ supportIdolDetail.IllustReleaseOpenConditionDialog.title,特別イラスト公�
 supportIdolDetail.IllustReleaseOpenConditionDialog.description,特訓回数%{times}回で\n特別イラストが解放されます,A special illustration will be unlocked\nafter evolving %{times} times.
 supportIdolDetail.IllustReleaseOpenConditionDialog.illustSelectLock,　特訓回数%{times}回で\n特別イラストが解放されます,　A special illustration will be unlocked\nafter evolving %{times} times.
 idolDetail.fromGashaNoticeWithIllustRelease,特別イラストに切り替えはできません,Cannot switch to other illustration
-idolDetail.whisperVoicePlayPop.title,ささやきボイス再生確認,ささやきボイス再生確認
-idolDetail.whisperVoicePlayPop.text,ささやきボイス音声を再生します\n\n快適に楽しむためには、ヘッドホンまたは\nイヤホンの使用をおすすめします,ささやきボイス音声を再生します\n\n快適に楽しむためには、ヘッドホンまたは\nイヤホンの使用をおすすめします
 idolDetail.whisperVoiceDetailDialog.title,%{title} 詳細,%{title} Details
-idolDetail.whisperVoiceDetailDialog.text,%{title}を再生できます,%{title}を再生できます
 idolDetail.produceIdolStatusUpText,基礎能力UP：,Base Stat UP:
 idolDetail.produceIdolStatusUpPop.foilEffect,フォイル化,Foil
 idolDetail.produceIdolStatusUpPop.awakeEffect,メモリーブースト,Memory Boost
@@ -3053,9 +2748,6 @@ idolDetail.letterFromIdolDetailDialog.staff.description,パラレルコレクシ
 idolDetail.letterFromIdolDetailDialog.staff.condition,・特訓2回目「手紙解放」\n・特訓4回目「手紙のボイス解放」,"・Evolve 2 times ""Letter Unlocked""\n・Evolve 4 times ""Voiced Letter Unlocked"""
 idolDetail.letterFromIdolDetailDialog.staff.message,特訓2回目で、手紙が解放\n特訓4回目で、キャラがあなたへの手紙を読み上げてくれます,"After evolving 2 times, the letter will be unlocked.\nAfter evolving 4 times, the idol will read it out loud."
 idolDetail.scriptDetailDialog.title,「台本」の詳細,"""Script"" Details"
-idolDetail.scriptDetailDialog.description,キャスティングコレクションのアイドルが\n演じる台本を閲覧できます,キャスティングコレクションのアイドルが\n演じる台本を閲覧できます
-idolDetail.scriptDetailDialog.condition,・特訓2回目「台本解放」\n・特訓4回目「台本のボイス解放」,・特訓2回目「台本解放」\n・特訓4回目「台本のボイス解放」
-idolDetail.scriptDetailDialog.message,特訓2回目で、台本が解放\n特訓4回目で、台本の内容を演じてくれます,特訓2回目で、台本が解放\n特訓4回目で、台本の内容を演じてくれます
 idolDetail.IllustReleaseOpenConditionDialog.title,特別イラスト公開,Unlock Special Illust
 idolDetail.IllustReleaseOpenConditionDialog.description,特訓することで\n特別イラストが解放されます,Unlock special illustrations\nby evolving.
 produceAction.actionTypeTab.jointPractice.efficiency,練習効率 %{efficiency}%,Efficiency %{efficiency}%
@@ -3073,22 +2765,19 @@ letterFromIdol.staff.title,特別な手紙,Special Letter
 letterFromIdol.staff.voiceLockMessage,キャラを★4にすると\nキャラが手紙を読み上げてくれます,"If Character reaches 4★,\nthey will read the letter out loud."
 scriptViewer.voiceLockMessage,アイドルを★4にすると\nアイドルが台本を読み上げてくれます,"If Idol reaches 4★,\nthey will read the script out loud."
 decorationEvent.specialComment,%{idolName} のスペシャルコミュを\n解放しました\n\n再生しますか？,%{idolName}'s Special Commu\nhas been unlocked.\nDo you want to watch it?
-decorationEvent.characterSelectPop.itemNameTextChristmas2025.decoration,【’25Xmas】プレゼント 所持数 :,[’25Xmas] Presents:
-decorationEvent.characterSelectPop.itemNameTextChristmas2025.present,【’25Xmas】アイドルとのクリスマス 所持数 :,[’25Xmas] Christmas w/ Idol:
+decorationEvent.characterSelectPop.itemNameTextChristmas2025.decoration,【’25Xmas】プレゼント 所持数 :,['25Xmas] Presents:
+decorationEvent.characterSelectPop.itemNameTextChristmas2025.present,【’25Xmas】アイドルとのクリスマス 所持数 :,['25Xmas] Christmas w/ Idol:
 common.awake_item,メモリーチャーム,Memory Charm
-fes.fesDeck.fesIdolConfirmContainerAttention.text,基礎能力は予測となります。編成アイドルの所持スキルにより変動する場合があります,基礎能力は予測となります。編成アイドルの所持スキルにより変動する場合があります
 homeDeck.illustDescriptionLabelText.support_plain,通常イラスト,Normal Illustration
 homeDeck.illustDescriptionLabelText.support_idol_illust,特別イラスト %{stage}/%{maxStage},Special Illust %{stage}/%{maxStage}
 supportIdolDetail.illustReleaseOpenConditionDialog.title,特別イラスト公開,Unlock Special Illust
-supportIdolDetail.illustReleaseOpenConditionDialog.description,特訓回数%{times}で\n特別イラストが解放されます,特訓回数%{times}で\n特別イラストが解放されます
-supportIdolDetail.illustReleaseOpenConditionDialog.illustSelectLock,　特訓回数%{times}で\n特別イラストが解放されます,　特訓回数%{times}で\n特別イラストが解放されます
 supportIdolDetail.illustReleaseOpenConditionDialog.timesFmt,%{num}回,%{num}x
 idolDetail.illustReleaseOpenConditionDialog.title,特別イラスト公開,Unlock Special Illust
 idolDetail.illustReleaseOpenConditionDialog.description,特訓することで\n特別イラストが解放されます,Unlock special illustrations\nby evolving.
 filterPop.filter.communicationLevelPoint,コミュニケーション\nポイント,Communication\nPoint
 rewardSkinName,%{skinName}の衣装,%{skinName}'s Outfit
-decorationEvent.characterSelectPop.itemNameTextValentine2026.decoration,【’26VD】差し入れ 所持数 :,【’26VD】Gifts:
-decorationEvent.characterSelectPop.itemNameTextValentine2026.present,【’26VD】プレゼント所持数:,【’26VD】Presents:
+decorationEvent.characterSelectPop.itemNameTextValentine2026.decoration,【’26VD】差し入れ 所持数 :,【'26VD】Gifts:
+decorationEvent.characterSelectPop.itemNameTextValentine2026.present,【’26VD】プレゼント所持数:,【'26VD】Presents:
 common.urText,UR,UR
 common.ssrText,SSR,SSR
 common.srText,SR,SR
@@ -3102,73 +2791,32 @@ filter.categories.pokerIdolParameterTier,ステータスランク,Status Rank
 filter.categories.pokerFesDeckSkill,スキル効果,Skill Effect
 filter.categories.pokerFesDeckSkillTargetHand,スキル対象,Skill Target
 filter.categories.pokerFesDeckMark,ステージアイドルマーク,Stage Idol Mark
-filter.cautions.pokerFesDeckMark,ステージアイドル詳細から好きなアイドルマークを設定できます,ステージアイドル詳細から好きなアイドルマークを設定できます
 filter.texts.pokerTierRangeSeparator,〜,〜
 pokerHome.header,283ステージ,283 Stage
 pokerHome.staminaGauge,%{current} / %{max},%{current} / %{max}
 pokerHome.pokerHandsListDialog.title,役一覧,List of Hands
 pokerHome.pokerResumeDialog.title,プロデュース再開,Resume Produce
 pokerHome.pokerResumeDialog.progress,シーズン%{season} / 残り%{week}週,Season %{season} / %{week} weeks left
-pokerHome.pokerRetireDialog.comment1,プロデュース中のデータは失われます\n消費したスタミナは返却されません\nステージアイドルは誕生しません\nプロデュースによる報酬の獲得はありません,プロデュース中のデータは失われます\n消費したスタミナは返却されません\nステージアイドルは誕生しません\nプロデュースによる報酬の獲得はありません
-pokerHome.pokerRetireDialog.comment2,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします
-pokerFesDeckList.title,ステージアイドル一覧,ステージアイドル一覧
-pokerFesDeckList.groupSettingPopTitle,グループ設定,グループ設定
-pokerFesDeckList.achievementPop.title,実績一覧,実績一覧
-pokerFesDeckList.achievementPop.noAchievement,実績を獲得していません,実績を獲得していません
-pokerFesDeckList.bulkSelectResultPop.title,一括選択結果,一括選択結果
-pokerFesDeckList.bulkSelectResultPop.selectIdolNum,選択アイドル数,選択アイドル数
-pokerFesDeckList.bulkSelectResultPop.selectExist,条件に合致する\nステージアイドルを選択しました,条件に合致する\nステージアイドルを選択しました
-pokerFesDeckList.bulkSelectResultPop.selectNotExist,選択条件に合致する\nステージアイドルがいませんでした,選択条件に合致する\nステージアイドルがいませんでした
-pokerJokerList.title,心得一覧,心得一覧
-pokerAchievementList.title,獲得実績一覧,獲得実績一覧
-pokerAchievementList.emptyNotice,獲得した実績はありません,獲得した実績はありません
 pokerAchievementList.rarityAcquisitionStatus,%{possessionCountByRarity}/%{totalCountByRarity},%{possessionCountByRarity}/%{totalCountByRarity}
 pokerAchievementList.secretText,?????,?????
 pokerDeckDetail.fesDeckTitle,ステージアイドル詳細,Stage Idol Details
 pokerDeckDetail.playDeckTitle,ユニット詳細,Unit Details
 pokerDeckDetail.produceResultTitle,ステージアイドル誕生,Create Stage Idol
 pokerDeckDetail.canNotTradeDialog.title,確認,Confirm
-pokerDeckDetail.canNotTradeDialog.lockedDeck,保護中のため移籍できません,保護中のため移籍できません
-pokerDeckDetail.canNotTradeDialog.defaultDeck,このステージアイドルは移籍できません,このステージアイドルは移籍できません
 pokerDeckDetail.tradeConfirmDialog.title,移籍確認,Confirm Trade
-pokerDeckDetail.tradeConfirmDialog.comment.default,このステージアイドルとはお別れすることになります\n移籍を確定してよろしいですか？,このステージアイドルとはお別れすることになります\n移籍を確定してよろしいですか？
-pokerDeckDetail.tradeConfirmDialog.multiTradeDescription,以下のステージアイドルの移籍を確定してよろしいですか？,以下のステージアイドルの移籍を確定してよろしいですか？
-pokerDeckDetail.tradeConfirmDialog.fesDeckRankS1Notice,S1ランク以上のステージアイドルが含まれています,S1ランク以上のステージアイドルが含まれています
-pokerDeckDetail.tradeConfirmDialog.overSRNotice,レアリティの高いステージアイドルが選択されています,レアリティの高いステージアイドルが選択されています
-pokerDeckDetail.tradeConfirmDialog.tradeConfirmNotice,この動作は取り消すことができません,この動作は取り消すことができません
-pokerDeckDetail.tradeResultDialog.title,移籍結果,移籍結果
 pokerDeckDetail.tradeResultDialog.comment1,ステージアイドル,Stage Idol
 pokerDeckDetail.tradeResultDialog.idolName,%{idolName},%{idolName}
-pokerDeckDetail.tradeResultDialog.comment2,の移籍により,の移籍により
 pokerDeckDetail.tradeResultDialog.money,%{money}マニー,%{money} Money
-pokerDeckDetail.tradeResultDialog.comment3,を獲得しました,を獲得しました
-pokerDeckDetail.tradeResultDialog.comment4,ステージアイドルの移籍により,ステージアイドルの移籍により
 pokerDeckDetail.fesDeckMarkSelectDialog.title,ステージアイドルマーク,Stage Idol Mark
 pokerProduce.top.title,ゲームトップ,Game TOP
 pokerProduce.deck.areaSelectTitle,ステージ選択,Select Stage
 pokerProduce.deck.areaCloseAt,%{closeAt} まで,Until %{closeAt}
 pokerProduce.deck.deckEditTitle,ユニット編成,Organize Unit
 pokerProduce.deck.edit.bonusRate,%{value}%,%{value}%
-pokerProduce.deck.startProducePop.title,使用確認,使用確認
-pokerProduce.deck.memberShortageNotice,アイドルが選択されていないので\nスタートできません,アイドルが選択されていないので\nスタートできません
-pokerProduce.deck.skillNotice,スキルは最大レベルの状態を表示しています,スキルは最大レベルの状態を表示しています
-pokerProduce.selectBossBlindDialog.title,ステージ内容選択,ステージ内容選択
-pokerProduce.selectBossBlindDialog.randomDescription,ステージ開始時に公開されます,ステージ開始時に公開されます
 pokerProduce.costumeChangeDialog.title,衣装変更,Change Outfit
-pokerProduce.idolDeckPossessionLimitDialog.title,ステージアイドル数上限,ステージアイドル数上限
-pokerProduce.idolDeckPossessionLimitDialog.text,ステージアイドル数が上限に達しています\nプロデュースを開始するには\nステージアイドルを移籍してください,ステージアイドル数が上限に達しています\nプロデュースを開始するには\nステージアイドルを移籍してください
 pokerProduce.option.title,オプション,Option
 pokerProduce.option.commuSkip,コミュのスキップ,Skip Commu
-pokerProduce.option.actionConfirmationPop,予定を選択する時に確認画面を表示,予定を選択する時に確認画面を表示
 pokerProduce.blindInfo.scoreFormat,%{value}pt,%{value}pt
-pokerProduce.blindInfo.lowerScore,目標スコア/下限,目標スコア/下限
-pokerProduce.blindInfo.upperScore,目標スコア/上限,目標スコア/上限
-pokerProduce.freeTimeAction.addCardDescription,フォトライブラリーに1~2枚新しいフォトカードを追加することができます,フォトライブラリーに1~2枚新しいフォトカードを追加することができます
-pokerProduce.freeTimeAction.removeCardDescription,フォトライブラリーから1~2枚フォトカードを削除することができます,フォトライブラリーから1~2枚フォトカードを削除することができます
-pokerProduce.freeTimeAction.businessDescription,メンタルを消費し、経験を獲得することができます,メンタルを消費し、経験を獲得することができます
-pokerProduce.freeTimeAction.restDescription,メンタルを回復することができます,メンタルを回復することができます
-pokerProduce.freeTimeAction.nonTargetDescription,予定を選択します,予定を選択します
-pokerProduce.selectBusiness.notice,アイドルが向かう営業を決めましょう！,アイドルが向かう営業を決めましょう！
 pokerProduce.selectBusiness.shortageMessage,メンタル不足,Not Enough Mental
 pokerProduce.startSeason.seasonName,シ ー ズ ン %{seasonNum},Season %{seasonNum}
 pokerProduce.shop.purchase,習得,Acquire
@@ -3178,18 +2826,9 @@ pokerProduce.shop.soldText,心得を忘れました,Forgotten
 pokerProduce.shopClosingConfirmationDialog.title,自主練,Free Training
 pokerProduce.shopClosingConfirmationDialog.description,自主練を終了してよろしいですか？,Finish Free Training?
 pokerProduce.backToHomeAndGiveUpPop.title,トップに戻る・諦める,Return to Top・Give Up
-pokerProduce.backToHomeAndGiveUpPop.description,現在の内容を保存してトップに戻るか\n諦めて現在の内容で\nステージアイドルを誕生させることができます,現在の内容を保存してトップに戻るか\n諦めて現在の内容で\nステージアイドルを誕生させることができます
 pokerProduce.addPlayingCardsConfirmDialog.title,フォトカード追加確認,Added Photo Cards
-pokerProduce.addPlayingCardsConfirmDialog.description,フォトライブラリーにフォトカードを追加できます\nフォトカードを追加しますか？,フォトライブラリーにフォトカードを追加できます\nフォトカードを追加しますか？
-pokerProduce.addPlayingCardsConfirmDialog.notice,フォトカード追加を実行すると、他の予定は実行できません,フォトカード追加を実行すると、他の予定は実行できません
-pokerProduce.addPlayingCardsLayer.description,フォトライブラリーに加えるフォトカードを\n%{maxSelectableCount}枚まで選択してください,フォトライブラリーに加えるフォトカードを\n%{maxSelectableCount}枚まで選択してください
 pokerProduce.removePlayingCardsConfirmDialog.title,フォトカード削除確認,Removed Photo Cards
-pokerProduce.removePlayingCardsConfirmDialog.description,フォトライブラリーからフォトカードを削除できます\nフォトカードを削除しますか？,フォトライブラリーからフォトカードを削除できます\nフォトカードを削除しますか？
-pokerProduce.removePlayingCardsConfirmDialog.notice,フォトカード削除を実行すると、他の予定は実行できません,フォトカード削除を実行すると、他の予定は実行できません
-pokerProduce.removePlayingCardsLayer.description,フォトライブラリーから削除するフォトカードを\n%{maxSelectableCount}枚まで選択してください,フォトライブラリーから削除するフォトカードを\n%{maxSelectableCount}枚まで選択してください
-pokerProduce.playingCardsDialog.remainingCount,残り手札 %{remainingCount}枚,残り手札 %{remainingCount}枚
 pokerProduce.playingCardsDialog.unit,%{count}枚,%{count} cards
-pokerProduce.turnProgressDialog.title,進行ターン,進行ターン
 pokerProduce.turnProgressDialog.turn,%{turn}ターン目,Turn %{turn}
 pokerFes.top.title,エンドコンテンツトップ,End Content
 pokerCommon.defaultPositionName.suit1,ステラ,Stella
@@ -3207,17 +2846,6 @@ pokerCommon.idolSkillListDialog.title,リーダーステージスキル,Leader S
 pokerCommon.idolSkillListDialog.skillLv,Lv.%{skillStage},Lv.%{skillStage}
 pokerCommon.idolSkillListDialog.currentSkillLv,現在Lv.%{skillStage},Current Lv.%{skillStage}
 pokerCommon.supportIdolDetailDialog.title,サポートアイドル詳細,Support Idol Details
-pokerCommon.supportIdolDetailDialog.empty,アイドルが設定されていません,アイドルが設定されていません
-pokerCommon.supportIdolDetailDialog.blind.skillActivatable,このアイドルのアクティブステージスキルを発動しますか？,このアイドルのアクティブステージスキルを発動しますか？
-pokerCommon.supportIdolDetailDialog.blind.skillNotCharged,スキルゲージ最大でスキルが発動できます,スキルゲージ最大でスキルが発動できます
-pokerCommon.supportIdolDetailDialog.blind.skillBlockedByStageEffect,ステージ効果の影響で発動できません,ステージ効果の影響で発動できません
-pokerCommon.supportIdolDetailDialog.blind.skillNoDiscardCard,使用済みのフォトカードがありません,使用済みのフォトカードがありません
-pokerCommon.supportIdolDetailDialog.blind.skillNoDeckCard,フォトライブラリーがありません,フォトライブラリーがありません
-pokerCommon.supportIdolDetailDialog.blind.skillNextPlayAlreadyActivated,スキルはすでに発動しています,スキルはすでに発動しています
-pokerCommon.ownedJokersDialog.title,所持心得,所持心得
-pokerCommon.ownedJokersDialog.notice,アイコンをタップして詳細確認,アイコンをタップして詳細確認
-pokerCommon.ownedJokersDialog.empty,心得を所持していません,心得を所持していません
-pokerCommon.jokerDetailDialog.title,心得詳細,心得詳細
 pokerCommon.playingCardDetail.chip,テクニック,Technique
 pokerBlind.blindInfo.normal,レッスン,Lesson
 pokerBlind.blindInfo.boss,ステージ,Stage
@@ -3228,27 +2856,18 @@ pokerBlind.turnStart.currentTurn,%{turn}ターン目,Turn %{turn}
 pokerBlind.turnStart.remainingTurnHeader,残り,Left
 pokerBlind.turnStart.remainingTurn,%{turn}ターン,%{turn} turns left
 pokerBlind.jokerList.reorderNotice,スライドで順番を変更,Slide to change order
-pokerBlind.selectPlayingCards.pileOfCardsDescription,フォトライブラリーからフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください,フォトライブラリーからフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください
-pokerBlind.selectPlayingCards.discardCardsDescription,使用済みのフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください,使用済みのフォトカードを%{maxSelectableCount}枚%{upTo}選択できます\n手札に加えるフォトカードを選んでください
 pokerBlind.selectPlayingCards.upTo,まで,Up to
 pokerBlind.result.title,結果,Results
 pokerBlind.result.idolStatusLimit,/%{limit},/%{limit}
 pokerBlind.result.skillLevel,Lv.%{level}/%{limitLevel},Lv.%{level}/%{limitLevel}
 pokerBlind.stageEffect.retrigger,再発動,Re-Trigger
-pokerBlind.stageEffect.disableReorderMessage,順番は入れ替えられません！,順番は入れ替えられません！
-pokerBlind.stageEffect.repeatHandNoScoreMessage,このステージでは一度出した役は得点になりません,このステージでは一度出した役は得点になりません
-pokerBlind.stageEffect.singleHandNoScoreMessage,このステージでは[%{handName}]しか得点されません,このステージでは[%{handName}]しか得点されません
-pokerBlind.stageEffect.scoreRequiresPlayedCardsMessage,このステージではフォトカードを%{num}枚\n確定しないと得点されません,このステージではフォトカードを%{num}枚\n確定しないと得点されません
 pokerBlind.pokerHandPlayHistoryDialog.title,ポイント詳細,Point Details
-pokerBlind.pokerHandPlayHistoryDialog.targetPoint,成功目標,成功目標
-pokerBlind.pokerHandPlayHistoryDialog.bonusTargetPoint,大成功目標,大成功目標
 pokerBlind.pokerHandPlayHistoryDialog.turn.title,ターン数,Nr. of Turns
 pokerBlind.pokerHandPlayHistoryDialog.turn.value,%{turn}ターン目,Turn %{turn}
 pokerBlind.pokerHandPlayHistoryDialog.pokerHand.title,役,Hand
 pokerBlind.pokerHandPlayHistoryDialog.pokerHand.value,%{handName},%{handName}
 pokerBlind.pokerHandPlayHistoryDialog.pokerHand.playing,プレイ中,Playing
 pokerBlind.pokerHandPlayHistoryDialog.pokerHand.notPlayed,未プレイ,Not Played
-pokerBlind.pokerHandPlayHistoryDialog.scoredPoint.title,獲得pt,獲得pt
 pokerBlind.pokerHandPlayHistoryDialog.scoredPoint.value,%{scoredPoint},%{scoredPoint}
 pokerBlind.pokerHandPlayHistoryDialog.totalPoint.title,累計pt,Cumulative pts
 pokerBlind.pokerHandPlayHistoryDialog.totalPoint.value,%{totalPoint},%{totalPoint}
@@ -3261,37 +2880,18 @@ scriptViewer.title,台本,Script
 topicPath.pokerProduce.areaSelect,ステージ選択,Stage Select
 topicPath.pokerProduce.deckEdit,ユニット編成,Organize Unit
 produce.lockNotice.title,警告,Warning
-produce.lockNotice.start,プロデュース時に不正な挙動を検知したため\nプロデュースをロックしました\nロックは%{minutes}分行われます,プロデュース時に不正な挙動を検知したため\nプロデュースをロックしました\nロックは%{minutes}分行われます
-produce.lockNotice.inProgress,プロデュース時に不正な挙動を検知したため\n現在プロデュースをロックしています\nロック時間は残り%{minutes}分です,プロデュース時に不正な挙動を検知したため\n現在プロデュースをロックしています\nロック時間は残り%{minutes}分です
 idolRoad.needsPokerProduceEnd.title,アイドルロード進行不可,Progress Idol Road Hindered
-idolRoad.needsPokerProduceEnd.message1,%{idolName}は\n現在283ステージをプロデュース中のため\nアイドルロードを進行する事ができません,%{idolName}は\n現在283ステージをプロデュース中のため\nアイドルロードを進行する事ができません
-idolRoad.needsPokerProduceEnd.message2,283ステージのプロデュースを完了するか\n283ステージのプロデュースを終了してください,283ステージのプロデュースを完了するか\n283ステージのプロデュースを終了してください
-idolDetail.tradeResultDialog.comment5,ステージアイドルの移籍により,ステージアイドルの移籍により
-idolDetail.pokerBonusRateDialog.title,283ステージ補正値,283ステージ補正値
 idolDetail.pokerBonusRateDialog.pokerBonusRateLevelRange,Lv.%{levelMin}~%{levelMax},Lv.%{levelMin}~%{levelMax}
 idolDetail.pokerBonusRateValue,%{value}%,%{value}%
 idolDetail.pokerStageSkillName,Lv.%{level} %{skillName},Lv.%{level} %{skillName}
-idolDetail.pokerSkillReleaseConditionEvolution,特訓%{stage}回目で解放,特訓%{stage}回目で解放
-commonMenu.produceRetire.trueEndTeachingComment2,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします,進行中のプロデュースを終了して\n新たなアイドルをプロデュースします
 gameEvent.tapCounterEvent.point,%{point}pt,%{point}pt
-gameEvent.tapCounterEvent.nameOfPointByTap.50065,収穫力,収穫力
 gameEvent.adventureStoryEvent.50050.endingStoryListDialog.lockedTitle,？？？？？,？？？？？
 gameEvent.adventureStoryEvent.50050.obtainItemDialog.itemNameFmt,「%{itemName}」,(%{itemName})
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.conditionItem,「%{name}」所持,「%{name}」所持
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterLikeability,%{name}の好感度が「%{value}」以上,%{name}の好感度が「%{value}」以上
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterCountByLikeability,%{num}人以上の好感度が「%{value}」以上,%{num}人以上の好感度が「%{value}」以上
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.characterCountByLikeability2,各女の子のルートを%{num}人以上選択,各女の子のルートを%{num}人以上選択
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.conditionSuffix,で解放,で解放
 gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.choiceConditionTypes.and,&,&
-gameEvent.adventureStoryEvent.50064.choiceConditionBalloon.choiceConditionTypes.or,、もしくは、\n,、もしくは、\n
 gameEvent.adventureStoryEvent.50064.endingStoryListDialog.titleLabel,エンディング%{endingNumber},Ending %{endingNumber}
 gameEvent.adventureStoryEvent.50064.endingStoryListDialog.lockedTitle,？？？？？,？？？？？
 gameEvent.adventureStoryEvent.50064.obtainItemDialog.itemNameFmt,「%{itemName}」,(%{itemName})
 gameEvent.adventureStoryEvent.speechSilentLetters,\n「」『』（）…、。 ！？―,\n「」『』（）…、。 ！？―
-idolList.emptyMessages.pokerFesDeckList,所持しているステージアイドルがいません,所持しているステージアイドルがいません
-idolList.sale.selectedPokerFesDeckCount,選択ステージアイドル数,選択ステージアイドル数
-idolList.sale.selectedPokerFesDeckTitle,移籍するステージアイドル,移籍するステージアイドル
-gasha.gashaGiftShopListDialog.title,対象アイテム一覧,対象アイテム一覧
 gasha.gashaGiftShopListDialog.expiredAt,%{date} まで,Until %{date}
 gasha.gashaGiftShopListDialog.possessionUncountable,-,-
 gasha.gashaGiftRewardListDialog.title,おまけ詳細,Extras Details
@@ -3299,8 +2899,4 @@ gasha.gashaGiftRewardListDialog.fmtItemName,%{name} x%{num},%{name} x%{num}
 gasha.gashaGiftRewardListDialog.fmtDrawPercentage,%{num}%,%{num}%
 gasha.receiveGashaGiftRewardDialog.title,おまけ獲得確認,Confirm Extras Acquired
 gasha.receiveGashaGiftRewardDialog.fmtItemName,%{name} x%{num},%{name} x%{num}
-gasha.receiveGashaGiftRewardDialog.descConvertedItem,重複したアイテムが変換されました,重複したアイテムが変換されました
-gasha.receiveGashaGiftRewardDialog.noticeConvertion,すでに所持しているアイテムが重複した場合\n交換チケットに変換されます,すでに所持しているアイテムが重複した場合\n交換チケットに変換されます
 header.callFromIdol,アイドルからの電話,Call from Idol
-idolDetail.tradeResultDialog.comment5,ステージアイドルの移籍により,ステージアイドルの移籍により
-profile.options.showUserPokerProduceAchievement,283ステージ実績,283ステージ実績

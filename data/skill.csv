@@ -29,35 +29,35 @@ $noun最大$num倍アピール,$1 Max $2x Appeal,
 $noun＆$noun$num倍アピール,$1＆$2 $3x Appeal,
 $noun＆$noun$percentUP,$1＆$2 $3 UP,
 [$numターン],[$1 Turn(s)],
-[条件:$numターン以前],[Condition: Turn Count ≤ $1] ,
-[条件:$numターン以降],[Condition: Turn Count ≥ $1] ,
-[条件:$name],[Condition: $1] ,
-[条件:$noun],[Condition: $1] ,
-[条件:$num位],[Condition: $1 Place] ,
-[条件:$noun担当],[Condition: $1 Position] ,
-[条件:$noun$num以上],[Condition: $1 ≥ $2] ,
-[条件:$noun$num以下],[Condition: $1 ≤ $2] ,
-[条件:$noun$percent以上],[Condition: $1 ≥ $2] ,
-[条件:$noun$percent以下],[Condition: $1 ≤ $2] ,
-[条件:$nounDOWNが付与されている場合],[Condition: Affected by $1 DOWN] ,
-[条件:$nounUPが付与されている場合],[Condition: Affected by $1 UP] ,
-[条件:$nounCUTが付与されている場合],[Condition: Affected by $1 CUT] ,
-[条件:メランコリーが付与されている場合],[Condition: Affected by Melancholy] ,
-[条件:リザレクション効果が付与されている場合],[Condition: Affected by Resurrection Effect] ,
-[条件:観客$num],[Condition: $1 Judge(s)] ,
-[消去:$nounUP],[Consumes: $1 UP] ,
-[消去:$nounDOWN],[Consumes: $1 DOWN] ,
-[確率:$percent],[Probability: $1] ,
-[確率:$other],[Probability: $1] ,
-[最大:$num回],[Maximum: $1x] ,
-[$nounが高いほど効果UP],[Stronger at High $1] ,
-[$nounが多いほど効果UP],[Stronger at High $1] ,
-[$nounが低いほど効果UP],[Stronger at Low $1] ,
-[$nounが低い程効果UP],[Stronger at Low $1] ,
-[$nounが少ない程効果UP],[Stronger at Low $1] ,
-[$nounが少ないほど効果UP],[Stronger at Low $1] ,
-[$nounが多い程効果UP],[Stronger at High $1] ,
-[超過分は思い出ゲージに変換],[Excess is converted into Memory Gauge] ,
+[条件:$numターン以前],"[Condition: Turn Count ≤ $1] ",
+[条件:$numターン以降],"[Condition: Turn Count ≥ $1] ",
+[条件:$name],"[Condition: $1] ",
+[条件:$noun],"[Condition: $1] ",
+[条件:$num位],"[Condition: $1 Place] ",
+[条件:$noun担当],"[Condition: $1 Position] ",
+[条件:$noun$num以上],"[Condition: $1 ≥ $2] ",
+[条件:$noun$num以下],"[Condition: $1 ≤ $2] ",
+[条件:$noun$percent以上],"[Condition: $1 ≥ $2] ",
+[条件:$noun$percent以下],"[Condition: $1 ≤ $2] ",
+[条件:$nounDOWNが付与されている場合],"[Condition: Affected by $1 DOWN] ",
+[条件:$nounUPが付与されている場合],"[Condition: Affected by $1 UP] ",
+[条件:$nounCUTが付与されている場合],"[Condition: Affected by $1 CUT] ",
+[条件:メランコリーが付与されている場合],"[Condition: Affected by Melancholy] ",
+[条件:リザレクション効果が付与されている場合],"[Condition: Affected by Resurrection Effect] ",
+[条件:観客$num],"[Condition: $1 Judge(s)] ",
+[消去:$nounUP],"[Consumes: $1 UP] ",
+[消去:$nounDOWN],"[Consumes: $1 DOWN] ",
+[確率:$percent],"[Probability: $1] ",
+[確率:$other],"[Probability: $1] ",
+[最大:$num回],"[Maximum: $1x] ",
+[$nounが高いほど効果UP],"[Stronger at High $1] ",
+[$nounが多いほど効果UP],"[Stronger at High $1] ",
+[$nounが低いほど効果UP],"[Stronger at Low $1] ",
+[$nounが低い程効果UP],"[Stronger at Low $1] ",
+[$nounが少ない程効果UP],"[Stronger at Low $1] ",
+[$nounが少ないほど効果UP],"[Stronger at Low $1] ",
+[$nounが多い程効果UP],"[Stronger at High $1] ",
+[超過分は思い出ゲージに変換],"[Excess is converted into Memory Gauge] ",
 トラブル発生率,Trouble Rate,
 必ず最後にアピールを行い,Always Appeal Last,
 必ず最初にアピールを行い,Always Appeal First,
@@ -140,7 +140,6 @@ Viレッスン,Vi Lesson,noun
 初期親愛度,Starting Trust,noun
 絆,Bonds,noun
 テンション,Tension,noun
-ラジオ,Radio,noun
 ボーカルアピール,Vocal Appeal,noun
 ダンスアピール,Dance Appeal,noun
 ビジュアルアピール,Visual Appeal,noun
@@ -239,7 +238,7 @@ Viレッスン,Vi Lesson,noun
 ノクチル,noctchill,name
 シーズ,SHHis,name
 コメティック,CoMETIK,name
-[条件:リラックスが付与されている場合],[Condition: Under effects of Relax] ,
+[条件:リラックスが付与されている場合],"[Condition: Under effects of Relax] ",
 リアクション回避率$percentUP,Reaction Chance $1UP,
 ダメージを受けるまで,Until Damaged,
 ライバルに,All Rivals,
@@ -258,7 +257,7 @@ Viレッスン,Vi Lesson,noun
 安定感のきらめき,Sparkle of Stability,
 表現力のひろがり,Expanse of Expression,
 大いなる一歩,One Big Step,
-すべてのアピール値を$percentUP,All Appeal Effect $1,
+すべてのアピール値を$percentUP,Value of all appeals $1 UP,
 フェスユニット編成時に$nounボーナスを$percent,$2 $1 Bonus when Setting Up Fes Units,
 フェスユニット編成時に全基礎能力へのボーナスを$percent,All Base Values $1 when Setting Up Fes Units,
 思い出アピール未習得,Memory Appeal Unavailable,text
@@ -269,8 +268,7 @@ Viレッスン,Vi Lesson,noun
 リラックス効果$percent付与,Increases Relaxation effect by $1,
 [回復回数増加で効果UP],[Effect UP based on Heal amount],
 アピールUP,Appeal UP,
-すべてのアピール値を$percentUP,Value of all appeals $1 UP,
-[超過思い出変換],[Excess is converted into Memory Gauge] ,
+[超過思い出変換],"[Excess is converted into Memory Gauge] ",
 [条件:回復回数$num回以上],[Condition: Heal at least $1 times],
 $nameアピール,$1 Appeal,
 $nounI,$1 I,
@@ -437,7 +435,7 @@ by to illuminate,by to illuminate,text
 私のレンズの先のこと,私のレンズの先のこと,text
 "2,640のきせき","2,640のきせき",text
 お手をどうぞ,お手をどうぞ,text
-プリズムフレア ,Prism Flare,text
+"プリズムフレア ",Prism Flare,text
 手作りの心遣い,Handmade Consideration,text
 身体に気を付けて,身体に気を付けて,text
 [思いやり]身体に気を付けて,[思いやり]身体に気を付けて,text
@@ -550,7 +548,7 @@ RPGのススメ,RPG Rally,text
 ふたり色 クレオール,ふたり色 クレオール,text
 言,言,text
 [莫レ]言,[莫レ]言,text
-そらあいスウィング,そらあいスウィング,text
+そらあいスウィング,Swing to the Sky,text
 喜劇,喜劇,text
 [紛れもない]喜劇,[紛れもない]喜劇,text
 友情の花吹雪,友情の花吹雪,text
@@ -650,7 +648,7 @@ RPGのススメ,RPG Rally,text
 irodori-corridor,irodori-corridor,text
 静かなおしゃべり,静かなおしゃべり,text
 [騒がしいほど]静かなおしゃべり,[騒がしいほど]静かなおしゃべり,text
-トリッキーナイト,Tricky Night ,text
+トリッキーナイト,Tricky Night,text
 気まぐれクリーミィ,気まぐれクリーミィ,text
 [絶対的]気まぐれクリーミィ,[絶対的]気まぐれクリーミィ,text
 摩的・アンチテーゼ,Mamimian Antithesis,text
@@ -681,7 +679,6 @@ irodori-corridor,irodori-corridor,text
 イン・ザ・ピンク,In The Pink,text
 コミケ102,Comiket 102,text
 ひまな白銀,ひまな白銀,text
-みんなと一緒に,みんなと一緒に,text
 レイニーじゃんじゃん,レイニーじゃんじゃん,text
 ゴシックデコレーション,ゴシックデコレーション,text
 闇鍋上等,First-Class Potluck Hot Pot,text
@@ -727,7 +724,6 @@ irodori-corridor,irodori-corridor,text
 [クローゼットからの]魔法,[クローゼットからの]魔法,text
 落ちる音がする,落ちる音がする,text
 夜が来ても,夜が来ても,text
-[連れて]行くよ,[連れて]行くよ,text
 [連れて]行くよ,[連れて]行くよ,text
 記憶が降る街,記憶が降る街,text
 いたい,いたい,text
@@ -777,7 +773,7 @@ NOT≠EQUAL,NOT≠EQUAL,text
 一夜,one night,text
 [灯って]一夜,[Light up] one night,text
 浮かんでは消える,Ebbs and flows,text
-[本物]浮かんでは消える ,[The genuine thing] ebbs and flows,text
+"[本物]浮かんでは消える ",[The genuine thing] ebbs and flows,text
 ノー・ライフ,No Life,text
 回帰,Recharge,text
 [　　]回帰,[　　] Recharge,text
@@ -929,7 +925,6 @@ IN THE MOOD VOL.3,IN THE MOOD VOL.3,text
 ホーカゴ・ア・ゴーゴー！,ホーカゴ・ア・ゴーゴー！,text
 キング・アンド・ヒーロー,キング・アンド・ヒーロー,text
 『大天使カホエル』,『大天使カホエル』,text
-みんなと一緒に,みんなと一緒に,text
 ヒーローインザパーク,Hero In The Park,text
 鉄板★絶品★海の家,鉄板★絶品★海の家,text
 雨のち、マイヒーロー,雨のち、マイヒーロー,text
@@ -1064,14 +1059,14 @@ SPACE WHAT？,SPACE WHAT?,text
 春告窓,春告窓,text
 もどりました,もどりました,text
 [春]もどりました,[春]もどりました,text
-杜野凛世の印象派,杜野凛世の印象派,text
+杜野凛世の印象派,The Impressionism of Rinze Morino,text
 朱、朱、きりもなや,朱、朱、きりもなや,text
 [幻]朱、朱、きりもなや,[幻]朱、朱、きりもなや,text
-凛世花伝,凛世花伝,text
+凛世花伝,Flowering Rinze,text
 あゆめるこころ,あゆめるこころ,text
 [人恋はば人]あゆめるこころ,[人恋はば人]あゆめるこころ,text
-水色感情,水色感情,text
-十二月短篇,十二月短篇,text
+水色感情,Light Blue Feelings,text
+十二月短篇,December Story,text
 よい年になりますよう,よい年になりますよう,text
 [ともに]よい年になりますよう,[ともに]よい年になりますよう,text
 われにかへれ,われにかへれ,text
@@ -1218,7 +1213,6 @@ SPACE WHAT？,SPACE WHAT?,text
 冬の日の『贈り物』,冬の日の『贈り物』,text
 初風Nostalgia,初風Nostalgia,text
 バトンをつないで,バトンをつないで,text
-みんなと一緒に,みんなと一緒に,text
 幸せのりんご飴,Candied Apple of Happiness,text
 まだ……寝ないから……,Won't Get Up... Just Yet...,text
 お菓子なティータイム,お菓子なティータイム,text
@@ -1250,7 +1244,7 @@ OT♡NAメイクヘンシン☆,OT♡NAメイクヘンシン☆,text
 事務所。静寂。大輪の華,Office. Silence. Explosive Bloom,text
 ふたりで叫ぶ合言葉,Word That We Shout,text
 [風物詩]ふたりで叫ぶ合言葉,[The Seasonal] Word That We Shout,text
-好きなものはなんですか？,What Do you Like?,text
+好きなものはなんですか？,What Do You Like?,text
 アンサー！,The Answer!,text
 [思い出]アンサー！,[Memories are] The Answer!,text
 魔法使いさんたち,We Mages,text
@@ -1563,11 +1557,11 @@ W.I.N.G.への軌跡,W.I.N.G.への軌跡,text
 ピトス・エルピス,Pithos-Elpis,text
 ナイ,enough,text
 [タリ]ナイ,[not] enough,text
-オイサラバエル,"Farewell, Old Age",text
+オイサラバエル,Aged into Ruin,text
 フィニート,finite,text
 [イン]フィニート,[in]finite,text
 [願わくは]...,[I wish]...,text
-バグ・ル,Bug-ru,text
+バグ・ル,Bug-Ru,text
 キン・コン,Moment-Present,text
 浮かぶ,surfacing,text
 [今]浮かぶ,surfacing of [the present],text
@@ -1605,19 +1599,19 @@ W.I.N.G.への軌跡,W.I.N.G.への軌跡,text
 ポシェットの中には,Inside the Pochette,text
 ばんそうこう,Band-Aid,text
 [夢柄]ばんそうこう,[夢柄]ばんそうこう,text
-おみくじ結びますか,Shall We Tie The Omikuji?,text
+おみくじ結びますか,Do You Want to Tie our Omikujis?,text
 努力して叶う,Fullfilled by Effort,text
 [願事]努力して叶う,[Wish] Fullfulled by Effort,text
-てのひらの答え,Palm's Reply,text
+てのひらの答え,The Answer in the Palm of my Hand,text
 つめあとを残す,つめあとを残す,text
 [重要]つめあとを残す,[重要]つめあとを残す,text
-なつやすみ学校,なつやすみ学校,text
+なつやすみ学校,Summer Vacation School,text
 なりたい自分,なりたい自分,text
 [宿題]なりたい自分,[宿題]なりたい自分,text
-セピア色の孤独,セピア色の孤独,text
+セピア色の孤独,Sepia Solitude,text
 これから,これから,text
 [◎]これから,[◎]これから,text
-雲のかなたまで,雲のかなたまで,text
+雲のかなたまで,Far Beyond the Clouds,text
 きこえますか？,きこえますか？,text
 [おもい]きこえますか？,[おもい]きこえますか？,text
 あなた様へ紡ぐ,あなた様へ紡ぐ,text
@@ -1649,24 +1643,23 @@ W.I.N.G.への軌跡,W.I.N.G.への軌跡,text
 ヴぇりべりいかシたサマー,ヴぇりべりいかシたサマー,text
 超順調ですよ,超順調ですよ,text
 [7/31]超順調ですよ,[7/31]超順調ですよ,text
-夜よこノ窓は塗らないデ,夜よこノ窓は塗らないデ,text
+夜よこノ窓は塗らないデ,"Oh Night, Don't Cover Up The Windows",text
 わる,わる,text
 [卵]わる,[卵]わる,text
-↓ろウTea,↓ろウTea,text
+↓ろウTea,↓Low Tea,text
 あーーあ,あーーあ,text
 [ふ]あーーあ,[ふ]あーーあ,text
-ふラiとぅTHE,ふラiとぅTHE,text
+ふラiとぅTHE,fLy to THE,text
 取扱説明書,取扱説明書,text
 [私の]取扱説明書,[私の]取扱説明書,text
-とキどき間氷期,Occasional Interglacial,text
+とキどき間氷期,Xciting Interglacial Period,text
 教育,教育,text
 [感情]教育,[感情]教育,text
-伝えテ niiid U,伝えテ niiid U,text
+伝えテ niiid U,"niiid U, Pass It On",text
 色彩,色彩,text
 [飛翔]色彩,[飛翔]色彩,text
 夏葬灯,夏葬灯,text
 羽なしたちの長い日,羽なしたちの長い日,text
-サマーアイドル2022,Summer Idol 2022,text
 僥倖、色付く,僥倖、色付く,text
 間違いそうだ,There's Been a Mistake,text
 死神リポート,死神リポート,text
@@ -1721,843 +1714,27 @@ sync,sync,text
 ２８３プロの日常,Daily Life of 283Pro,text
 ケーキブレイク,Cake Break,text
 輝きを支える,輝きを支える,text
-ほわっとスマイル,Gentle Smile,text
-ハ♡トフェルトゥギフト,ハ♡トフェルトゥギフト,text
-はじけてスマイル,Bursting Smile,text
-深染め、いろみぐさ,深染め、いろみぐさ,text
-ソラを跳ね,Splash into the Sky,text
-花風Smiley,花風Smiley,text
-ひとつ、はたたく,ひとつ、はたたく,text
-,,text
-きみと巡り行く,きみと巡り行く,text
-私のハルモニア,私のハルモニア,text
-あなたと、いただきます,あなたと、いただきます,text
-はるかなる,Into the Distance,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-柔らかな微笑み,Tender Smile,text
-淡雪の戯れ,Playing with Snowfalls,text
-伸ばす手に乗せるのは,伸ばす手に乗せるのは,text
-清閑に息をひそめて,清閑に息をひそめて,text
-黒百合前で待ち合わせ,黒百合前で待ち合わせ,text
-涼,涼,text
-洸,洸,text
-ひとりじゃない夜のこと,ひとりじゃない夜のこと,text
-耿耿,耿耿,text
-エバー・リメンバー・ネバー,エバー・リメンバー・ネバー,text
-ベター・ザン・ベスト,ベター・ザン・ベスト,text
-,,text
 キミと今旅立つ,キミと今旅立つ,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-金色の元気いっぱいガール,Golden Vivacious Girl,text
-夏に恋するピチカート！,夏に恋するピチカート！,text
-シュカのまにまに,シュカのまにまに,text
-日々を紡ぐインヴェルノ,日々を紡ぐインヴェルノ,text
-アイの誓い,アイの誓い,text
-たまゆらフレーミング,たまゆらフレーミング,text
-きゅん♡コメ,きゅん♡コメ,text
-たそかれスワッグ,たそかれスワッグ,text
-ずっと・グッド・ラック,ずっと・グッド・ラック,text
-こころレイヤリング,こころレイヤリング,text
-ふたり色 クレオール,ふたり色 クレオール,text
-そらあいスウィング,Swing to the Sky,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ばりうまかブルース,ばりうまかブルース,text
-月の浜辺で待っとって,月の浜辺で待っとって,text
-風吹く丘にはよ来んね,風吹く丘にはよ来んね,text
-うちのリボンは恋結び,うちのリボンは恋結び,text
-心の鐘が鳴っとるけん,心の鐘が鳴っとるけん,text
-秋空ばくちずさんで,秋空ばくちずさんで,text
-あなたと、月の満ちる頃,あなたと、月の満ちる頃,text
-よか匂いのする陽気やけん,よか匂いのする陽気やけん,text
-ふりそそぐもの,ふりそそぐもの,text
-,,text
-いつか帰りたか場所,The Place I Wanna Return to,text
 純雪エモーショナル,純雪エモーショナル,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-トリッキーナイト,Tricky Night,text
-摩的・アンチテーゼ,Mamimian Antithesis,text
-パープル・ミラージュ,Purple Mirage,text
-フィドル・ファドル,フィドル・ファドル,text
-真・TRAVELER,真・TRAVELER,text
-アバウト-ナイト-ライト,アバウト-ナイト-ライト,text
-,,text
-リバーシブル・トースト,リバーシブル・トースト,text
-,,text
-まみみスイッチ,まみみスイッチ,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-紺碧のボーダーライン,Azure Borderline,text
-,,text
-幸福のリズム,Rhythm of Joy,text
-海と太陽のプロメッサ,Promessa of the Sun and Sea,text
-乙女と交わすTrick,Girl and Her Interlaced Tricks,text
-渦と淵,渦と淵,text
-はらりひらり結ぶ,はらりひらり結ぶ,text
-私をときめかせて,私をときめかせて,text
-落ちる音がする,落ちる音がする,text
-夜が来ても,夜が来ても,text
-記憶が降る街,記憶が降る街,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
 お試し／みつゴコロ,Trial Run/Hidden Heart,text
-それなら目をつぶりましょう,"In That Case, Close Your Eyes",text
-,,text
-く　ら　く　ら,D i z z y D i z z y,text
-雨に祝福,Blessed by the Rain,text
-♡コメディ,♡Comedy,text
-,,text
-ノー・ライフ,No Life,text
-鏡界フィクションレイン,"Mirrored Realm, Fictional Rain",text
-Good-bye ラブレター,Good-bye Love Letter,text
-待ちぼうけ次回予告,Staying tuned for what's next,text
 眩いステージ,Shining Stage,text
 映す光,Reflected Light,text
 心、知れて,心、知れて,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-霧・音・燦・燦,Kiri's・Bright・Sou・nds,text
-夕・音・鳴・鳴,夕・音・鳴・鳴,text
-菜・菜・輪・舞,菜・菜・輪・舞,text
-鱗・鱗・謹・賀,鱗・鱗・謹・賀,text
-琴・禽・空・華,琴・禽・空・華,text
-かぜかんむりのこどもたち,かぜかんむりのこどもたち,text
-縷・縷・屡・来,縷・縷・屡・来,text
-空・風・明・鳴,空・風・明・鳴,text
-窓・送・巡・歌,窓・送・巡・歌,text
-唯・唯・寧・詠,唯・唯・寧・詠,text
-白・架・祝・幻,白・架・祝・幻,text
 海へと還る街,海へと還る街,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-第２形態アーマードタイプ,2nd Form Armored Type,text
-新装備・バブルバスター！,"New Equipment, Bubble Buster!",text
-潮騒のシーショア,Sounds of the Seashore,text
-エクストリーム・ブレイク！,Extreme Break!,text
-日刊ウィズ・ユー！,日刊ウィズ・ユー！,text
-フルスロットルエイジ！,フルスロットルエイジ！,text
-ギア・アップ！ゴー・オン！,ギア・アップ！ゴー・オン！,text
-スノードーム・シンドローム,スノードーム・シンドローム,text
-両手に兄！,両手に兄！,text
-カラーズキャッチ！,カラーズキャッチ！,text
-きみだけ！,きみだけ！,text
-ななひゃくさんじゅう えん,ななひゃくさんじゅう えん,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ちょこ色×きらきらロマン,Chocolatey×Sparkling Romance,text
-あそ→と♡ちよこれいと,あそ→と♡ちよこれいと,text
-かきまぜたら＊ミルク,かきまぜたら＊ミルク,text
-,,text
-プリティ・スイート,プリティ・スイート,text
-砂糖づけ・ビターエンド,"Candied, Bitter End",text
-トコハレ☀コメディ,トコハレ☀コメディ,text
-うつくしいあした,うつくしいあした,text
-チョコ for Y♡U,チョコ for Y♡U,text
-,,text
-はじめましてラストダンス,はじめましてラストダンス,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ラムネ色の覚悟,ラムネ色の覚悟,text
-とびっきりジンジャー,とびっきりジンジャー,text
-曲がり角のランウェイ,曲がり角のランウェイ,text
-誰が為シンパシー,誰が為シンパシー,text
-秋陽のスケッチ,秋陽のスケッチ,text
-,,text
-花染む街で、君と,花染む街で、君と,text
-,,text
-陽の光、透かせば,陽の光、透かせば,text
-,,text
 あなた色アンダンテ,あなた色アンダンテ,text
 きらり、足跡,きらり、足跡,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-杜野凛世の印象派,The Impressionism of Rinze Morino,text
-凛世花伝,Flowering Rinze,text
-水色感情,Light Blue Feelings,text
-十二月短篇,December Story,text
-われにかへれ,われにかへれ,text
-ロー・ポジション,ロー・ポジション,text
-さよならごつこ,さよならごつこ,text
-晩秋ろまんす,晩秋ろまんす,text
-花は,花は,text
-染光満月,染光満月,text
-硝子少女,硝子少女,text
-ラヴ・レター,ラヴ・レター,text
 片恋はあと,片恋はあと,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-アルティメットマーメイド,Ultimate Mermaid,text
-メイドインナツハ,Maid In Natsuha,text
-,,text
-,,text
-,,text
-夏は来ぬ,夏は来ぬ,text
-マイバレンタイン,マイバレンタイン,text
-,,text
-,,text
-ビューティ/フル,ビューティ/フル,text
 TOTTを誓って,TOTTを誓って,text
 ユアバレンタイン,ユアバレンタイン,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-スタンバイオッケー,Standby OK,text
-ゆらゆらアクアリウム,Swaying Aquarium,text
-ないしょのスイーツ,ないしょのスイーツ,text
-お散歩サンライト,お散歩サンライト,text
-叶えて☆ゴールドフィッシュ,叶えて☆ゴールドフィッシュ,text
-約束ペタル,約束ペタル,text
-雪空セパレート,雪空セパレート,text
-,,text
-聞いてマイハート,聞いてマイハート,text
-すれちがいシアター,すれちがいシアター,text
-憧憬リキュールー,憧憬リキュールー,text
-輝いてアンドロメダ,輝いてアンドロメダ,text
 挑戦アトラクティブ,挑戦アトラクティブ,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-事務所。静寂。大輪の華,Office. Silence. Explosive Bloom,text
-好きなものはなんですか？,What Do You Like?,text
-,,text
-四夜一夜物語,Four and One Nights,text
-,,text
-バス・タイムの気分で,Bath Time Mood,text
-,,text
-甜ing Room,Ten-ing Room,text
-,,text
-きみは相棒,You're My Sidekick,text
-甜der Dream Show,Ten-der Dream Show,text
-,,text
 花蜜可可,Honeyed Cocoa,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-マイ・ピュア・ロマンス,My Pure Romance,text
-シークレット・ヒロイン,Secret Heroine,text
-サマーハニー・シーズン,Summer Honey Season,text
-はるかぜまち、1番地,"Spring Breeze Street, Address No. 1",text
-秋空と紅葉,The Autumn Sky And Leaves,text
-ハッピー・アイ・スクリーム,Happy I Scream,text
-つよがりのためのララバイ,Lullaby for Courage,text
-ひとひらで紡ぐ世界,ひとひらで紡ぐ世界,text
-ネームレス・ヘヴンに憧れて,ネームレス・ヘヴンに憧れて,text
-剥がされて、虚ろ,剥がされて、虚ろ,text
-やわらかくうけとめて,やわらかくうけとめて,text
-切り拓いて・茨,切り拓いて・茨,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ジャンプ！スタッグ！！！,Jump! Stag!!!,text
-空と青とアイツ,"The Sky, Blue, and You",text
-不機嫌なテーマパーク,Grumpy Theme Park,text
-,,text
-,,text
-光は光へ,光は光へ,text
-,,text
-,,text
-ムーンライト・ガーデン,Moonlight Garden,text
 さよならカイト,さよならカイト,text
 何故、ベルは鳴る,Why Does the Bell Toll,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-オ♡フ♡レ♡コ,Off♡The♡Record,text
-アンシーン・ダブルキャスト,アンシーン・ダブルキャスト,text
-,,text
-,,text
-,,text
-幕間、沸々と高温,幕間、沸々と高温,text
-名モナキ夜ノ標ニ,名モナキ夜ノ標ニ,text
-三文ノワール,三文ノワール,text
-ノンセンス・プロンプ,ノンセンス・プロンプ,text
-紅茶夢現,紅茶夢現,text
-ア・冬優子イズム,ア・冬優子イズム,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ちょっとあげる～,I'll Give You a Little～,text
-メイ・ビー,メイ・ビー,text
-シャッターチャンス！？,シャッターチャンス！？,text
-今のうちは走らない,今のうちは走らない,text
-ちょー早い！,ちょー早い！,text
-あたし流・かっこいい,あたし流・かっこいい,text
-うちと幸せ,うちと幸せ,text
-何度転んだって,何度転んだって,text
-あたし・マスト,あたし・マスト,text
 今、できることを全て,今、できることを全て,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-10個、光,"10, Lights",text
-途方もない午後,Extraordinary Afternoons,text
-つづく、,つづく、,text
-国道沿いに、憶光年,"By the National Highway, Lightyears",text
-夜はなにいろ,夜はなにいろ,text
-あてもなく、風,"Unwritten Destination, With the Winds",text
-雪あたりの季節,Sometime Around Winter,text
-ヘブンリーブルーをつかまえて,ヘブンリーブルーをつかまえて,text
 テープエンドの行き先,Destination at Tape's End,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-カラカラカラ,"Clatter, Clatter, Clatter",text
-ギンコ・ビローバ,Ginkgo-Biloba,text
-ピトス・エルピス,Pithos-Elpis,text
-オイサラバエル,Aged into Ruin,text
-,,text
-バグ・ル,Bug-Ru,text
-キン・コン,Moment-Present,text
-フリークス・アリー,Freaks'-Alley,text
-ジャンク・ション,Junk-tion,text
-ダイヤモンド・クラリティ,Diamond-Clarity,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-ポシェットの中には,Inside the Pochette,text
-おみくじ結びますか,Do You Want to Tie our Omikujis?,text
-てのひらの答え,The Answer in the Palm of my Hand,text
-なつやすみ学校,Summer Vacation School,text
-セピア色の孤独,Sepia Solitude,text
-雲のかなたまで,Far Beyond the Clouds,text
-あなた様へ紡ぐ,あなた様へ紡ぐ,text
-窓をあけて,窓をあけて,text
 羽をやすめて,Resting My Wings,text
 ちいさな巣立ち,Flying the Nest,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-♡まっクろはムウサぎ♡,♡Pitch Black Hamster Rabbit♡,text
 ヴぇりべりいかシたサマ,Very Very Cool Summer,text
-夜よこノ窓は塗らないデ,"Oh Night, Don't Cover Up The Windows",text
-↓ろウTea,↓Low Tea,text
-ふラiとぅTHE,fLy to THE,text
-とキどき間氷期,Xciting Interglacial Period,text
-伝えテ niiid U,"niiid U, Pass It On",text
 日々、想,"Thoughts, On The Daily",text
 受けトル sun Q,sun Q For Accepting It,text
-,,text
 花ノ名前,Name of the Flower,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-連綿と、桜,Everlasting Cherry Blossoms,text
-桜花拾,Picking Cherry Blossoms,text
-流星パレット,Meteor Shower Palette,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text
-,,text

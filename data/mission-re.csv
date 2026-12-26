@@ -192,7 +192,7 @@ $nounに$num回参加しよう,Participate in $1 $2 times,exp
 フェス参加権が$num回復します,Recover $1 Fes Entries,exp
 $nounを$num回プレイしよう,Play $1 $2 Times,exp
 フェスアイドルを$num人誕生させよう,Create $1 Fes Idols,exp
-いずれかのステータスが$num以上のフェスアイドルを$num人誕生させよう,Create $2 Fes Idols with $1 (or above) of any stat
+いずれかのステータスが$num以上のフェスアイドルを$num人誕生させよう,Create $2 Fes Idols with $1 (or above) of any stat,
 $nounに参加して、$nounを達成しよう,Join $1 and earn $2,exp
 「$noun」：条件を満たすことで発動できる特別なスキル,[$1]: A special skill that can be activated by satisfying the conditions,exp
 $nounに参加して、$nounを$num回達成しよう,Join $1 and earn $2 $3 times,exp
@@ -241,11 +241,10 @@ $nameのTrueEndを見よう,Reach $1's True End,exp
 $nameの「$noun」「$noun」「$noun」を全てクリアしよう,"Clear $1's  ""$2"" ""$3"" and ""$4""",exp
 $noun以上のフェスアイドルを誕生させよう,Create a Fes Idol of $1 or higher,exp
 センターに$nameを編成し$noun以上の$nounに参加して「$noun」を達成しよう,"With $1 as a Center, join $2 or above $3 and achieve ""$4""",exp
-グレードLv$numに昇格しよう,Promote to Grade Lv$1,exp
 $nameをプロデュースしてシーズン$numをクリアしよう,Produce $1 and clear season $2,exp
 $nameプロデュースしてシーズン$numをクリアしよう,Produce $1 and clear season $2,exp
 $nameでアイドル$noun以上を達成してフェスアイドルにしよう,Produce $1 and create a Fes Idol with $2 or above,exp
-$nameをプロデュースしてW.I.N.G.決勝に進出しよう,Produce $1 and advance to W.I.N.G. Finals,exp
+$nameをプロデュースしてW.I.N.G.決勝に進出しよう,Win W.I.N.G. Semifinals with $1,exp
 【$unknown】$nameをプロデュースしてシーズン$numをクリアしよう,Produce [$1] $2 and clear season $3,exp
 【$unknown】$nameを編成してシーズン$numをクリアしよう,Use  [$1] $2 in a Produce run and clear season $3,exp
 シーズン$numのオーディションすべてに合格しよう,Pass all auditions in season $1,exp
@@ -291,7 +290,6 @@ $nameのSRサポートアイドルです,SR rank support idol of $1,exp
 アイドルロードをみてみよう,View Idol Road,exp
 1回のW.I.N.G.で$nounを6回以上行おう,Do a $1 6 or more times in W.I.N.G.,exp
 $nounが$num以上のフェスアイドルを1人誕生させよう,Create a Fes Idol with $1 $2 stat or above,exp
-『W.I.N.G.』編のオーディションで特定の$noun審査員からトップアピールをとろう,,exp
 W.I.N.G.編のプロデュースで$noun以上のCreate 1 Fes Idols,Play a W.I.N.G. Produce run and create an idol at $1 or above,exp
 W.I.N.G.編のプロデュースで$noun以上のフェスアイドルを1人誕生させよう,Play a W.I.N.G. Produce run and create an idol at $1 or above,exp
 W.I.N.G.のプロデュースで$noun以上のフェスアイドルを1名誕生させよう,Play a W.I.N.G. Produce run and create an idol at $1 or above,exp
@@ -304,9 +302,8 @@ W.I.N.G.編のプロデュースで$noun以上のフェスアイドルを1名誕
 サポートアイドルのレベルを上げると、プロデュースを有利に進めることができます～トレーニング以外にも、営業も活用してくださいね,"If you raise your support's levels, you can advance further in Produce～ Besides training, you can also level through Jobs.",exp
 フェスアイドルを誕生させるには最後までプロデュースをしてくださいね～♪,"To create a Fes Idol, play Produce mode until the end～♪",exp
 誕生させたフェスアイドルを編成してフェスに参加してみましょう♪,Let's set the Fes Idol we just made in our Fes team♪,exp
-レベルの高いサポートアイドルを編成すれば、プロデュースを有利に進めることができますよ〜,,exp
 ライブスキルはオーディション攻略に欠かせませんスキルの有無で難易度が大きく変わるので、大事なステージの前には取り忘れがないか確認を〜,"Live skills are indispensable for beating auditions, make sure you grab some before an important stage～",exp
-アイドルを特訓すると新しいスキルが覚えられます♪特訓には、「同じイラストのアイドルで特訓」と「特訓はづきさんで特訓」の二つの方法がありますよ～,"Your idol can learn new skills through Evolution♪ You can evolve an idol with a copy of the same card or the proper Hazuki seal～",exp
+アイドルを特訓すると新しいスキルが覚えられます♪特訓には、「同じイラストのアイドルで特訓」と「特訓はづきさんで特訓」の二つの方法がありますよ～,Your idol can learn new skills through Evolution♪ You can evolve an idol with a copy of the same card or the proper Hazuki seal～,exp
 それぞれのポジションに合ったアイドルを編成するとフェスで高いスコアを残すことができますよ～,"If you set an idol that suits each position, you can obtain a high score in Fes～",exp
 営業を$num回完了しよう,Complete $1 jobs,exp
 W.I.N.G.準決勝に進出しよう,Advance to W.I.N.G. semifinals,exp
@@ -351,18 +348,18 @@ W.I.N.G.攻略ミッションを全て達成しよう,Clear all W.I.N.G. Walkthr
 いずれかのアイドルのTrueEndを見よう,Reach any idol's True End,exp
 アイドルをホームユニットに編成しよう,Set any idol in your Home Unit,exp
 プロフィールでお気に入りのアイドルを設定しよう,Set your favorite idol in your Profile,exp
-ガシャを1回実行しよう（運命の出会いガシャを除く）,Pull from 1 Gacha (Excluding Fateful Meeting Gacha)
+ガシャを1回実行しよう（運命の出会いガシャを除く）,Pull from 1 Gacha (Excluding Fateful Meeting Gacha),
 初心者ミッションを全て達成しよう,Clear all Beginner Missions,exp
 【$note】W.I.N.G.を優勝しよう,【$1】Win W.I.N.G.,exp
 【$note】W.I.N.G.を$num回優勝しよう,【$1】Win W.I.N.G. $2 times,exp
 【$note】G.R.A.D.で優勝しよう,【$1】Win G.R.A.D.,exp
 【$unknown】$nameを編成してシーズン$numを クリアしよう,【$1】 Clear Season $3 with $2,exp
-シーズン$numを$num回クリアしよう,"Clear Season $1 $2 times",exp
+シーズン$numを$num回クリアしよう,Clear Season $1 $2 times,exp
 【$note】W.I.N.G.決勝に$num回進出しよう,【$1】Reach W.I.N.G. Finals $2 times,exp
 ​【$note】いずれかのアイドルのTrueEndを$num回見よう,【$1】Reach any idol True End $2 times,exp
 【$note】いずれかのアイドルのTrueEndを1回見よう,【$1】Reach any idol's True End,exp
-【$note】シーズン$num開催のオーディション「$uk」に$num回合格しよう,【$1】Pass audition ""$3"" $4 time(s) in Season $2,exp
-【$note】シーズン$num開催の特別オーディション「$uk」に$num回合格しよう,【$1】Pass special audition ""$3"" $4 time(s) in Season $2,exp
+【$note】シーズン$num開催のオーディション「$uk」に$num回合格しよう,"【$1】Pass audition """"$3"""" $4 time(s) in Season $2",exp
+【$note】シーズン$num開催の特別オーディション「$uk」に$num回合格しよう,"【$1】Pass special audition """"$3"""" $4 time(s) in Season $2",exp
 ​【$note】$nounの誰か一人でLandingPointをクリアしよう,【$1】Clear LandingPoint with any $2 idol,exp
 【$note】$nameで$noteのライブを大成功させよう,【$1】Earn a Great Success in $3 with $2,exp
 【$note】LandingPoint編$noun追加記念ミッションを全てクリアしよう,【$1】Clear LandingPoint with every idol from $2,exp
@@ -387,7 +384,7 @@ $nounの$nounに参加して、$num位に$num回なろう,"In $1 $2, earn rank $
 $nounの$nounに参加して、$num位以上に$num回なろう,"In $1 $2, earn rank $3 or above $4 times",exp
 $noun全員を編成して、$noun以上の$nounで$num位に$num回なろう,"With all members of $1, earn rank $4 $5 times in $2 or above $3",exp
 $nounに参加して、スターを累計$num個獲得しよう,Earn $2 stars from participating in $1,exp
-$nounに参加して、$num位に$num回なろう, Earn rank $2 in $1 $3 times,exp
+$nounに参加して、$num位に$num回なろう," Earn rank $2 in $1 $3 times",exp
 $nounを$num回クリアしよう,Clear $1 $2 time(s),exp
 いずれかのアイドルをプロデュースして、$noun$num以上のフェスアイドルを誕生させよう,Create any idol with $2 $1 or higher,exp
 オーバーキャストモノクローム獲得ミッションを全て達成しよう,Complete all Overcast Chrome missions,exp
@@ -397,27 +394,27 @@ Fes Toursで$numSTAGEを突破する,Clear stage $1 in Fes Tours,exp
 ライブアイテムを$num個使用する,Use $1 Live Items,exp
 STAGE$numで登場するExtremeライブに勝利する,Clear the Stage $1 Extreme Live,exp
 Extremeライブに$num回勝利する,Clear $1 Extreme Lives,exp
-"真乃、恋鐘、穂果、智代子、甘奈、あさひ、円香、美琴、羽那","Mano,Kogane,Kaho,Chiyoko,Amana,Asahi,Madoka,Mikoto,Hana",noun
-"灯織、摩美々、結華、霧子、凛世、甜花、愛依、小糸、ルカ","Hiori,Mamimi,Yuika,Kiriko,Rinze,Tenka,Mei,Koito,Luca",noun
-"めぐる、咲耶、樹里、夏葉、千雪、冬優子、透、雛菜、にちか、はるき","Meguru,Sakuya,Juri,Natsuha,Chiyuki,Fuyuko,Toru,Hinana,Nichika,Haruki",noun
-"チーム","Team",noun
-"ピーちゃん","Pii-chan",noun
-"真乃、霧子、甜花","(Mano,Kiriko,Tenka)",noun
-"一番星","First Star",noun
-"灯織、果穂、甘奈","(Hiori,Kaho,Amana)",noun
-"うさちよかめ","UsaChiyoKame",noun
-"恋鐘、智代子、愛依","(Kogane,Chiyoko,Mei)",noun
-"まりあ","MaRiA",noun
-"摩美々、凛世、あさひ","(Mamimi,Rinze,Asahi)",noun
-"青春ジャージ","Youthful Jersey",noun
-"結華、夏葉、千雪","Yuika,Natsuha,Chiyuki",noun
-"ヘルメス","Hermes",noun
-"めぐる、咲耶、樹里、冬優子","(Meguru,Sakuya,Juri,Fuyuko)",noun
-$nounのすべての基礎能力$num%,"$1 Base Stamina $2%",exp
+真乃、恋鐘、穂果、智代子、甘奈、あさひ、円香、美琴、羽那,"Mano,Kogane,Kaho,Chiyoko,Amana,Asahi,Madoka,Mikoto,Hana",noun
+灯織、摩美々、結華、霧子、凛世、甜花、愛依、小糸、ルカ,"Hiori,Mamimi,Yuika,Kiriko,Rinze,Tenka,Mei,Koito,Luca",noun
+めぐる、咲耶、樹里、夏葉、千雪、冬優子、透、雛菜、にちか、はるき,"Meguru,Sakuya,Juri,Natsuha,Chiyuki,Fuyuko,Toru,Hinana,Nichika,Haruki",noun
+チーム,Team,noun
+ピーちゃん,Pii-chan,noun
+真乃、霧子、甜花,"(Mano,Kiriko,Tenka)",noun
+一番星,First Star,noun
+灯織、果穂、甘奈,"(Hiori,Kaho,Amana)",noun
+うさちよかめ,UsaChiyoKame,noun
+恋鐘、智代子、愛依,"(Kogane,Chiyoko,Mei)",noun
+まりあ,MaRiA,noun
+摩美々、凛世、あさひ,"(Mamimi,Rinze,Asahi)",noun
+青春ジャージ,Youthful Jersey,noun
+結華、夏葉、千雪,"Yuika,Natsuha,Chiyuki",noun
+ヘルメス,Hermes,noun
+めぐる、咲耶、樹里、冬優子,"(Meguru,Sakuya,Juri,Fuyuko)",noun
+$nounのすべての基礎能力$num%,$1 Base Stamina $2%,exp
 $noun$unknown$noun$noun$unknownの体力回復量を$num%上昇,$1$2$3$4$5 restore $6% more Stamina,exp
 $nounの体力回復量を$num%上昇,$1 restore $2% more Stamina,exp
-$nameの編成時、すべてのアピール値$num%,"Appeals by $1 have $2% effect",exp
-$nounの編成時、すべてのアピール値$num%,"Appeals by $1 have $2% effect",exp
+$nameの編成時、すべてのアピール値$num%,Appeals by $1 have $2% effect,exp
+$nounの編成時、すべてのアピール値$num%,Appeals by $1 have $2% effect,exp
 フェスツアーptの獲得量を$num%減少,Fes Tour pt gains decreased $1%,exp
 すべてのアイドルのすべての基礎能力$num%,All idol's Base Stamina $1%,exp
 すべてのアイドルの体力回復量を$num%上昇,All idol's Stamina Recovery increased $1%,exp
@@ -470,7 +467,6 @@ $nameの信頼度を5以上にしよう,Reach Trust Level 5 or higher with $1,ex
 $nameをセンターに編成して、グレード$num以上のフェスに$num回参加しよう,"With $1 as a Center, play Grade Fes Level $2 or above $3 times",exp
 $nameを含めた編成で営業を$num回しよう,Have $1 complete $2 Jobs,exp
 $nameをプロデュースして、$noun400以上のフェスアイドルにしよう,Produce $1 with 400 or more $2,exp
-$nameをプロデュースしてW.I.N.G.決勝に進出しよう,Win W.I.N.G. Semifinals with $1,exp
 $nameをプロデュースして$num万人のファン数を獲得しよう,"Earn $20,000 fans with $1",exp
 ２８３プロのヒナ,283Pro Hatchling,note
 克服の特訓,Overcoming Special Training,note
@@ -488,7 +484,7 @@ $nameをプロデュースして$num万人のファン数を獲得しよう,"Ear
 指先の煌めき,Sparkling Fingertips,note
 天然色ピクニック,Technicolor Picnic,note
 閑話,Chatter,note
-花結びゆくゆく,Rosette on the Way ,note
+花結びゆくゆく,"Rosette on the Way ",note
 和泉流・書道心得,Izumi Style Calligraphy,note
 気になる！？染めちゃう！？,Whacha Think!? Should I Dye It!?,note
 頬を照らすのは,The Shine on Your Cheeks,note
@@ -627,7 +623,7 @@ RPGのススメ,RPG Rally,note
 てのひらの答え,Palm's Reply,note
 ♡まっクろはムウサぎ♡,♡Pitch Black Hamster Rabbit♡,note
 二律背反sweet,Antinomy sweet,note
-あのねが言える場所,A Place I Can Say "Hey",note
+あのねが言える場所,"A Place I Can Say ""Hey""",note
 小さな夜のトロイメライ,Little Night of Traumerei,note
 つよがりのためのララバイ,Lullaby for Courage,note
 かわいいひと,Cute Person,note
@@ -639,7 +635,7 @@ RPGのススメ,RPG Rally,note
 オイサラバエル,"Farewell, Old Age",note
 バグ・ル,Bug-ly,note
 キン・コン,Moment-Present,note
-フリークス・アリー,"Freaks'-Alley",note
+フリークス・アリー,Freaks'-Alley,note
 ジャンク・ション,Junk-tion,note
 10個、光,"10, Lights",note
 まわるものについて,Things That Go Around and Around,note
@@ -647,13 +643,11 @@ RPGのススメ,RPG Rally,note
 あてもなく、風,"Unwritten Destination, With the Winds",note
 雪あたりの季節,Sometime Around Winter,note
 秘密のだらだらタイム,Secret Leisure Time,note
-シンメトリー・プールサイド,Symmetry Poolside,note
 氷上バンビーナ,Bambina on Ice,note
 ストライク狙って,Shoot for a Strike,note
 事務所。静寂。大輪の華,The Office. The Silence. The Large Brilliant Flower,note
 好きなものはなんですか？,What Do You Like?,note
 四夜一夜物語,Four and One Nights,note
-バス・タイムの気分で,Bath Time Mood,note
 甜ing Room,Ten-ing Room,note
 きみは相棒,You're My Sidekick,note
 甜der Dream Show,Ten-der Dream Show,note
@@ -679,17 +673,17 @@ Good-bye ラブレター,Good-bye Love Letter,note
 エリア$numのステージすべてに勝利しよう,Clear all Area $1 Stages,exp
 エリア$numの達成度を100%にしよう,Get 100% Achievements in Area $1,exp
 $noteを$num回プレイしよう,Play $1 $2 times,exp
-$noteで$num回大富豪になる,Become "Tycoon" in $1 $2 times,exp
-$noteで$num回富豪になる,Become "Rich" in $1 $2 times,exp
-$noteで$num回貧民になる,Become "Poor" in $1 $2 times,exp
-$noteで$num回大貧民になる,Become "Beggar" in $1 $2 times,exp
+$noteで$num回大富豪になる,"Become ""Tycoon"" in $1 $2 times",exp
+$noteで$num回富豪になる,"Become ""Rich"" in $1 $2 times",exp
+$noteで$num回貧民になる,"Become ""Poor"" in $1 $2 times",exp
+$noteで$num回大貧民になる,"Become ""Beggar"" in $1 $2 times",exp
 $noteでスコア$num点以上を取ろう,Get a score of $2 and above in $1,exp
 $noteでスコアを累計$num点以上を集めよう,Have a total score of $2 points and above in $1,exp
 $nameのコミュニケーションレベルを$numにしよう,Reach Communication Level $2 with $1,exp
 【$unknown】$nameを獲得しよう,Acquire [$1] $2,exp
 【$unknown】$nameを$num回特訓しよう,Evolve [$1] $2 $3 time(s),exp
 いずれかのアイドルのTrueEndを$num回見よう,Reach any idol's True End $1 times,exp
-$nounでスコアを合計$num万pt獲得しよう,"Earn a total score of $20000 pts in $1",exp
+$nounでスコアを合計$num万pt獲得しよう,Earn a total score of $20000 pts in $1,exp
 パラコレアイドルを$num人加入させよう,Let $1 ParaColle Idols join,exp
 $nameをプロデュースして、W.I.N.G.マスターモードを優勝しよう,Produce $1 and win W.I.N.G. Master Mode,exp
 育成したアイドルたちを編成しよう,Set up your Produce Unit,exp

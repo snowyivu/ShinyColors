@@ -75,8 +75,8 @@ name,trans
 甘奈,Amana
 甜花,Tenka
 男性,Man
-番組スタッフ,TV Staff
-監督,Supervisor
+番組スタッフ,TV Show Staff
+監督,Director
 真乃＆めぐる,Mano & Meguru
 真乃＆恋鐘＆結華,Mano & Kogane & Yuika
 真乃＆灯織＆めぐる,Mano & Hiori & Meguru
@@ -88,8 +88,8 @@ name,trans
 結華,Yuika
 観客,Audience
 記者,Reporter
-記者１,Reporter1
-記者２,Reporter2
+記者１,Reporter 1
+記者２,Reporter 2
 赤ちゃん,Baby
 霧子,Kiriko
 ３、２、１──,"3, 2, 1──"
@@ -140,7 +140,6 @@ name,trans
 責任者,Manager
 白うさぎ,White Rabbit
 恋鐘&咲耶&結華,Kogane & Sakuya & Yuika
-結華＆霧子,Yuika & Kiriko
 おばあさん,Grandma
 美容師,Hairdresser
 同級生１＆２,Classmates 1 & 2
@@ -181,7 +180,6 @@ ADふうの女性,Director Woman
 つけっぱなしのテレビ,TV that was left on
 テレビの音声,Voices from the TV
 メッセージ,Message
-女の子,Girl
 男の子,Boy
 男の子＆女の子,Both
 女生徒,Schoolgirl
@@ -212,8 +210,8 @@ ADふうの女性,Director Woman
 少年,Youth
 母親,Mother
 衣装スタッフ,Wardrobe Stylist
-女子高生１,Highschool Girl 1
-女子高生２,Highschool Girl 2
+女子高生１,Female Student 1
+女子高生２,Female Student 2
 ウェイター,Waiter
 関係者,Event Staff
 円香＆小糸,Madoka & Koito
@@ -351,7 +349,6 @@ CDショップスタッフ,CD Shop Staff
 芸能記事,Entertainment Article
 現場スタッフ数名,Several Site Staff
 スポンサー企業,Sponsor Company
-広告マン,Adperson
 企画ディレクター,Project Director
 お笑い１,Comedian 1
 お笑い２,Comedian 2
@@ -360,7 +357,6 @@ CDショップスタッフ,CD Shop Staff
 番組アナウンサー,TV Announcer
 番組MC,TV Show MC
 番組スタッフたち,All TV Show Staff
-番組スタッフ,TV Show Staff
 メイクスタッフ１,Makeup Artist 1
 メイクスタッフ２,Makeup Artist 2
 アイドルグループ,Idol Group
@@ -389,7 +385,7 @@ CDショップスタッフ,CD Shop Staff
 ラジオMC,Radio MC
 ダンス講師,Dance Instructor
 透の母,Toru's Mom
-番組スポンサー,Program Sponsor 
+番組スポンサー,"Program Sponsor "
 取引先のカメラマン,Client's Cameraman
 映像ディレクター,Video Director
 クラス委員,Class Committee
@@ -450,7 +446,7 @@ AB船員,Able-seaman
 アイドル７,Idol 7
 中堅アイドルグループ,Mid-level Idol Group
 控室のアイドルたち,Idols in Green Room
-拡声器のアナウンス,Loudspeaker 
+拡声器のアナウンス,"Loudspeaker "
 会場のアイドルたち,Idols on Stage
 善村とプロデューサー,Yoshimura & Producer
 出場者一同,All Participants
@@ -468,7 +464,7 @@ CM,Commercial
 店員２,Employee 2
 歓声,Cheers
 透の担任,Toru's Homeroom Teacher
-審判,Referee
+審判,Umpire
 クラスメイト３,Classmate 3
 クラスメイト４,Classmate 4
 商店街の会長,Chairman
@@ -566,7 +562,6 @@ CM,Commercial
 バイト仲間,Part-time Co-worker
 メール,Email
 グループ長,Group Leader
-監督,Director
 年配の男性,Elderly Man
 青年,Young Man
 客,Customer
@@ -615,7 +610,6 @@ CM,Commercial
 ショップスタッフ４,Shop Staff 4
 ショップスタッフ５,Shop Staff 5
 にちか＆ルカ,Nichika & Luca
-制作スタッフ,Production Staff
 配信ディレクター,Stream Director
 雑誌の見出し,Magazine Headline
 にちかのポップ,Nichika's Handwritten Display
@@ -800,8 +794,6 @@ SNSの書き込み,Social Media Comment
 共演者１,Co-star 1
 共演者２,Co-star 2
 共演者３,Co-star 3
-記者１,Reporter 1
-記者２,Reporter 2
 共演者,Co-star
 主演,Lead Actor
 アンケート,Survey
@@ -817,7 +809,7 @@ SNSの書き込み,Social Media Comment
 ルカ事務所スタッフ６,Luca Office Staff 6
 ルカ事務所スタッフ７,Luca Office Staff 7
 雑誌記事見出し,Magazine Headline
-ドア越しのマネージャー,Manager (Thru Door)
+ドア越しのマネージャー,Manager Behind the Door
 同僚マネージャー,Fellow Manager
 チェインの文面,CHAIN Chat Msg.
 ルカ事務所社長,Luca Office President
@@ -849,7 +841,7 @@ SNSの書き込み,Social Media Comment
 テレビ番組の有名人,Celebrity On TV
 雑誌表紙の見出し,Magazine Headline
 にちか＆出演者ら,Nichika & Performers
-ドラッグストア店員,Drugstore Clerk
+ドラッグストア店員,Drugstore Staff
 にちか＆スタッフら,Nichika & Staff
 雛菜＆スタイリスト,Hinana & Stylist
 美琴の父,Mikoto's Dad
@@ -927,7 +919,6 @@ MEMちょ,MEM-cho
 透のクラスメイト,Toru's Classmate
 スカウトマン,Talent Scout
 生徒３,Student 3
-生徒２,Student 2
 近所の子,Neighbourhood Kid
 芸人（ツッコミ）,Comedian (Tsukkomi)
 芸人（ボケ）,Comedian (Boke)
@@ -958,7 +949,7 @@ MEMちょ,MEM-cho
 郁田はるき,Haruki Ikuta
 映画監督,Film Director
 家政婦,Housekeeper
-メイド役の女優,Maid's Actress 
+メイド役の女優,"Maid's Actress "
 屋敷の主人,Master of Mansion
 メイド,Maid
 メイド長,Head Maid
@@ -1001,9 +992,7 @@ MEMちょ,MEM-cho
 公開録音MC1,Public Recording MC1
 公開録音MC2,Public Recording MC2
 ルカの母親,Luca's Mom
-ドア越しのマネージャー,Manager Behind the Door
 企画資料,Project Brief
-同僚マネージャー,Fellow Manager
 レコード会社ベテランD,Record Company Veteran D
 美琴＆ルカ＆同期一同,Mikoto & Luca & Classmates
 美琴＆ルカ,Mikoto & Luca
@@ -1035,7 +1024,6 @@ SNS投稿へのリプライ,Reply to Post
 体育祭アナウンス,SprtsFesAnnounce
 家庭科部の生徒,HmEcons Club Stdt
 生徒たちの声,Students' Voices
-審判,Umpire
 書店店主,Bookstore Owner
 ケチ兵衛,Stingy Guard
 母,Mother
@@ -1318,7 +1306,6 @@ MC芸人２,MC Comedian 2
 メッセのテキスト,Text Message
 番組制作者,TV Producer
 元事務所のタレント,Former Agency's Talent
-降車アナウンス,
 現地通訳,Local Interpreter
 テレビディレクター,TV Director
 他事務所プロデューサー,Other Producer
@@ -1393,8 +1380,6 @@ MC芸人２,MC Comedian 2
 女性店員,Female Staff
 男子学生１,Male Student 1
 男子学生２,Male Student 2
-女子高生１,Female Student 1
-女子高生２,Female Student 2
 めぐる＆透,Meguru&Toru
 咲耶＆冬優子,Sakuya&Fuyuko
 電話の声,Voice on the Phone
@@ -1449,7 +1434,6 @@ MC芸人２,MC Comedian 2
 販売スタッフ,Sales Staff
 メッセの文言,Text Message
 縁日を楽しむ少女,Happy Festival Girl
-ドラッグストア店員,Drugstore Staff
 にちか＆撮影スタッフ,Nichika and Staff
 夏祭のスタッフ１,Festival Staff 1
 夏祭のスタッフ２,Festival Staff 2
@@ -1626,7 +1610,6 @@ SNSの告知文,SNS Notice
 クライアント１,Client 1
 クライアント２,Client 2
 音響スタッフ,Audio Staff
-クライアント,Client
 【ヤキモチ女子役】真乃,[Jealous Girl] Mano
 【ヤキモチ女子役】灯織,[Jealous Girl] Hiori
 【ヤキモチ女子役】めぐる,[Jealous Girl] Meguru
@@ -1774,7 +1757,6 @@ SNSの告知文,SNS Notice
 めぐるの友達A,Meguru's Friend A
 めぐるの友達B,Meguru's Friend B
 めぐるの友達たち,Meguru's Friends
-めぐる＆プロデューサー,Meguru & Producer
 小糸＆子供たち,Koito & Children
 アイドルファン１,Idol Fan 1
 アイドルファン２,Idol Fan 2
